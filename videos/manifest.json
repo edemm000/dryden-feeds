@@ -16,6 +16,23 @@
   ],
   "v": "3"
  },
+ "a-skip": {
+  "cue": "Skip forward driving one knee up and the opposite arm forward each step.",
+  "equipment": "Bodyweight",
+  "intro": "A-skip is an intermediate cardio exercise that works your hip flexors and calves, with your quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hip flexors, Calves",
+  "name": "A-skip",
+  "steps": [
+   "Stand tall with arms bent.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "ab-wheel-rollout": {
   "cue": "Roll forward as far as you can without your back arching, then pull back.",
   "equipment": "Ab wheel",
@@ -64,6 +81,23 @@
    "Gradually increase the range as you warm up.",
    "Keep the movement smooth and controlled.",
    "Work both sides evenly."
+  ],
+  "v": "3"
+ },
+ "archer-push-up": {
+  "cue": "Lower towards one hand while the other arm stays straight, then switch.",
+  "equipment": "Bodyweight",
+  "intro": "Archer push-up is an advanced strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Advanced",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Archer push-up",
+  "steps": [
+   "Start in a very wide push-up position.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
   ],
   "v": "3"
  },
@@ -217,6 +251,23 @@
    "Curl the weight up by bending at the elbow only.",
    "Squeeze your biceps at the top.",
    "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "band-front-raise": {
+  "cue": "Raise your arms to shoulder height and lower slowly.",
+  "equipment": "Resistance band",
+  "intro": "Band front raise is a beginner-friendly strength exercise that works your shoulders (delts). Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Band front raise",
+  "steps": [
+   "Stand on a band and hold the ends in front of your thighs.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
   ],
   "v": "3"
  },
@@ -730,6 +781,23 @@
   ],
   "v": "3"
  },
+ "bayesian-cable-curl": {
+  "cue": "Curl forward keeping your elbow behind your body.",
+  "equipment": "Cable machine",
+  "intro": "Bayesian cable curl is an intermediate strength exercise that works your biceps. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Biceps",
+  "name": "Bayesian cable curl",
+  "steps": [
+   "Face away from a low pulley holding the handle behind you.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "bear-crawl": {
   "cue": "Crawl forward moving opposite hand and foot together, hips low.",
   "equipment": "Bodyweight",
@@ -761,6 +829,23 @@
    "Pull your ribs down towards your hips.",
    "Keep a straight line from head to heels.",
    "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "belt-squat": {
+  "cue": "Squat straight down with your torso upright and no load on your spine.",
+  "equipment": "Gym machine",
+  "intro": "Belt squat is an intermediate strength exercise that works your quadriceps and glutes, with your inner thighs (adductors) helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Belt squat",
+  "steps": [
+   "Attach the belt around your hips and stand on the platform.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  },
@@ -1118,6 +1203,57 @@
    "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
    "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
    "Let it swing back down and hinge to absorb it, then go straight into the next rep."
+  ],
+  "v": "3"
+ },
+ "cable-pullover": {
+  "cue": "Sweep the rope down to your thighs.",
+  "equipment": "Cable machine",
+  "intro": "Cable pullover is an intermediate strength exercise that works your lats, with your triceps helping. Pullovers work the lats and chest together through a big stretch and open up your upper body.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Lats",
+  "name": "Cable pullover",
+  "steps": [
+   "Face a high pulley holding a rope with arms straight.",
+   "Keep a slight bend in your elbows throughout.",
+   "Lower the weight back behind your head until you feel a stretch in your lats.",
+   "Pull it back over your chest using your lats.",
+   "Keep your ribs down so your lower back doesn\u2019t arch."
+  ],
+  "v": "3"
+ },
+ "cable-pushdown-with-v-bar": {
+  "cue": "Push down until your arms lock out.",
+  "equipment": "Cable machine",
+  "intro": "Cable pushdown with V-bar is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Cable pushdown with V-bar",
+  "steps": [
+   "Hold a V-bar on a high pulley with elbows at your sides.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
+ "cable-reverse-fly": {
+  "cue": "Pull your arms apart to a T shape and squeeze.",
+  "equipment": "Cable machine",
+  "intro": "Cable reverse fly is an intermediate strength exercise that works your rear shoulders and upper back. Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Rear shoulders, Upper back",
+  "name": "Cable reverse fly",
+  "steps": [
+   "Set both pulleys at shoulder height and cross the cables.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
   ],
   "v": "3"
  },
@@ -1784,6 +1920,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-front-squat": {
+  "cue": "Sit straight down between your heels.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell front squat is a beginner-friendly strength exercise that works your quadriceps, with your glutes and abs helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps",
+  "name": "Dumbbell front squat",
+  "steps": [
+   "Rest a dumbbell on each shoulder with elbows high.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
  "dumbbell-hip-thrust": {
   "cue": "Push through your heels and finish with your shins vertical.",
   "equipment": "Dumbbells, Bench",
@@ -1937,6 +2090,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-side-bend": {
+  "cue": "Bend sideways towards the weight, then use your opposite side to stand up straight.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell side bend is a beginner-friendly strength exercise that works your obliques. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Obliques",
+  "name": "Dumbbell side bend",
+  "steps": [
+   "Stand tall with a dumbbell in one hand by your side.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
+  ],
+  "v": "3"
+ },
  "dumbbell-skull-crusher": {
   "cue": "Lower the weights beside your head and press back up.",
   "equipment": "Dumbbells, Bench",
@@ -1988,6 +2158,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-squeeze-press": {
+  "cue": "Keep them squeezed together as you lower and press.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Dumbbell squeeze press is a beginner-friendly strength exercise that works your chest (pecs) and triceps. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Dumbbell squeeze press",
+  "steps": [
+   "Lie on a bench and press two dumbbells together above your chest.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
  "dumbbell-step-up": {
   "cue": "Push through the top foot only and lower back down slowly.",
   "equipment": "Dumbbells, Box or step",
@@ -2002,6 +2189,23 @@
    "Drive through the heel of the top foot to stand up tall on the box.",
    "Avoid pushing off with the bottom foot: let the top leg do the work.",
    "Lower back down slowly with control."
+  ],
+  "v": "3"
+ },
+ "dumbbell-stiff-leg-deadlift": {
+  "cue": "Hinge as far as your hamstrings allow, then stand up.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell stiff-leg deadlift is an intermediate strength exercise that works your hamstrings, with your glutes and lower back helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hamstrings",
+  "name": "Dumbbell stiff-leg deadlift",
+  "steps": [
+   "Hold dumbbells in front of your thighs with legs nearly straight.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
   ],
   "v": "3"
  },
@@ -2087,6 +2291,23 @@
    "Pull your shoulders down and back.",
    "Walk or push with short, steady steps.",
    "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
+ "fast-feet": {
+  "cue": "Patter your feet as fast as you can on the spot.",
+  "equipment": "Bodyweight",
+  "intro": "Fast feet is a beginner-friendly cardio exercise that works your calves, with your quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Fast feet",
+  "steps": [
+   "Stand in a quarter squat on the balls of your feet.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -2257,6 +2478,23 @@
    "Tuck your chin and ribs down slightly.",
    "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
    "Squeeze your glutes hard at the top for a second, then lower with control."
+  ],
+  "v": "3"
+ },
+ "glute-ham-raise": {
+  "cue": "Lower your body forward, then curl back up with your hamstrings.",
+  "equipment": "Gym machine",
+  "intro": "Glute-ham raise is an advanced strength exercise that works your hamstrings, with your glutes and calves helping. Nordic curls are one of the most researched exercises for building hamstring strength and reducing hamstring injuries.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Hamstrings",
+  "name": "Glute-ham raise",
+  "steps": [
+   "Lock your feet in the glute-ham machine with knees on the pad.",
+   "Keep a straight line from your knees to your head, with your hips extended.",
+   "Lower forwards as slowly as you possibly can.",
+   "When you can no longer control it, catch yourself with your hands like a push-up.",
+   "Use your hands to push back up, helping your hamstrings as much as you need."
   ],
   "v": "3"
  },
@@ -2753,6 +2991,23 @@
   ],
   "v": "3"
  },
+ "jogging-on-the-spot": {
+  "cue": "Jog lightly on the balls of your feet at a steady pace.",
+  "equipment": "Bodyweight",
+  "intro": "Jogging on the spot is a beginner-friendly cardio exercise that works your calves and quadriceps, with your hamstrings helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves, Quadriceps",
+  "name": "Jogging on the spot",
+  "steps": [
+   "Stand tall with relaxed arms.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "jump-rope": {
   "cue": "Turn the rope from your wrists and hop just high enough to clear it.",
   "equipment": "Skipping rope",
@@ -2889,6 +3144,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-halo": {
+  "cue": "Circle it slowly around your head, keeping it close.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell halo is a beginner-friendly mobility exercise that works your shoulders (delts), with your abs and traps helping. Mobility drills move your joints through their full range, which helps you warm up, move better and reduce stiffness.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Kettlebell halo",
+  "steps": [
+   "Hold a light kettlebell upside down by the horns at your chest.",
+   "Start with small, easy movements.",
+   "Gradually increase the range as you warm up.",
+   "Keep the movement smooth and controlled.",
+   "Work both sides evenly."
+  ],
+  "v": "3"
+ },
  "kettlebell-hip-thrust": {
   "cue": "Drive up and squeeze your glutes at the top.",
   "equipment": "Kettlebell, Bench",
@@ -2957,6 +3229,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-single-leg-deadlift": {
+  "cue": "Hinge forward, let the bell reach towards the floor and return tall.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell single-leg deadlift is an intermediate strength exercise that works your hamstrings and glutes, with your abs helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Kettlebell single-leg deadlift",
+  "steps": [
+   "Hold a kettlebell in the hand opposite your standing leg.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
  "kettlebell-snatch": {
   "cue": "Drive your hips and punch the bell overhead so it flips softly onto your forearm.",
   "equipment": "Kettlebell",
@@ -2974,6 +3263,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-sumo-deadlift": {
+  "cue": "Sit down to grip it, then stand tall pushing your knees out.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell sumo deadlift is a beginner-friendly strength exercise that works your glutes and inner thighs (adductors), with your hamstrings and quadriceps helping. Deadlifts are one of the best full-body strength builders, training your legs, glutes, back and grip together.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes, Inner thighs (adductors)",
+  "name": "Kettlebell sumo deadlift",
+  "steps": [
+   "Stand wide with toes out and the kettlebell between your feet.",
+   "Take a deep breath and brace your stomach hard.",
+   "Pull your shoulders down and back to take the slack out of the weight.",
+   "Push the floor away with your legs while keeping the weight close to your body.",
+   "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
  "kettlebell-swing": {
   "cue": "Hike the bell back between your legs, then snap your hips forward so it floats to chest height.",
   "equipment": "Kettlebell",
@@ -2988,6 +3294,23 @@
    "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
    "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
    "Let it swing back down and hinge to absorb it, then go straight into the next rep."
+  ],
+  "v": "3"
+ },
+ "kettlebell-windmill": {
+  "cue": "Push your hips out and reach your free hand down your leg while watching the bell.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell windmill is an advanced strength exercise that works your obliques and shoulders (delts), with your hamstrings helping. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Advanced",
+  "muscles": "Obliques, Shoulders (delts)",
+  "name": "Kettlebell windmill",
+  "steps": [
+   "Press a kettlebell overhead and turn your feet away from it.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
   ],
   "v": "3"
  },
@@ -3056,6 +3379,23 @@
    "Pull your ribs down towards your hips.",
    "Keep a straight line from head to heels.",
    "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "kroc-row": {
+  "cue": "Row with a little body English for high reps, controlling the lowering.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Kroc row is an advanced strength exercise that works your lats and upper back, with your biceps and forearms and grip helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Advanced",
+  "muscles": "Lats, Upper back",
+  "name": "Kroc row",
+  "steps": [
+   "Brace one hand on a bench and hold a heavy dumbbell.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -3141,6 +3481,23 @@
    "Pull your shoulders down first, then drive your elbows down.",
    "Bring the handle to your upper chest or thighs, depending on the exercise.",
    "Let it return slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "lateral-bounds": {
+  "cue": "Jump sideways as far as you can and stick the landing on the other leg.",
+  "equipment": "Bodyweight",
+  "intro": "Lateral bounds are an intermediate plyometric exercise that works your glutes and quadriceps, with your outer hips (abductors) helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Lateral bounds",
+  "steps": [
+   "Stand on one leg in a quarter squat.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
   ],
   "v": "3"
  },
@@ -3450,6 +3807,40 @@
   ],
   "v": "3"
  },
+ "marching-on-the-spot": {
+  "cue": "March on the spot, lifting each knee and swinging the opposite arm.",
+  "equipment": "Bodyweight",
+  "intro": "Marching on the spot is a beginner-friendly cardio exercise that works your hip flexors and quadriceps, with your calves helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hip flexors, Quadriceps",
+  "name": "Marching on the spot",
+  "steps": [
+   "Stand tall with arms by your sides.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "meadows-row": {
+  "cue": "Row the bar end up beside your hip with an overhand grip.",
+  "equipment": "Landmine",
+  "intro": "Meadows row is an intermediate strength exercise that works your lats and upper back, with your biceps helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Lats, Upper back",
+  "name": "Meadows row",
+  "steps": [
+   "Stand side-on to the end of a landmine bar in a staggered stance.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "medicine-ball-slam": {
   "cue": "Slam the ball down as hard as you can, bending at the hips, then pick it up.",
   "equipment": "Medicine ball",
@@ -3481,6 +3872,23 @@
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
    "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "muscle-up": {
+  "cue": "Pull explosively, turn your wrists over the bar and press to the top.",
+  "equipment": "Pull-up bar",
+  "intro": "Muscle-up is an advanced plyometric exercise that works your lats, chest (pecs) and triceps, with your biceps and shoulders (delts) helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Advanced",
+  "muscles": "Lats, Chest (pecs), Triceps",
+  "name": "Muscle-up",
+  "steps": [
+   "Hang from the bar with a false grip.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
   ],
   "v": "3"
  },
@@ -3773,6 +4181,23 @@
   ],
   "v": "3"
  },
+ "plank-pull-through": {
+  "cue": "Reach under your body to drag the dumbbell to the other side without rotating.",
+  "equipment": "Dumbbells",
+  "intro": "Plank pull-through is an intermediate strength exercise that works your abs and obliques, with your shoulders (delts) helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs, Obliques",
+  "name": "Plank pull-through",
+  "steps": [
+   "Hold a high plank with a dumbbell beside one hand.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
  "plank-saw": {
   "cue": "Rock your body forwards and backwards a few inches using your shoulders.",
   "equipment": "Bodyweight",
@@ -3855,6 +4280,23 @@
    "Pull your shoulders down and back.",
    "Walk or push with short, steady steps.",
    "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
+ "plyometric-push-up": {
+  "cue": "Push up hard enough for your hands to leave the floor and land softly.",
+  "equipment": "Bodyweight",
+  "intro": "Plyometric push-up is an advanced plyometric exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Advanced",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Plyometric push-up",
+  "steps": [
+   "Start in a high plank.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
   ],
   "v": "3"
  },
@@ -3953,6 +4395,23 @@
   "name": "Push-up",
   "steps": [
    "Start in a high plank with hands slightly wider than shoulders.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "push-up-plus": {
+  "cue": "Push your shoulder blades apart at the top, then let them sink together.",
+  "equipment": "Bodyweight",
+  "intro": "Push-up plus are a beginner-friendly strength exercise that works your upper back and chest (pecs), with your shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Chest (pecs)",
+  "name": "Push-up plus",
+  "steps": [
+   "Start in a high plank.",
    "Brace your stomach and squeeze your glutes so your body is one straight line.",
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
@@ -4062,6 +4521,23 @@
   ],
   "v": "3"
  },
+ "reverse-nordic": {
+  "cue": "Lean back slowly from your knees as far as you can control, then return.",
+  "equipment": "Bodyweight",
+  "intro": "Reverse Nordic is an advanced strength exercise that works your quadriceps, with your hip flexors helping. Machine and isolation leg exercises let you train your quads hard with a fixed path, which is great for beginners and for adding volume safely.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps",
+  "name": "Reverse Nordic",
+  "steps": [
+   "Kneel upright on a soft mat with your body in a straight line.",
+   "Set the machine so the joint you are moving lines up with its pivot point.",
+   "Move through a smooth, full range of motion without bouncing.",
+   "Pause briefly at the hardest point of each rep.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
  "reverse-pec-deck": {
   "cue": "Sweep your arms back in a wide arc and squeeze your upper back.",
   "equipment": "Gym machine",
@@ -4130,6 +4606,23 @@
   ],
   "v": "3"
  },
+ "safety-bar-squat": {
+  "cue": "Stay upright and drive your upper back into the pad as you stand.",
+  "equipment": "Barbell",
+  "intro": "Safety bar squat is an intermediate strength exercise that works your quadriceps and glutes, with your upper back and abs helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Safety bar squat",
+  "steps": [
+   "Set the safety squat bar on your upper back and hold the handles in front.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
  "scapular-pull-up": {
   "cue": "Without bending your elbows, pull your shoulders down and back to lift slightly.",
   "equipment": "Pull-up bar",
@@ -4161,6 +4654,23 @@
    "Lift your legs under control.",
    "Curl your pelvis up slightly at the top to finish with your abs.",
    "Lower slowly without letting your back arch."
+  ],
+  "v": "3"
+ },
+ "seal-jack": {
+  "cue": "Jump your feet out as you open your arms wide, then clap them back in.",
+  "equipment": "Bodyweight",
+  "intro": "Seal jack is a beginner-friendly cardio exercise that works your calves and chest (pecs), with your shoulders (delts) helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves, Chest (pecs)",
+  "name": "Seal jack",
+  "steps": [
+   "Stand with arms out in front at shoulder height.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -4399,6 +4909,23 @@
    "Pull your ribs down towards your hips.",
    "Keep a straight line from head to heels.",
    "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "single-arm-cable-pushdown": {
+  "cue": "Push down until your arm is straight and squeeze.",
+  "equipment": "Cable machine",
+  "intro": "Single-arm cable pushdown is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Single-arm cable pushdown",
+  "steps": [
+   "Hold a single handle on a high pulley.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
   ],
   "v": "3"
  },
@@ -4708,6 +5235,23 @@
   ],
   "v": "3"
  },
+ "spider-curl": {
+  "cue": "Curl the weights up without moving your upper arms.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Spider curl is an intermediate strength exercise that works your biceps. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Biceps",
+  "name": "Spider curl",
+  "steps": [
+   "Lie face down on an incline bench with arms hanging.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "spiderman-push-up": {
   "cue": "As you lower, bring one knee out to your elbow, then switch sides each rep.",
   "equipment": "Bodyweight",
@@ -4742,6 +5286,23 @@
   ],
   "v": "3"
  },
+ "sprint-intervals": {
+  "cue": "Sprint hard for the work time, then walk or jog to recover.",
+  "equipment": "Bodyweight",
+  "intro": "Sprint intervals are an intermediate cardio exercise that works your hamstrings and quadriceps, with your glutes and calves helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hamstrings, Quadriceps",
+  "name": "Sprint intervals",
+  "steps": [
+   "Warm up well and mark out a straight track.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "squat-thrust": {
   "cue": "Jump your feet back to a plank and jump them back in.",
   "equipment": "Bodyweight",
@@ -4756,6 +5317,23 @@
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
    "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "squat-to-calf-raise": {
+  "cue": "Squat down, stand up and rise onto your toes at the top.",
+  "equipment": "Bodyweight",
+  "intro": "Squat to calf raise is a beginner-friendly strength exercise that works your quadriceps and calves, with your glutes helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Calves",
+  "name": "Squat to calf raise",
+  "steps": [
+   "Stand with feet hip-width apart.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  },
@@ -4790,6 +5368,23 @@
    "Curl your heels towards your glutes as far as you can.",
    "Squeeze your hamstrings at the top.",
    "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "stability-ball-pass": {
+  "cue": "Pass the ball from your hands to your feet in a V-up, then lower and pass it back.",
+  "equipment": "Stability ball",
+  "intro": "Stability ball pass is an intermediate strength exercise that works your abs, with your hip flexors helping. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Stability ball pass",
+  "steps": [
+   "Lie on your back holding a stability ball overhead.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
   ],
   "v": "3"
  },
@@ -5184,6 +5779,23 @@
   ],
   "v": "3"
  },
+ "tate-press": {
+  "cue": "Bend your elbows out so the weights touch your chest, then press up.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Tate press is an intermediate strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Triceps",
+  "name": "Tate press",
+  "steps": [
+   "Lie on a bench holding dumbbells above your chest, palms facing your feet.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
  "thread-the-needle": {
   "cue": "Slide one arm under your body along the floor and rest your shoulder down.",
   "equipment": "Bodyweight",
@@ -5232,6 +5844,23 @@
    "Curl your ribs towards your hips, lifting your shoulders.",
    "Pause and squeeze your abs at the top.",
    "Lower slowly with control."
+  ],
+  "v": "3"
+ },
+ "toe-touch-walk": {
+  "cue": "Kick one straight leg up to tap your opposite hand, alternating each step.",
+  "equipment": "Bodyweight",
+  "intro": "Toe touch walk is a beginner-friendly mobility exercise that works your hamstrings. Mobility drills move your joints through their full range, which helps you warm up, move better and reduce stiffness.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Toe touch walk",
+  "steps": [
+   "Walk forward with arms reaching in front.",
+   "Start with small, easy movements.",
+   "Gradually increase the range as you warm up.",
+   "Keep the movement smooth and controlled.",
+   "Work both sides evenly."
   ],
   "v": "3"
  },
@@ -5490,6 +6119,23 @@
   ],
   "v": "3"
  },
+ "wide-grip-pull-up": {
+  "cue": "Pull your chest to the bar and lower all the way.",
+  "equipment": "Pull-up bar",
+  "intro": "Wide-grip pull-up is an advanced strength exercise that works your lats, with your upper back and biceps helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Advanced",
+  "muscles": "Lats",
+  "name": "Wide-grip pull-up",
+  "steps": [
+   "Hang with hands well wider than shoulders.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
  "wide-push-up": {
   "cue": "Lower until your chest is level with your hands.",
   "equipment": "Bodyweight",
@@ -5575,6 +6221,23 @@
   ],
   "v": "3"
  },
+ "z-press": {
+  "cue": "Press overhead without leaning back.",
+  "equipment": "Barbell",
+  "intro": "Z press is an advanced strength exercise that works your shoulders (delts), with your triceps and abs helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Shoulders (delts)",
+  "name": "Z press",
+  "steps": [
+   "Sit on the floor with legs straight and the bar on your shoulders.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
  "zercher-squat": {
   "cue": "Stay upright and keep the bar tight to your body throughout.",
   "equipment": "Barbell",
@@ -5589,6 +6252,23 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "zottman-curl": {
+  "cue": "Curl up, turn your palms down at the top and lower slowly.",
+  "equipment": "Dumbbells",
+  "intro": "Zottman curl is an intermediate strength exercise that works your biceps and forearms and grip. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Biceps, Forearms and grip",
+  "name": "Zottman curl",
+  "steps": [
+   "Hold dumbbells with palms forward.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  }
