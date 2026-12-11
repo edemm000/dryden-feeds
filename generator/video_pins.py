@@ -265,11 +265,15 @@ def main() -> int:
     ap.add_argument("--media-base", default="https://edemm000.github.io/dryden-feeds/videos")
     ap.add_argument("--seconds", type=int, default=DEMO_SECONDS)
     ap.add_argument("--skip-existing", action="store_true", help="skip exercises already built with this design version")
+    ap.add_argument("--max", type=int, default=0, help="build at most this many videos in this run")
     args = ap.parse_args()
 
     handles = list(args.handles)
     if args.handles_file:
-        handles += [l.strip() for l in Path(args.handles_file).read_text().splitlines() if l.strip()]
+        handles += [l.strip() for l in Path(args.handles_file).read_text().splitlines()
+                    if l.strip() and not l.startswith("#")]
+    if "ALL" in handles:        # every published exercise, straight from Shopify
+        handles = [h for h in handles if h != "ALL"] + all_exercise_handles()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     manifest_path = out / "manifest.json"
@@ -279,6 +283,9 @@ def main() -> int:
         handles = [h for h in dict.fromkeys(handles)
                    if not ((out / f"{h}.mp4").exists() and manifest.get(h, {}).get("v") == VIDEO_VERSION)]
         print(f"To build: {len(handles)}")
+    if args.max:
+        handles = handles[:args.max]
+    Path(out / ".last_batch").write_text(str(len(handles)))
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -302,6 +309,16 @@ def main() -> int:
     manifest_path.write_text(json.dumps(manifest, indent=1, sort_keys=True))
     write_csv(manifest, out, args.board, args.media_base)
     return 0
+
+
+def all_exercise_handles() -> list[str]:
+    import build_feeds as bf
+    cfg = json.loads(bf.CONFIG_PATH.read_text())
+    shop = bf.Shopify(cfg["site"]["shop_domain"], cfg["site"]["api_version"])
+    q = """query($after: String) { metaobjects(type: "exercise", first: 100, after: $after) {
+      pageInfo { hasNextPage endCursor } nodes { handle capabilities { publishable { status } } } } }"""
+    return [n["handle"] for n in shop.paginate(q, "metaobjects")
+            if ((n.get("capabilities") or {}).get("publishable") or {}).get("status", "ACTIVE") == "ACTIVE"]
 
 
 def write_csv(manifest: dict, out: Path, board: str, media_base: str) -> None:

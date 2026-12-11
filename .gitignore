@@ -1,3 +1,4 @@
 public/
 .cache/
 __pycache__/
+.last_batch

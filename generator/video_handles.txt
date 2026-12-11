@@ -1,10 +1,2 @@
-bodyweight-squat
-push-up
-forearm-plank
-glute-bridge
-forward-lunge
-romanian-deadlift
-burpee
-jumping-jacks
-crunch
-barbell-back-squat
+# Exercises to make video Pins for (one handle per line). ALL = every published exercise.
+ALL

@@ -16,7 +16,7 @@ concurrency:
 jobs:
   videos:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,17 +37,20 @@ jobs:
           git fetch --depth 1 origin +gh-pages:refs/remotes/origin/gh-pages
           git worktree add -B gh-pages site origin/gh-pages
 
-      - name: Record and build the videos
-        timeout-minutes: 300
+      - name: Record, build and publish the videos (in batches of 40)
+        timeout-minutes: 340
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
         run: |
           mkdir -p site/videos
-          python generator/video_pins.py --out site/videos --handles-file generator/video_handles.txt --skip-existing
-
-      - name: Publish
-        run: |
-          cd site
-          git pull -q --rebase origin gh-pages || true
-          git add -A videos
-          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
-          git commit -q -m "Video Pins $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -q origin HEAD:gh-pages
+          for batch in $(seq 1 20); do
+            python generator/video_pins.py --out site/videos --handles-file generator/video_handles.txt --skip-existing --max 40
+            n=$(cat site/videos/.last_batch); rm -f site/videos/.last_batch
+            (cd site && git add -A videos && if ! git diff --cached --quiet; then
+               git commit -q -m "Video Pins batch $batch $(date -u +%Y-%m-%dT%H:%MZ)"
+               git pull -q --rebase origin gh-pages || true
+               git push -q origin HEAD:gh-pages; fi)
+            echo "Batch $batch: $n videos"
+            [ "$n" -eq 0 ] && break
+          done
