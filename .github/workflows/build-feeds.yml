@@ -75,6 +75,7 @@ jobs:
               echo "No content changes - nothing to publish."; exit 0
             fi
             git commit -q -m "Feeds $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull -q --rebase origin gh-pages || true
             git push -q origin HEAD:gh-pages
           else
             cd public
