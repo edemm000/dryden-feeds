@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: build-feeds          # never runs at the same time as the feed build
+  group: video-pins
   cancel-in-progress: false
 
 jobs:
@@ -22,10 +22,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: |
+      - name: Install tools
+        timeout-minutes: 10
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
           pip install pillow==11.* playwright==1.*
-          python -m playwright install --with-deps chromium
-          sudo apt-get install -y ffmpeg >/dev/null
+          python -m playwright install chromium
+          ffmpeg -version | head -1
 
       - name: Get the published site
         run: |
@@ -35,6 +39,7 @@ jobs:
           git worktree add -B gh-pages site origin/gh-pages
 
       - name: Record and build the videos
+        timeout-minutes: 300
         run: |
           mkdir -p site/videos
           python generator/video_pins.py --out site/videos --handles-file generator/video_handles.txt --skip-existing
@@ -42,6 +47,7 @@ jobs:
       - name: Publish
         run: |
           cd site
+          git pull -q --rebase origin gh-pages || true
           git add -A videos
           if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
           git commit -q -m "Video Pins $(date -u +%Y-%m-%dT%H:%MZ)"
