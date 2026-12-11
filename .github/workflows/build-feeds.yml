@@ -24,7 +24,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -41,14 +41,24 @@ jobs:
           key: image-checks-${{ github.run_id }}
           restore-keys: image-checks-
 
+      - name: Get the previous build (so unchanged Pin images are reused)
+        run: |
+          git config --global user.name "dryden-feeds-bot"
+          git config --global user.email "dryden-feeds-bot@users.noreply.github.com"
+          if git ls-remote --exit-code origin gh-pages >/dev/null 2>&1; then
+            git fetch --depth 1 origin +gh-pages:refs/remotes/origin/gh-pages
+            git worktree add -B gh-pages site origin/gh-pages
+          fi
+
       - name: Build feeds
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
         run: |
-          LIMIT_ARG=""
-          if [ -n "${{ github.event.inputs.limit }}" ]; then LIMIT_ARG="--limit ${{ github.event.inputs.limit }}"; fi
-          python generator/build_feeds.py --out public $LIMIT_ARG
+          ARGS="--out public"
+          if [ -d site ]; then ARGS="$ARGS --reuse site"; fi
+          if [ -n "${{ github.event.inputs.limit }}" ]; then ARGS="$ARGS --limit ${{ github.event.inputs.limit }}"; fi
+          python generator/build_feeds.py $ARGS
 
       - name: Validate feeds (stops the deploy if any feed is invalid)
         run: python generator/validate_feeds.py public
@@ -56,22 +66,23 @@ jobs:
       - name: Publish to gh-pages only if something changed
         run: |
           set -e
-          git config --global user.name "dryden-feeds-bot"
-          git config --global user.email "dryden-feeds-bot@users.noreply.github.com"
           touch public/.nojekyll
-          if git ls-remote --exit-code origin gh-pages >/dev/null 2>&1; then
-            git fetch --depth 1 origin gh-pages
-            mkdir -p /tmp/old && git archive origin/gh-pages | tar -x -C /tmp/old
-            # Compare everything except the timestamp inside stats.json
-            if diff -rq --exclude=stats.json --exclude=validation.json /tmp/old public >/dev/null 2>&1; then
+          if [ -d site ]; then
+            rsync -a --delete --exclude .git public/ site/
+            cd site
+            git add -A
+            if git diff --cached --quiet -- . ':!stats.json' ':!validation.json'; then
               echo "No content changes - nothing to publish."; exit 0
             fi
+            git commit -q -m "Feeds $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:gh-pages
+          else
+            cd public
+            git init -q -b gh-pages
+            git add -A
+            git commit -q -m "Feeds $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
           fi
-          cd public
-          git init -q -b gh-pages
-          git add -A
-          git commit -q -m "Feeds $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
           echo "Published."
 
       - name: Monthly keep-alive (GitHub pauses schedules after 60 idle days)

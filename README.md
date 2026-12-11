@@ -137,7 +137,7 @@ title, handle or image, and the same item has the same GUID in every feed.
   work when Pinterest or a reader fetches a feed.
 
 ## Number of items
-- Default: the 50 newest eligible items per feed (`defaults.limit` in
+- Default: every eligible item (`defaults.limit` is 0, meaning no limit, in
   `feeds_config.json`).
 - Per feed: add `"limit": 100` to that feed's entry.
 - One-off: Actions → Run workflow → enter a number.

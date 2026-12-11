@@ -11,7 +11,7 @@
   },
 
   "defaults": {
-    "limit": 50,
+    "limit": 0,
     "require_image": true,
     "min_image_width": 600,
     "fallback_image": null,

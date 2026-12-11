@@ -37,6 +37,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 CONFIG_PATH = HERE / "feeds_config.json"
 sys.path.insert(0, str(HERE))
+PIN_VERSION = "1"  # bump to redraw every Pin image after a design change
 
 # --------------------------------------------------------------------------
 # Shopify Admin API
@@ -523,6 +524,7 @@ def main() -> int:
     ap.add_argument("--limit", type=int)
     ap.add_argument("--from-survey")
     ap.add_argument("--no-image-check", action="store_true")
+    ap.add_argument("--reuse", help="previous build folder; unchanged Pin images are copied from it")
     ap.add_argument("--now", help="ISO time to use as 'now' (testing)")
     args = ap.parse_args()
 
@@ -566,11 +568,11 @@ def main() -> int:
 
     in_any_feed: list[Item] = []
     for feed in cfg["feeds"]:
-        limit = args.limit or feed.get("limit") or d["limit"]
+        limit = args.limit if args.limit is not None else feed.get("limit", d["limit"])
         topical = [i for i in items if matches(i, feed["match"])]
         eligible = [i for i in topical if not i.exclude_reason]
         eligible.sort(key=lambda i: (i.date, i.guid), reverse=True)
-        chosen = eligible[:limit]
+        chosen = eligible[:limit] if limit else eligible
         in_any_feed += chosen
         xml = render_feed(feed, chosen, cfg)
         path = out_dir / f"{feed['slug']}.xml"
@@ -584,18 +586,40 @@ def main() -> int:
             "content_hash": hashlib.sha256(xml.encode()).hexdigest()[:16]}
 
     # Make the branded Pin images for every item that is in a feed and needs one.
+    # An image is only redrawn when its title or style changes: unchanged ones are
+    # copied from the previous build (--reuse), so a run stays quick.
     needed = {i.guid: i for i in in_any_feed if i.image and i.image.get("generated")}
+    pin_dir = Path(args.out) / "pins"
+    reuse_dir = Path(args.reuse) / "pins" if args.reuse else None
+    old_manifest = {}
+    if reuse_dir and (reuse_dir / "manifest.json").exists():
+        old_manifest = json.loads((reuse_dir / "manifest.json").read_text())
+    manifest, drawn, reused = {}, 0, 0
     if needed:
+        import shutil
         from pins import make_pin, style_for
-        pin_dir = Path(args.out) / "pins"
+        pin_dir.mkdir(parents=True, exist_ok=True)
         for guid, it in needed.items():
             style = style_for(it.kind, it.title, it.tags, it.suffix or "", it.mo_type or "", it.handle)
-            make_pin(it.title, style, pin_dir / f"{guid}.jpg", seed=int(hashlib.md5(guid.encode()).hexdigest()[:6], 16))
-        # Remove Pins of items that have left every feed.
-        for f in pin_dir.glob("*.jpg"):
+            key = hashlib.sha1(f"{PIN_VERSION}|{style}|{it.title}".encode()).hexdigest()[:16]
+            manifest[guid] = key
+            target = pin_dir / f"{guid}.jpg"
+            if target.exists() and old_manifest.get(guid) == key:
+                reused += 1
+                continue
+            src = reuse_dir / f"{guid}.jpg" if reuse_dir else None
+            if src and src.exists() and old_manifest.get(guid) == key:
+                shutil.copyfile(src, target)
+                reused += 1
+                continue
+            make_pin(it.title, style, target, seed=int(hashlib.md5(guid.encode()).hexdigest()[:6], 16))
+            drawn += 1
+    if pin_dir.exists():
+        for f in pin_dir.glob("*.jpg"):   # items that have left every feed
             if f.stem not in needed:
                 f.unlink()
-    stats["pin_images"] = {"generated": len(needed),
+        (pin_dir / "manifest.json").write_text(json.dumps(manifest, sort_keys=True))
+    stats["pin_images"] = {"generated": len(needed), "drawn_this_run": drawn, "reused": reused,
                            "real_photos": len({i.guid for i in in_any_feed if i.image and not i.image.get("generated")})}
 
     (Path(args.out) / "stats.json").write_text(json.dumps(stats, indent=2) + "\n")
