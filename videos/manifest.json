@@ -1,4 +1,89 @@
 {
+ "banded-clamshell": {
+  "cue": "Open the top knee against the band and lower with control.",
+  "equipment": "Resistance band",
+  "intro": "Banded clamshell is a beginner-friendly strength exercise that works your outer hips (abductors) and glutes. Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Outer hips (abductors), Glutes",
+  "name": "Banded clamshell",
+  "steps": [
+   "Loop a mini band above your knees and lie on your side with knees bent.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "banded-good-morning": {
+  "cue": "Push your hips back against the band and stand up by squeezing your glutes.",
+  "equipment": "Resistance band",
+  "intro": "Banded good morning is a beginner-friendly strength exercise that works your hamstrings and glutes, with your lower back helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Banded good morning",
+  "steps": [
+   "Stand on the band and loop the other end behind your neck and shoulders.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "banded-hamstring-curl": {
+  "cue": "Curl the heel to your glutes against the band.",
+  "equipment": "Resistance band",
+  "intro": "Banded hamstring curl is a beginner-friendly strength exercise that works your hamstrings. Leg curls isolate the hamstrings, which helps protect the knees and balances out quad-dominant training like squats.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Banded hamstring curl",
+  "steps": [
+   "Anchor a band low, loop it around one ankle and lie face down.",
+   "Keep your hips pressed down and still.",
+   "Curl your heels towards your glutes as far as you can.",
+   "Squeeze your hamstrings at the top.",
+   "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "banded-lateral-walk": {
+  "cue": "Step sideways keeping your feet apart and the band tight.",
+  "equipment": "Resistance band",
+  "intro": "Banded lateral walk is a beginner-friendly strength exercise that works your outer hips (abductors) and glutes, with your quadriceps helping. Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Outer hips (abductors), Glutes",
+  "name": "Banded lateral walk",
+  "steps": [
+   "Loop a mini band above your knees and sit in a quarter squat.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "banded-monster-walk": {
+  "cue": "Step diagonally forward, keeping tension on the band with every step.",
+  "equipment": "Resistance band",
+  "intro": "Banded monster walk is a beginner-friendly strength exercise that works your outer hips (abductors) and glutes, with your quadriceps helping. Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Outer hips (abductors), Glutes",
+  "name": "Banded monster walk",
+  "steps": [
+   "Loop a mini band around your ankles or above your knees and sit in a quarter squat.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
  "banded-squat": {
   "cue": "Squat against the band and stand up fast, keeping tension at the top.",
   "equipment": "Resistance band",
@@ -50,6 +135,40 @@
   ],
   "v": "3"
  },
+ "barbell-glute-bridge": {
+  "cue": "Lift the bar with your hips and pause at the top.",
+  "equipment": "Barbell",
+  "intro": "Barbell glute bridge is an intermediate strength exercise that works your glutes, with your hamstrings helping. Bridges and hip thrusts are among the best exercises for building the glutes, and they are gentle on your lower back and knees.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes",
+  "name": "Barbell glute bridge",
+  "steps": [
+   "Sit on the floor and roll a padded bar over your hips, then lie back.",
+   "Plant your feet so your shins are vertical at the top.",
+   "Tuck your chin and ribs down slightly.",
+   "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+   "Squeeze your glutes hard at the top for a second, then lower with control."
+  ],
+  "v": "3"
+ },
+ "barbell-hip-thrust": {
+  "cue": "Drive your hips up until your body is flat from shoulders to knees, chin tucked.",
+  "equipment": "Barbell, Bench",
+  "intro": "Barbell hip thrust is an intermediate strength exercise that works your glutes, with your hamstrings and quadriceps helping. Bridges and hip thrusts are among the best exercises for building the glutes, and they are gentle on your lower back and knees.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes",
+  "name": "Barbell hip thrust",
+  "steps": [
+   "Sit with your upper back against a bench and a padded bar across your hips.",
+   "Plant your feet so your shins are vertical at the top.",
+   "Tuck your chin and ribs down slightly.",
+   "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+   "Squeeze your glutes hard at the top for a second, then lower with control."
+  ],
+  "v": "3"
+ },
  "barbell-reverse-lunge": {
   "cue": "Step back with control and keep your torso upright as you lower.",
   "equipment": "Barbell",
@@ -64,6 +183,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "bodyweight-hip-thrust": {
+  "cue": "Lift your hips, pause and lower slowly.",
+  "equipment": "Bench",
+  "intro": "Bodyweight hip thrust is a beginner-friendly strength exercise that works your glutes, with your hamstrings helping. Bridges and hip thrusts are among the best exercises for building the glutes, and they are gentle on your lower back and knees.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Bodyweight hip thrust",
+  "steps": [
+   "Rest your upper back on a bench or sofa with feet flat.",
+   "Plant your feet so your shins are vertical at the top.",
+   "Tuck your chin and ribs down slightly.",
+   "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+   "Squeeze your glutes hard at the top for a second, then lower with control."
   ],
   "v": "3"
  },
@@ -169,6 +305,57 @@
   ],
   "v": "3"
  },
+ "clamshell": {
+  "cue": "Keep your feet together and lift your top knee without rolling your hips back.",
+  "equipment": "Bodyweight",
+  "intro": "Clamshell is a beginner-friendly strength exercise that works your outer hips (abductors) and glutes. Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Outer hips (abductors), Glutes",
+  "name": "Clamshell",
+  "steps": [
+   "Lie on your side with knees bent and stacked, heels together.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "conventional-deadlift": {
+  "cue": "Brace, pull the slack out of the bar, then push the floor away and stand tall.",
+  "equipment": "Barbell",
+  "intro": "Conventional deadlift is an intermediate strength exercise that works your glutes, hamstrings and lower back, with your quadriceps, traps, forearms and grip and lats helping. Deadlifts are one of the best full-body strength builders, training your legs, glutes, back and grip together.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Hamstrings, Lower back",
+  "name": "Conventional deadlift",
+  "steps": [
+   "Stand with the bar over your mid-foot, grip just outside your shins and shins touching the bar.",
+   "Take a deep breath and brace your stomach hard.",
+   "Pull your shoulders down and back to take the slack out of the weight.",
+   "Push the floor away with your legs while keeping the weight close to your body.",
+   "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
+ "copenhagen-plank": {
+  "cue": "Lift your hips so your body is straight and hold.",
+  "equipment": "Bench",
+  "intro": "Copenhagen plank is an advanced strength exercise that works your inner thighs (adductors) and obliques, with your abs helping. Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Inner thighs (adductors), Obliques",
+  "name": "Copenhagen plank",
+  "steps": [
+   "Lie on your side with your top leg resting on a bench and your forearm on the floor.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
  "cossack-squat": {
   "cue": "Shift onto one leg and sit deep while the other leg stays straight with toes pointing up.",
   "equipment": "Bodyweight",
@@ -237,6 +424,23 @@
   ],
   "v": "3"
  },
+ "donkey-kick": {
+  "cue": "Keep the knee bent and kick one foot up towards the ceiling, squeezing your glute.",
+  "equipment": "Bodyweight",
+  "intro": "Donkey kick is a beginner-friendly strength exercise that works your glutes, with your hamstrings helping. Kickbacks and hydrants isolate the glutes so you can strengthen them without loading your spine.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Donkey kick",
+  "steps": [
+   "Kneel on all fours with hands under shoulders and knees under hips.",
+   "Brace your stomach so your lower back stays flat.",
+   "Move the working leg slowly from the hip.",
+   "Squeeze your glute hard at the top for a second.",
+   "Return slowly without letting your knee rest."
+  ],
+  "v": "3"
+ },
  "dumbbell-bulgarian-split-squat": {
   "cue": "Drop your back knee straight down and drive up through your front foot.",
   "equipment": "Dumbbells, Bench",
@@ -251,6 +455,57 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "dumbbell-calf-raise": {
+  "cue": "Pause at the top and bottom of every rep.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell calf raise is a beginner-friendly strength exercise that works your calves, with your forearms and grip helping. Strong calves help with running, jumping and walking, and support your ankles and knees.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Dumbbell calf raise",
+  "steps": [
+   "Hold dumbbells by your sides and stand on a step.",
+   "Keep your knees straight but not locked unless the exercise says otherwise.",
+   "Rise up onto the balls of your feet as high as you can.",
+   "Pause for a second at the top.",
+   "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "dumbbell-deadlift": {
+  "cue": "Hinge down with a flat back, grab the weights and stand tall.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell deadlift is a beginner-friendly strength exercise that works your glutes and hamstrings, with your quadriceps and forearms and grip helping. Deadlifts are one of the best full-body strength builders, training your legs, glutes, back and grip together.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes, Hamstrings",
+  "name": "Dumbbell deadlift",
+  "steps": [
+   "Stand with dumbbells on the floor beside your feet.",
+   "Take a deep breath and brace your stomach hard.",
+   "Pull your shoulders down and back to take the slack out of the weight.",
+   "Push the floor away with your legs while keeping the weight close to your body.",
+   "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
+ "dumbbell-hip-thrust": {
+  "cue": "Push through your heels and finish with your shins vertical.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Dumbbell hip thrust is a beginner-friendly strength exercise that works your glutes, with your hamstrings helping. Bridges and hip thrusts are among the best exercises for building the glutes, and they are gentle on your lower back and knees.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Dumbbell hip thrust",
+  "steps": [
+   "Rest your upper back on a bench and hold a dumbbell on your hips.",
+   "Plant your feet so your shins are vertical at the top.",
+   "Tuck your chin and ribs down slightly.",
+   "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+   "Squeeze your glutes hard at the top for a second, then lower with control."
   ],
   "v": "3"
  },
@@ -339,6 +594,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-swing": {
+  "cue": "Hinge and swing it back between your legs, then drive your hips through.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell swing is an intermediate plyometric exercise that works your glutes and hamstrings, with your lower back and abs helping. Swings train explosive hip power and conditioning together, and they are brilliant for building strong glutes and hamstrings.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Hamstrings",
+  "name": "Dumbbell swing",
+  "steps": [
+   "Hold one dumbbell by the end with both hands.",
+   "Hike the weight back between your legs like a football snap.",
+   "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
+   "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
+   "Let it swing back down and hinge to absorb it, then go straight into the next rep."
+  ],
+  "v": "3"
+ },
  "forearm-plank": {
   "cue": "Squeeze your glutes, tuck your ribs down and hold a straight line from head to heels.",
   "equipment": "Bodyweight",
@@ -370,6 +642,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "frog-pump": {
+  "cue": "Squeeze your glutes to lift your hips in short, fast reps.",
+  "equipment": "Bodyweight",
+  "intro": "Frog pump is a beginner-friendly strength exercise that works your glutes, with your inner thighs (adductors) helping. Bridges and hip thrusts are among the best exercises for building the glutes, and they are gentle on your lower back and knees.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Frog pump",
+  "steps": [
+   "Lie on your back with the soles of your feet together and knees falling out.",
+   "Plant your feet so your shins are vertical at the top.",
+   "Tuck your chin and ribs down slightly.",
+   "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+   "Squeeze your glutes hard at the top for a second, then lower with control."
   ],
   "v": "3"
  },
@@ -407,6 +696,23 @@
   ],
   "v": "3"
  },
+ "good-morning": {
+  "cue": "Hinge forward until your torso is nearly parallel, then drive your hips forward to stand.",
+  "equipment": "Barbell",
+  "intro": "Good morning is an advanced strength exercise that works your hamstrings and lower back, with your glutes helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Hamstrings, Lower back",
+  "name": "Good morning",
+  "steps": [
+   "Set the bar on your upper back as for a squat and unlock your knees.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
  "hack-squat": {
   "cue": "Go as deep as you can control, then press through your mid-foot.",
   "equipment": "Gym machine",
@@ -438,6 +744,40 @@
    "Move through a smooth, full range of motion without bouncing.",
    "Pause briefly at the hardest point of each rep.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "hip-abduction-machine": {
+  "cue": "Push your knees apart, pause and return slowly.",
+  "equipment": "Gym machine",
+  "intro": "Hip abduction machine is a beginner-friendly strength exercise that works your outer hips (abductors) and glutes. Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Outer hips (abductors), Glutes",
+  "name": "Hip abduction machine",
+  "steps": [
+   "Sit in the machine with the pads on the outside of your knees.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "hip-adduction-machine": {
+  "cue": "Squeeze your knees together and control the return.",
+  "equipment": "Gym machine",
+  "intro": "Hip adduction machine is a beginner-friendly strength exercise that works your inner thighs (adductors). Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Inner thighs (adductors)",
+  "name": "Hip adduction machine",
+  "steps": [
+   "Sit in the machine with the pads on the inside of your knees.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
   ],
   "v": "3"
  },
@@ -492,6 +832,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-deadlift": {
+  "cue": "Hinge down, grip the handle, brace and stand up tall.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell deadlift is a beginner-friendly strength exercise that works your glutes and hamstrings, with your quadriceps and lower back helping. Deadlifts are one of the best full-body strength builders, training your legs, glutes, back and grip together.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes, Hamstrings",
+  "name": "Kettlebell deadlift",
+  "steps": [
+   "Stand with the kettlebell on the floor between your feet.",
+   "Take a deep breath and brace your stomach hard.",
+   "Pull your shoulders down and back to take the slack out of the weight.",
+   "Push the floor away with your legs while keeping the weight close to your body.",
+   "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
  "kettlebell-goblet-squat": {
   "cue": "Push your knees out over your toes as you sit between your heels.",
   "equipment": "Kettlebell",
@@ -523,6 +880,23 @@
    "Push your hips back as if closing a car door with your bum.",
    "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
    "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "kettlebell-swing": {
+  "cue": "Hike the bell back between your legs, then snap your hips forward so it floats to chest height.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell swing is an intermediate plyometric exercise that works your glutes and hamstrings, with your lower back, abs, shoulders (delts) and forearms and grip helping. Swings train explosive hip power and conditioning together, and they are brilliant for building strong glutes and hamstrings.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Hamstrings",
+  "name": "Kettlebell swing",
+  "steps": [
+   "Stand with the kettlebell a foot in front of you, feet a little wider than hips.",
+   "Hike the weight back between your legs like a football snap.",
+   "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
+   "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
+   "Let it swing back down and hinge to absorb it, then go straight into the next rep."
   ],
   "v": "3"
  },
@@ -594,6 +968,57 @@
   ],
   "v": "3"
  },
+ "lying-leg-curl": {
+  "cue": "Curl your heels to your glutes, squeeze and lower slowly.",
+  "equipment": "Gym machine",
+  "intro": "Lying leg curl is a beginner-friendly strength exercise that works your hamstrings, with your calves helping. Leg curls isolate the hamstrings, which helps protect the knees and balances out quad-dominant training like squats.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Lying leg curl",
+  "steps": [
+   "Lie face down with the pad just above your heels and knees just off the bench.",
+   "Keep your hips pressed down and still.",
+   "Curl your heels towards your glutes as far as you can.",
+   "Squeeze your hamstrings at the top.",
+   "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "machine-calf-raise": {
+  "cue": "Drive up onto your toes and control the stretch at the bottom.",
+  "equipment": "Gym machine",
+  "intro": "Machine calf raise is a beginner-friendly strength exercise that works your calves. Strong calves help with running, jumping and walking, and support your ankles and knees.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Machine calf raise",
+  "steps": [
+   "Stand in the machine with shoulders under the pads and balls of your feet on the edge.",
+   "Keep your knees straight but not locked unless the exercise says otherwise.",
+   "Rise up onto the balls of your feet as high as you can.",
+   "Pause for a second at the top.",
+   "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "nordic-hamstring-curl": {
+  "cue": "Lower your body forwards as slowly as you can, catch yourself with your hands, then push back up.",
+  "equipment": "Bodyweight",
+  "intro": "Nordic hamstring curl is an advanced strength exercise that works your hamstrings, with your glutes and calves helping. Nordic curls are one of the most researched exercises for building hamstring strength and reducing hamstring injuries.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Hamstrings",
+  "name": "Nordic hamstring curl",
+  "steps": [
+   "Kneel on a mat with your ankles anchored under something heavy or held by a partner.",
+   "Keep a straight line from your knees to your head, with your hips extended.",
+   "Lower forwards as slowly as you possibly can.",
+   "When you can no longer control it, catch yourself with your hands like a push-up.",
+   "Use your hands to push back up, helping your hamstrings as much as you need."
+  ],
+  "v": "3"
+ },
  "pause-squat": {
   "cue": "Hold the bottom position for two full seconds while staying tight, then stand up.",
   "equipment": "Barbell",
@@ -645,6 +1070,23 @@
   ],
   "v": "3"
  },
+ "rack-pull": {
+  "cue": "Pull the bar up your thighs and finish tall with shoulders back.",
+  "equipment": "Barbell",
+  "intro": "Rack pull is an intermediate strength exercise that works your lower back, glutes and traps, with your hamstrings and forearms and grip helping. Deadlifts are one of the best full-body strength builders, training your legs, glutes, back and grip together.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Lower back, Glutes, Traps",
+  "name": "Rack pull",
+  "steps": [
+   "Set the bar on pins or blocks at about knee height.",
+   "Take a deep breath and brace your stomach hard.",
+   "Pull your shoulders down and back to take the slack out of the weight.",
+   "Push the floor away with your legs while keeping the weight close to your body.",
+   "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
  "reverse-lunge": {
   "cue": "Step back, lower your back knee towards the floor, then drive through your front heel to stand.",
   "equipment": "Bodyweight",
@@ -672,6 +1114,142 @@
   "name": "Romanian deadlift",
   "steps": [
    "Hold the bar at hip height with hands just outside your thighs and knees soft.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "seated-calf-raise": {
+  "cue": "Lift your heels as high as possible and lower slowly into a deep stretch.",
+  "equipment": "Gym machine",
+  "intro": "Seated calf raise is a beginner-friendly strength exercise that works your calves. Strong calves help with running, jumping and walking, and support your ankles and knees.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Seated calf raise",
+  "steps": [
+   "Sit with the pad on your lower thighs and balls of your feet on the platform.",
+   "Keep your knees straight but not locked unless the exercise says otherwise.",
+   "Rise up onto the balls of your feet as high as you can.",
+   "Pause for a second at the top.",
+   "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "seated-leg-curl": {
+  "cue": "Pull your heels down and back, then let them return slowly.",
+  "equipment": "Gym machine",
+  "intro": "Seated leg curl is a beginner-friendly strength exercise that works your hamstrings. Leg curls isolate the hamstrings, which helps protect the knees and balances out quad-dominant training like squats.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Seated leg curl",
+  "steps": [
+   "Sit with the pad on the back of your lower legs and the thigh pad snug.",
+   "Keep your hips pressed down and still.",
+   "Curl your heels towards your glutes as far as you can.",
+   "Squeeze your hamstrings at the top.",
+   "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "side-lying-leg-raise": {
+  "cue": "Lift the top leg with toes pointing slightly down, then lower slowly.",
+  "equipment": "Bodyweight",
+  "intro": "Side-lying leg raise is a beginner-friendly strength exercise that works your outer hips (abductors) and glutes. Hip abductor and adductor work strengthens the muscles on the sides and inside of your hips that keep your knees and pelvis stable.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Outer hips (abductors), Glutes",
+  "name": "Side-lying leg raise",
+  "steps": [
+   "Lie on your side with legs straight and stacked.",
+   "Keep your hips stacked and your torso still.",
+   "Move only from the hip, slowly and with control.",
+   "Pause at the end of the movement and squeeze.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "single-arm-kettlebell-swing": {
+  "cue": "Keep your shoulders square as the hips drive the bell up.",
+  "equipment": "Kettlebell",
+  "intro": "Single-arm kettlebell swing is an advanced plyometric exercise that works your glutes and hamstrings, with your obliques, forearms and grip and shoulders (delts) helping. Swings train explosive hip power and conditioning together, and they are brilliant for building strong glutes and hamstrings.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Advanced",
+  "muscles": "Glutes, Hamstrings",
+  "name": "Single-arm kettlebell swing",
+  "steps": [
+   "Stand over the kettlebell and grip it with one hand.",
+   "Hike the weight back between your legs like a football snap.",
+   "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
+   "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
+   "Let it swing back down and hinge to absorb it, then go straight into the next rep."
+  ],
+  "v": "3"
+ },
+ "single-leg-calf-raise": {
+  "cue": "Lower your heel all the way down, then rise as high as you can.",
+  "equipment": "Chair or step",
+  "intro": "Single-leg calf raise is an intermediate strength exercise that works your calves. Strong calves help with running, jumping and walking, and support your ankles and knees.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Calves",
+  "name": "Single-leg calf raise",
+  "steps": [
+   "Stand on one foot on the edge of a step and hold on for balance.",
+   "Keep your knees straight but not locked unless the exercise says otherwise.",
+   "Rise up onto the balls of your feet as high as you can.",
+   "Pause for a second at the top.",
+   "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "single-leg-glute-bridge": {
+  "cue": "Push through the planted heel to lift your hips level.",
+  "equipment": "Bodyweight",
+  "intro": "Single-leg glute bridge is an intermediate strength exercise that works your glutes, with your hamstrings and abs helping. Bridges and hip thrusts are among the best exercises for building the glutes, and they are gentle on your lower back and knees.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes",
+  "name": "Single-leg glute bridge",
+  "steps": [
+   "Lie on your back with one foot flat and the other leg straight in the air.",
+   "Plant your feet so your shins are vertical at the top.",
+   "Tuck your chin and ribs down slightly.",
+   "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+   "Squeeze your glutes hard at the top for a second, then lower with control."
+  ],
+  "v": "3"
+ },
+ "single-leg-reach": {
+  "cue": "Tip forward from the hip and reach your hands towards the floor as your back leg lifts.",
+  "equipment": "Bodyweight",
+  "intro": "Single-leg reach is a beginner-friendly strength exercise that works your hamstrings and glutes, with your abs helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Single-leg reach",
+  "steps": [
+   "Stand on one leg with arms by your sides.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "single-leg-romanian-deadlift": {
+  "cue": "Hinge forward while your free leg reaches straight back, keeping your hips square.",
+  "equipment": "Dumbbells",
+  "intro": "Single-leg Romanian deadlift is an intermediate strength exercise that works your hamstrings and glutes, with your abs and outer hips (abductors) helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Single-leg Romanian deadlift",
+  "steps": [
+   "Hold a dumbbell in one hand and stand on the opposite leg.",
    "Keep a soft bend in your knees and a long, neutral spine.",
    "Push your hips back as if closing a car door with your bum.",
    "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
@@ -713,6 +1291,23 @@
   ],
   "v": "3"
  },
+ "slider-hamstring-curl": {
+  "cue": "Slide your heels out slowly, then pull them back in while your hips stay high.",
+  "equipment": "Bodyweight",
+  "intro": "Slider hamstring curl is an intermediate strength exercise that works your hamstrings and glutes. Leg curls isolate the hamstrings, which helps protect the knees and balances out quad-dominant training like squats.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Slider hamstring curl",
+  "steps": [
+   "Lie on your back with heels on sliders or a towel on a smooth floor and lift your hips.",
+   "Keep your hips pressed down and still.",
+   "Curl your heels towards your glutes as far as you can.",
+   "Squeeze your hamstrings at the top.",
+   "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
  "smith-machine-squat": {
   "cue": "Control the way down and press through your whole foot.",
   "equipment": "Smith machine",
@@ -747,6 +1342,40 @@
   ],
   "v": "3"
  },
+ "stability-ball-hamstring-curl": {
+  "cue": "Keep your hips up and roll the ball towards you with your heels.",
+  "equipment": "Stability ball",
+  "intro": "Stability ball hamstring curl is an intermediate strength exercise that works your hamstrings and glutes, with your abs helping. Leg curls isolate the hamstrings, which helps protect the knees and balances out quad-dominant training like squats.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Stability ball hamstring curl",
+  "steps": [
+   "Lie on your back with your heels on a stability ball and lift your hips.",
+   "Keep your hips pressed down and still.",
+   "Curl your heels towards your glutes as far as you can.",
+   "Squeeze your hamstrings at the top.",
+   "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "standing-calf-raise": {
+  "cue": "Rise as high as you can, pause, then lower your heels below the step.",
+  "equipment": "Bodyweight",
+  "intro": "Standing calf raise is a beginner-friendly strength exercise that works your calves. Strong calves help with running, jumping and walking, and support your ankles and knees.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Standing calf raise",
+  "steps": [
+   "Stand with the balls of your feet on a step and hold something for balance.",
+   "Keep your knees straight but not locked unless the exercise says otherwise.",
+   "Rise up onto the balls of your feet as high as you can.",
+   "Pause for a second at the top.",
+   "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
  "step-up": {
   "cue": "Put your whole foot on the box and drive through that heel to stand tall on top.",
   "equipment": "Box or step",
@@ -764,6 +1393,23 @@
   ],
   "v": "3"
  },
+ "sumo-deadlift": {
+  "cue": "Push your knees out and keep your chest up as you drive the floor away.",
+  "equipment": "Barbell",
+  "intro": "Sumo deadlift is an intermediate strength exercise that works your glutes, inner thighs (adductors) and quadriceps, with your hamstrings, lower back and traps helping. Deadlifts are one of the best full-body strength builders, training your legs, glutes, back and grip together.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Inner thighs (adductors), Quadriceps",
+  "name": "Sumo deadlift",
+  "steps": [
+   "Take a wide stance with toes turned out and grip the bar inside your knees.",
+   "Take a deep breath and brace your stomach hard.",
+   "Pull your shoulders down and back to take the slack out of the weight.",
+   "Push the floor away with your legs while keeping the weight close to your body.",
+   "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
  "sumo-squat": {
   "cue": "Push your knees out in line with your toes as you lower straight down.",
   "equipment": "Dumbbells",
@@ -778,6 +1424,40 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "tibialis-raise": {
+  "cue": "Lift your toes towards your shins as high as you can, then lower.",
+  "equipment": "Bodyweight",
+  "intro": "Tibialis raise is a beginner-friendly strength exercise that works your calves. Strong calves help with running, jumping and walking, and support your ankles and knees.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Tibialis raise",
+  "steps": [
+   "Lean your back against a wall with your heels about a foot away.",
+   "Keep your knees straight but not locked unless the exercise says otherwise.",
+   "Rise up onto the balls of your feet as high as you can.",
+   "Pause for a second at the top.",
+   "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "trap-bar-deadlift": {
+  "cue": "Sit down slightly, brace and stand straight up.",
+  "equipment": "Trap bar",
+  "intro": "Trap bar deadlift is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings, traps and forearms and grip helping. Deadlifts are one of the best full-body strength builders, training your legs, glutes, back and grip together.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Trap bar deadlift",
+  "steps": [
+   "Stand in the middle of the trap bar and grip the handles at your sides.",
+   "Take a deep breath and brace your stomach hard.",
+   "Pull your shoulders down and back to take the slack out of the weight.",
+   "Push the floor away with your legs while keeping the weight close to your body.",
+   "Stand tall with your hips through, then reverse the movement to lower the weight under control."
   ],
   "v": "3"
  },
