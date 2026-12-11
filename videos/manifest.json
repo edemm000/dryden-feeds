@@ -33,6 +33,57 @@
   ],
   "v": "3"
  },
+ "assisted-pull-up": {
+  "cue": "Pull your chest up towards the handles and lower under control.",
+  "equipment": "Gym machine",
+  "intro": "Assisted pull-up is a beginner-friendly strength exercise that works your lats, with your biceps and upper back helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats",
+  "name": "Assisted pull-up",
+  "steps": [
+   "Kneel on the assistance pad and grip the handles wide.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
+ "band-assisted-pull-up": {
+  "cue": "Pull up smoothly and let the band help most at the bottom.",
+  "equipment": "Pull-up bar, Resistance band",
+  "intro": "Band-assisted pull-up is a beginner-friendly strength exercise that works your lats, with your biceps and upper back helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats",
+  "name": "Band-assisted pull-up",
+  "steps": [
+   "Loop a band over the bar and put one knee or foot in it.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
+ "band-chest-fly": {
+  "cue": "Bring your hands together in front of you in an arc.",
+  "equipment": "Resistance band",
+  "intro": "Band chest fly is a beginner-friendly strength exercise that works your chest (pecs). Flyes isolate the chest through a big stretch, which is great for building muscle and opening up tight shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Band chest fly",
+  "steps": [
+   "Anchor a band behind you at chest height and hold an end in each hand.",
+   "Keep a soft, fixed bend in your elbows throughout.",
+   "Open your arms in a wide arc until you feel a stretch across your chest.",
+   "Squeeze your chest to bring your hands back together.",
+   "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
  "band-chest-press": {
   "cue": "Press forward until your arms are straight and control the return.",
   "equipment": "Resistance band",
@@ -47,6 +98,23 @@
    "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
    "Pause lightly without bouncing.",
    "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "band-lat-pulldown": {
+  "cue": "Pull your elbows down to your sides against the band.",
+  "equipment": "Resistance band",
+  "intro": "Band lat pulldown is a beginner-friendly strength exercise that works your lats, with your biceps helping. Pulldowns build the lats and upper back in a controlled way and are the perfect way to build up to pull-ups.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats",
+  "name": "Band lat pulldown",
+  "steps": [
+   "Anchor a band high and kneel facing it.",
+   "Sit or stand tall with your chest up.",
+   "Pull your shoulders down first, then drive your elbows down.",
+   "Bring the handle to your upper chest or thighs, depending on the exercise.",
+   "Let it return slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -81,6 +149,23 @@
    "Press the weight straight up in a line over your mid-foot.",
    "Finish with your arms straight and biceps by your ears.",
    "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
+ "band-triceps-pushdown": {
+  "cue": "Straighten your arms fully against the band.",
+  "equipment": "Resistance band",
+  "intro": "Band triceps pushdown is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Band triceps pushdown",
+  "steps": [
+   "Anchor a band high and hold it with elbows tucked at your sides.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
   ],
   "v": "3"
  },
@@ -237,6 +322,23 @@
   ],
   "v": "3"
  },
+ "barbell-bent-over-row": {
+  "cue": "Pull the bar to your lower ribs and squeeze your shoulder blades together.",
+  "equipment": "Barbell",
+  "intro": "Barbell bent-over row is an intermediate strength exercise that works your upper back and lats, with your biceps, rear shoulders and lower back helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Upper back, Lats",
+  "name": "Barbell bent-over row",
+  "steps": [
+   "Hinge forward to about 45 degrees holding the bar with an overhand grip.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "barbell-front-squat": {
   "cue": "Keep your elbows up and chest tall so the bar stays over your mid-foot.",
   "equipment": "Barbell",
@@ -336,6 +438,23 @@
    "Bend your elbows to lower your body under control.",
    "Stop when your upper arms are about parallel to the floor or before any shoulder discomfort.",
    "Press back up until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "bent-over-reverse-fly": {
+  "cue": "Lift your arms out to the sides, squeezing your shoulder blades together.",
+  "equipment": "Dumbbells",
+  "intro": "Bent-over reverse fly is a beginner-friendly strength exercise that works your rear shoulders and upper back, with your traps helping. Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Rear shoulders, Upper back",
+  "name": "Bent-over reverse fly",
+  "steps": [
+   "Hinge forward with a flat back and dumbbells hanging under your chest.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
   ],
   "v": "3"
  },
@@ -458,6 +577,23 @@
   ],
   "v": "3"
  },
+ "cable-chest-fly": {
+  "cue": "Bring the handles together in front of your chest like a hug.",
+  "equipment": "Cable machine",
+  "intro": "Cable chest fly is a beginner-friendly strength exercise that works your chest (pecs), with your shoulders (delts) helping. Flyes isolate the chest through a big stretch, which is great for building muscle and opening up tight shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Cable chest fly",
+  "steps": [
+   "Set both pulleys at shoulder height and take a step forward in a split stance.",
+   "Keep a soft, fixed bend in your elbows throughout.",
+   "Open your arms in a wide arc until you feel a stretch across your chest.",
+   "Squeeze your chest to bring your hands back together.",
+   "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
  "cable-glute-kickback": {
   "cue": "Kick your leg straight back and squeeze at the top without arching your back.",
   "equipment": "Cable machine",
@@ -489,6 +625,57 @@
    "Lift the weight slowly to about shoulder height.",
    "Pause for a second at the top.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "cable-overhead-triceps-extension": {
+  "cue": "Extend your arms forward and up, keeping your elbows pointing ahead.",
+  "equipment": "Cable machine",
+  "intro": "Cable overhead triceps extension is an intermediate strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Triceps",
+  "name": "Cable overhead triceps extension",
+  "steps": [
+   "Face away from a pulley with a rope held behind your head.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
+ "chest-supported-dumbbell-row": {
+  "cue": "Row both dumbbells up and squeeze your shoulder blades.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Chest-supported dumbbell row is a beginner-friendly strength exercise that works your upper back and lats, with your rear shoulders and biceps helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Lats",
+  "name": "Chest-supported dumbbell row",
+  "steps": [
+   "Lie face down on an incline bench with dumbbells hanging below you.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "chin-up": {
+  "cue": "Pull until your chin clears the bar and lower slowly.",
+  "equipment": "Pull-up bar",
+  "intro": "Chin-up is an intermediate strength exercise that works your lats and biceps, with your upper back and forearms and grip helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Lats, Biceps",
+  "name": "Chin-up",
+  "steps": [
+   "Hang from the bar with hands shoulder-width, palms facing you.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
   ],
   "v": "3"
  },
@@ -540,6 +727,23 @@
    "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
    "Pause lightly without bouncing.",
    "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "close-grip-lat-pulldown": {
+  "cue": "Pull the handle to your chest and squeeze your lats.",
+  "equipment": "Gym machine",
+  "intro": "Close-grip lat pulldown is a beginner-friendly strength exercise that works your lats, with your biceps helping. Pulldowns build the lats and upper back in a controlled way and are the perfect way to build up to pull-ups.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats",
+  "name": "Close-grip lat pulldown",
+  "steps": [
+   "Attach a close grip handle and sit tall under the pad.",
+   "Sit or stand tall with your chest up.",
+   "Pull your shoulders down first, then drive your elbows down.",
+   "Bring the handle to your upper chest or thighs, depending on the exercise.",
+   "Let it return slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -642,6 +846,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "dead-hang": {
+  "cue": "Relax your shoulders, breathe and hold for time.",
+  "equipment": "Pull-up bar",
+  "intro": "Dead hang is a beginner-friendly strength exercise that works your forearms and grip and lats, with your shoulders (delts) helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Forearms and grip, Lats",
+  "name": "Dead hang",
+  "steps": [
+   "Grip the bar shoulder-width apart and let your body hang.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
   ],
   "v": "3"
  },
@@ -764,6 +985,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-chest-fly": {
+  "cue": "Open your arms in a wide arc with a soft bend in your elbows, then hug them back together.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Dumbbell chest fly is a beginner-friendly strength exercise that works your chest (pecs), with your shoulders (delts) helping. Flyes isolate the chest through a big stretch, which is great for building muscle and opening up tight shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Dumbbell chest fly",
+  "steps": [
+   "Lie on a bench with dumbbells pressed above your chest, palms facing.",
+   "Keep a soft, fixed bend in your elbows throughout.",
+   "Open your arms in a wide arc until you feel a stretch across your chest.",
+   "Squeeze your chest to bring your hands back together.",
+   "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
  "dumbbell-deadlift": {
   "cue": "Hinge down with a flat back, grab the weights and stand tall.",
   "equipment": "Dumbbells",
@@ -866,6 +1104,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-overhead-triceps-extension": {
+  "cue": "Lower the weight behind your head by bending your elbows, then straighten.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell overhead triceps extension is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Dumbbell overhead triceps extension",
+  "steps": [
+   "Hold one dumbbell with both hands overhead, arms straight.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
  "dumbbell-romanian-deadlift": {
   "cue": "Hinge at the hips and keep the dumbbells close to your legs as they lower.",
   "equipment": "Dumbbells",
@@ -880,6 +1135,23 @@
    "Push your hips back as if closing a car door with your bum.",
    "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
    "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "dumbbell-skull-crusher": {
+  "cue": "Lower the weights beside your head and press back up.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Dumbbell skull crusher is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Dumbbell skull crusher",
+  "steps": [
+   "Lie on a bench with dumbbells above your shoulders, palms facing.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
   ],
   "v": "3"
  },
@@ -999,6 +1271,23 @@
    "Tuck your chin and ribs down slightly.",
    "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
    "Squeeze your glutes hard at the top for a second, then lower with control."
+  ],
+  "v": "3"
+ },
+ "front-raise": {
+  "cue": "Lift straight in front to shoulder height without swinging.",
+  "equipment": "Dumbbells",
+  "intro": "Front raise is a beginner-friendly strength exercise that works your shoulders (delts). Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Front raise",
+  "steps": [
+   "Hold dumbbells in front of your thighs with palms facing you.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
   ],
   "v": "3"
  },
@@ -1155,6 +1444,23 @@
   ],
   "v": "3"
  },
+ "incline-dumbbell-fly": {
+  "cue": "Open wide until you feel a stretch, then bring the weights back up in an arc.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Incline dumbbell fly is an intermediate strength exercise that works your chest (pecs), with your shoulders (delts) helping. Flyes isolate the chest through a big stretch, which is great for building muscle and opening up tight shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs)",
+  "name": "Incline dumbbell fly",
+  "steps": [
+   "Set the bench to 30 degrees and press the dumbbells above your upper chest.",
+   "Keep a soft, fixed bend in your elbows throughout.",
+   "Open your arms in a wide arc until you feel a stretch across your chest.",
+   "Squeeze your chest to bring your hands back together.",
+   "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
  "incline-dumbbell-press": {
   "cue": "Press up over your upper chest and lower until your elbows are just below the bench.",
   "equipment": "Dumbbells, Bench",
@@ -1186,6 +1492,40 @@
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
    "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "inverted-row": {
+  "cue": "Keep your body straight and pull your chest to the bar.",
+  "equipment": "Pull-up bar",
+  "intro": "Inverted row is a beginner-friendly strength exercise that works your upper back and lats, with your biceps and abs helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Lats",
+  "name": "Inverted row",
+  "steps": [
+   "Lie under a bar set at hip height and grip it just wider than shoulders.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "jm-press": {
+  "cue": "Lower the bar towards your chin by bending your elbows forward, then press up.",
+  "equipment": "Barbell, Bench",
+  "intro": "JM press is an advanced strength exercise that works your triceps, with your chest (pecs) helping. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Triceps",
+  "name": "JM press",
+  "steps": [
+   "Lie on a bench with a close grip on the bar.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
   ],
   "v": "3"
  },
@@ -1359,6 +1699,23 @@
   ],
   "v": "3"
  },
+ "lat-pulldown": {
+  "cue": "Pull the bar to your upper chest by driving your elbows down, then let it rise slowly.",
+  "equipment": "Gym machine",
+  "intro": "Lat pulldown is a beginner-friendly strength exercise that works your lats, with your biceps and upper back helping. Pulldowns build the lats and upper back in a controlled way and are the perfect way to build up to pull-ups.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats",
+  "name": "Lat pulldown",
+  "steps": [
+   "Sit with your thighs under the pad and grip the bar wider than shoulders.",
+   "Sit or stand tall with your chest up.",
+   "Pull your shoulders down first, then drive your elbows down.",
+   "Bring the handle to your upper chest or thighs, depending on the exercise.",
+   "Let it return slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "lateral-lunge": {
   "cue": "Step out wide, sit back into that hip and keep the other leg straight.",
   "equipment": "Bodyweight",
@@ -1424,6 +1781,23 @@
    "Move through a smooth, full range of motion without bouncing.",
    "Pause briefly at the hardest point of each rep.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "low-to-high-cable-fly": {
+  "cue": "Sweep your hands up and together to upper chest height.",
+  "equipment": "Cable machine",
+  "intro": "Low-to-high cable fly is an intermediate strength exercise that works your chest (pecs) and shoulders (delts). Flyes isolate the chest through a big stretch, which is great for building muscle and opening up tight shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs), Shoulders (delts)",
+  "name": "Low-to-high cable fly",
+  "steps": [
+   "Set the pulleys low and stand in the middle with a split stance.",
+   "Keep a soft, fixed bend in your elbows throughout.",
+   "Open your arms in a wide arc until you feel a stretch across your chest.",
+   "Squeeze your chest to bring your hands back together.",
+   "Pause and squeeze before the next rep."
   ],
   "v": "3"
  },
@@ -1495,6 +1869,23 @@
   ],
   "v": "3"
  },
+ "machine-row": {
+  "cue": "Pull your elbows back and squeeze for a second.",
+  "equipment": "Gym machine",
+  "intro": "Machine row is a beginner-friendly strength exercise that works your upper back and lats, with your biceps helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Lats",
+  "name": "Machine row",
+  "steps": [
+   "Sit with your chest against the pad and grip the handles.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "machine-shoulder-press": {
   "cue": "Press up smoothly and lower until your hands reach shoulder level.",
   "equipment": "Gym machine",
@@ -1512,6 +1903,23 @@
   ],
   "v": "3"
  },
+ "negative-pull-up": {
+  "cue": "Lower yourself as slowly as you can, aiming for five seconds.",
+  "equipment": "Pull-up bar",
+  "intro": "Negative pull-up is a beginner-friendly strength exercise that works your lats and biceps, with your upper back and forearms and grip helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats, Biceps",
+  "name": "Negative pull-up",
+  "steps": [
+   "Jump or step up so your chin is above the bar.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
  "nordic-hamstring-curl": {
   "cue": "Lower your body forwards as slowly as you can, catch yourself with your hands, then push back up.",
   "equipment": "Bodyweight",
@@ -1526,6 +1934,23 @@
    "Lower forwards as slowly as you possibly can.",
    "When you can no longer control it, catch yourself with your hands like a push-up.",
    "Use your hands to push back up, helping your hamstrings as much as you need."
+  ],
+  "v": "3"
+ },
+ "one-arm-dumbbell-row": {
+  "cue": "Pull the dumbbell towards your hip and lower until your arm is straight.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "One-arm dumbbell row is a beginner-friendly strength exercise that works your lats and upper back, with your biceps and rear shoulders helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats, Upper back",
+  "name": "One-arm dumbbell row",
+  "steps": [
+   "Put one knee and hand on a bench, holding a dumbbell in the other hand.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -1563,6 +1988,40 @@
   ],
   "v": "3"
  },
+ "pec-deck": {
+  "cue": "Squeeze the pads together and return slowly to a stretch.",
+  "equipment": "Gym machine",
+  "intro": "Pec deck is a beginner-friendly strength exercise that works your chest (pecs). Flyes isolate the chest through a big stretch, which is great for building muscle and opening up tight shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Pec deck",
+  "steps": [
+   "Sit with your back flat and forearms or hands on the pads at chest height.",
+   "Keep a soft, fixed bend in your elbows throughout.",
+   "Open your arms in a wide arc until you feel a stretch across your chest.",
+   "Squeeze your chest to bring your hands back together.",
+   "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
+ "pendlay-row": {
+  "cue": "Pull explosively to your chest, then return the bar to the floor every rep.",
+  "equipment": "Barbell",
+  "intro": "Pendlay row is an advanced strength exercise that works your upper back and lats, with your biceps and lower back helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Advanced",
+  "muscles": "Upper back, Lats",
+  "name": "Pendlay row",
+  "steps": [
+   "Hinge until your back is nearly parallel with the bar on the floor.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "pike-push-up": {
   "cue": "Bend your elbows to lower the top of your head towards the floor between your hands.",
   "equipment": "Bodyweight",
@@ -1594,6 +2053,40 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "plate-front-raise": {
+  "cue": "Raise the plate to eye level and lower slowly.",
+  "equipment": "Weight plate",
+  "intro": "Plate front raise is a beginner-friendly strength exercise that works your shoulders (delts), with your forearms and grip helping. Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Plate front raise",
+  "steps": [
+   "Hold a weight plate at the sides with both hands in front of your thighs.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "pull-up": {
+  "cue": "Pull your chest towards the bar by driving your elbows down, then lower all the way.",
+  "equipment": "Pull-up bar",
+  "intro": "Pull-up is an intermediate strength exercise that works your lats, with your biceps, upper back and forearms and grip helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Lats",
+  "name": "Pull-up",
+  "steps": [
+   "Hang from the bar with hands just wider than shoulders, palms facing away.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
   ],
   "v": "3"
  },
@@ -1682,6 +2175,23 @@
   ],
   "v": "3"
  },
+ "reverse-pec-deck": {
+  "cue": "Sweep your arms back in a wide arc and squeeze your upper back.",
+  "equipment": "Gym machine",
+  "intro": "Reverse pec deck is a beginner-friendly strength exercise that works your rear shoulders and upper back. Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Rear shoulders, Upper back",
+  "name": "Reverse pec deck",
+  "steps": [
+   "Sit facing the pec deck with handles at shoulder height.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
  "romanian-deadlift": {
   "cue": "Push your hips back, slide the bar down your thighs until you feel a hamstring stretch, then stand tall.",
   "equipment": "Barbell",
@@ -1696,6 +2206,40 @@
    "Push your hips back as if closing a car door with your bum.",
    "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
    "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "scapular-pull-up": {
+  "cue": "Without bending your elbows, pull your shoulders down and back to lift slightly.",
+  "equipment": "Pull-up bar",
+  "intro": "Scapular pull-up is a beginner-friendly strength exercise that works your lats and upper back, with your forearms and grip helping. Pull-ups are one of the best upper-body exercises, building a wide back, strong arms and a powerful grip.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats, Upper back",
+  "name": "Scapular pull-up",
+  "steps": [
+   "Hang from the bar with arms straight.",
+   "Start from a full hang with your arms straight.",
+   "Pull your shoulders down and back before you bend your arms.",
+   "Drive your elbows down towards your ribs to pull your chest to the bar.",
+   "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
+ "seated-cable-row": {
+  "cue": "Pull the handle to your belly while sitting tall and squeeze your shoulder blades.",
+  "equipment": "Cable machine",
+  "intro": "Seated cable row is a beginner-friendly strength exercise that works your upper back and lats, with your biceps and rear shoulders helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Lats",
+  "name": "Seated cable row",
+  "steps": [
+   "Sit with knees slightly bent and hold the handle with arms straight.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -1886,6 +2430,23 @@
   ],
   "v": "3"
  },
+ "skull-crusher": {
+  "cue": "Bend your elbows to lower the bar towards your forehead, then extend.",
+  "equipment": "EZ bar, Bench",
+  "intro": "Skull crusher is an intermediate strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Triceps",
+  "name": "Skull crusher",
+  "steps": [
+   "Lie on a bench holding an EZ bar above your chest with a narrow grip.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
  "slider-hamstring-curl": {
   "cue": "Slide your heels out slowly, then pull them back in while your hips stay high.",
   "equipment": "Bodyweight",
@@ -2039,6 +2600,40 @@
   ],
   "v": "3"
  },
+ "straight-arm-pulldown": {
+  "cue": "Sweep your arms down to your thighs and squeeze your lats.",
+  "equipment": "Cable machine",
+  "intro": "Straight-arm pulldown is a beginner-friendly strength exercise that works your lats, with your triceps and abs helping. Pulldowns build the lats and upper back in a controlled way and are the perfect way to build up to pull-ups.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats",
+  "name": "Straight-arm pulldown",
+  "steps": [
+   "Face a high pulley and hold a bar or rope with straight arms.",
+   "Sit or stand tall with your chest up.",
+   "Pull your shoulders down first, then drive your elbows down.",
+   "Bring the handle to your upper chest or thighs, depending on the exercise.",
+   "Let it return slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "straight-bar-pushdown": {
+  "cue": "Press down until your arms are straight, then let the bar rise to chest height.",
+  "equipment": "Cable machine",
+  "intro": "Straight bar pushdown is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Straight bar pushdown",
+  "steps": [
+   "Hold a straight bar on a high pulley with an overhand grip.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
  "sumo-deadlift": {
   "cue": "Push your knees out and keep your chest up as you drive the floor away.",
   "equipment": "Barbell",
@@ -2070,6 +2665,40 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "svend-press": {
+  "cue": "Press it straight out while squeezing your hands together, then bring it back.",
+  "equipment": "Weight plate",
+  "intro": "Svend press is a beginner-friendly strength exercise that works your chest (pecs), with your shoulders (delts) helping. Flyes isolate the chest through a big stretch, which is great for building muscle and opening up tight shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Svend press",
+  "steps": [
+   "Squeeze a plate between your palms at chest height.",
+   "Keep a soft, fixed bend in your elbows throughout.",
+   "Open your arms in a wide arc until you feel a stretch across your chest.",
+   "Squeeze your chest to bring your hands back together.",
+   "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
+ "t-bar-row": {
+  "cue": "Pull the plates to your chest while keeping your back flat.",
+  "equipment": "Landmine",
+  "intro": "T-bar row is an intermediate strength exercise that works your upper back and lats, with your biceps and lower back helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Upper back, Lats",
+  "name": "T-bar row",
+  "steps": [
+   "Straddle a landmine bar and hold a close grip handle under the plates.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -2107,6 +2736,40 @@
   ],
   "v": "3"
  },
+ "triceps-kickback": {
+  "cue": "Straighten your arm behind you and squeeze before lowering.",
+  "equipment": "Dumbbells",
+  "intro": "Triceps kickback is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Triceps kickback",
+  "steps": [
+   "Hinge forward with a flat back and your upper arm by your side.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
+ "triceps-rope-pushdown": {
+  "cue": "Push the rope down and pull the ends apart at the bottom, keeping your elbows still.",
+  "equipment": "Cable machine",
+  "intro": "Triceps rope pushdown is a beginner-friendly strength exercise that works your triceps. Triceps extensions isolate the back of the arm, which makes up about two-thirds of your upper arm size.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Triceps rope pushdown",
+  "steps": [
+   "Attach a rope to a high pulley and stand tall with elbows at your sides.",
+   "Keep your upper arms still and close to your head or body.",
+   "Bend only at the elbow to lower the weight.",
+   "Extend your arms fully and squeeze the triceps.",
+   "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
  "tuck-jump": {
   "cue": "Jump straight up and pull your knees towards your chest, then land quietly.",
   "equipment": "Bodyweight",
@@ -2121,6 +2784,23 @@
    "Explode up by driving through your feet and swinging your arms forward.",
    "Land softly on the balls of your feet and sink into your hips and knees.",
    "Reset your stance before the next rep, or rebound if the exercise calls for it."
+  ],
+  "v": "3"
+ },
+ "upright-row": {
+  "cue": "Lead with your elbows and pull up to chest height, no higher.",
+  "equipment": "Barbell",
+  "intro": "Upright row is an intermediate strength exercise that works your shoulders (delts) and traps. Shrugs and upright rows target the trapezius muscles that support your neck and shoulders.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts), Traps",
+  "name": "Upright row",
+  "steps": [
+   "Hold the bar in front of your thighs with hands shoulder-width apart.",
+   "Stand tall holding the weight with arms long.",
+   "Lift your shoulders straight up, or lead with your elbows for upright rows.",
+   "Pause and squeeze at the top.",
+   "Lower slowly."
   ],
   "v": "3"
  },
