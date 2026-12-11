@@ -1,4 +1,89 @@
 {
+ "arnold-press": {
+  "cue": "Rotate your palms forward as you press up, then reverse on the way down.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Arnold press is an intermediate strength exercise that works your shoulders (delts), with your triceps helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts)",
+  "name": "Arnold press",
+  "steps": [
+   "Sit with dumbbells in front of your shoulders, palms facing you.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
+ "assisted-dip": {
+  "cue": "Lower slowly until your upper arms are about parallel to the floor.",
+  "equipment": "Gym machine",
+  "intro": "Assisted dip is a beginner-friendly strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Dips are a powerful bodyweight builder for the chest, triceps and front shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Assisted dip",
+  "steps": [
+   "Kneel or stand on the assistance pad and hold the handles.",
+   "Keep your shoulders pulled down away from your ears.",
+   "Bend your elbows to lower your body under control.",
+   "Stop when your upper arms are about parallel to the floor or before any shoulder discomfort.",
+   "Press back up until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "band-chest-press": {
+  "cue": "Press forward until your arms are straight and control the return.",
+  "equipment": "Resistance band",
+  "intro": "Band chest press is a beginner-friendly strength exercise that works your chest (pecs), with your triceps and shoulders (delts) helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Band chest press",
+  "steps": [
+   "Anchor a band behind you at chest height and hold a handle in each hand.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "band-lateral-raise": {
+  "cue": "Raise your arms to shoulder height against the band.",
+  "equipment": "Resistance band",
+  "intro": "Band lateral raise is a beginner-friendly strength exercise that works your shoulders (delts). Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Band lateral raise",
+  "steps": [
+   "Stand on the band and hold an end in each hand.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "band-shoulder-press": {
+  "cue": "Press up overhead and lower slowly against the band.",
+  "equipment": "Resistance band",
+  "intro": "Band shoulder press is a beginner-friendly strength exercise that works your shoulders (delts), with your triceps helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Band shoulder press",
+  "steps": [
+   "Stand on the band and hold the ends at your shoulders.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
  "banded-clamshell": {
   "cue": "Open the top knee against the band and lower with control.",
   "equipment": "Resistance band",
@@ -13,6 +98,23 @@
    "Move only from the hip, slowly and with control.",
    "Pause at the end of the movement and squeeze.",
    "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "banded-glute-kickback": {
+  "cue": "Push one heel back and up against the band.",
+  "equipment": "Resistance band",
+  "intro": "Banded glute kickback is a beginner-friendly strength exercise that works your glutes, with your hamstrings helping. Kickbacks and hydrants isolate the glutes so you can strengthen them without loading your spine.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Banded glute kickback",
+  "steps": [
+   "Kneel on all fours with a band looped around your feet.",
+   "Brace your stomach so your lower back stays flat.",
+   "Move the working leg slowly from the hip.",
+   "Squeeze your glute hard at the top for a second.",
+   "Return slowly without letting your knee rest."
   ],
   "v": "3"
  },
@@ -118,6 +220,23 @@
   ],
   "v": "3"
  },
+ "barbell-bench-press": {
+  "cue": "Lower the bar to your mid-chest with elbows at about 45 degrees, then press up and slightly back.",
+  "equipment": "Barbell, Bench",
+  "intro": "Barbell bench press is an intermediate strength exercise that works your chest (pecs), with your triceps and shoulders (delts) helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs)",
+  "name": "Barbell bench press",
+  "steps": [
+   "Lie on the bench with eyes under the bar, feet flat and shoulder blades squeezed together.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
  "barbell-front-squat": {
   "cue": "Keep your elbows up and chest tall so the bar stays over your mid-foot.",
   "equipment": "Barbell",
@@ -169,6 +288,23 @@
   ],
   "v": "3"
  },
+ "barbell-overhead-press": {
+  "cue": "Brace, press the bar straight up and move your head through once it passes your face.",
+  "equipment": "Barbell",
+  "intro": "Barbell overhead press is an intermediate strength exercise that works your shoulders (delts), with your triceps, traps and abs helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts)",
+  "name": "Barbell overhead press",
+  "steps": [
+   "Hold the bar on the front of your shoulders with hands just outside shoulder-width.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
  "barbell-reverse-lunge": {
   "cue": "Step back with control and keep your torso upright as you lower.",
   "equipment": "Barbell",
@@ -183,6 +319,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "bench-dip": {
+  "cue": "Bend your elbows straight back to about 90 degrees, then press up.",
+  "equipment": "Bench",
+  "intro": "Bench dip is a beginner-friendly strength exercise that works your triceps, with your chest (pecs) and shoulders (delts) helping. Dips are a powerful bodyweight builder for the chest, triceps and front shoulders.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Triceps",
+  "name": "Bench dip",
+  "steps": [
+   "Sit on the edge of a bench, hands beside your hips, and slide your bum off.",
+   "Keep your shoulders pulled down away from your ears.",
+   "Bend your elbows to lower your body under control.",
+   "Stop when your upper arms are about parallel to the floor or before any shoulder discomfort.",
+   "Press back up until your arms are straight."
   ],
   "v": "3"
  },
@@ -305,6 +458,40 @@
   ],
   "v": "3"
  },
+ "cable-glute-kickback": {
+  "cue": "Kick your leg straight back and squeeze at the top without arching your back.",
+  "equipment": "Cable machine",
+  "intro": "Cable glute kickback is a beginner-friendly strength exercise that works your glutes, with your hamstrings helping. Kickbacks and hydrants isolate the glutes so you can strengthen them without loading your spine.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Cable glute kickback",
+  "steps": [
+   "Attach an ankle strap to a low pulley and hold the frame.",
+   "Brace your stomach so your lower back stays flat.",
+   "Move the working leg slowly from the hip.",
+   "Squeeze your glute hard at the top for a second.",
+   "Return slowly without letting your knee rest."
+  ],
+  "v": "3"
+ },
+ "cable-lateral-raise": {
+  "cue": "Raise your arm out to the side to shoulder height and lower slowly.",
+  "equipment": "Cable machine",
+  "intro": "Cable lateral raise is a beginner-friendly strength exercise that works your shoulders (delts). Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Cable lateral raise",
+  "steps": [
+   "Stand side-on to a low pulley and take the handle with the far hand.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
  "clamshell": {
   "cue": "Keep your feet together and lift your top knee without rolling your hips back.",
   "equipment": "Bodyweight",
@@ -319,6 +506,40 @@
    "Move only from the hip, slowly and with control.",
    "Pause at the end of the movement and squeeze.",
    "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "clap-push-up": {
+  "cue": "Push up explosively so your hands leave the floor, clap and land with soft elbows.",
+  "equipment": "Bodyweight",
+  "intro": "Clap push-up is an advanced plyometric exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Advanced",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Clap push-up",
+  "steps": [
+   "Start in a strong high plank.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "close-grip-bench-press": {
+  "cue": "Keep your elbows tucked close to your body as you lower and press.",
+  "equipment": "Barbell, Bench",
+  "intro": "Close-grip bench press is an intermediate strength exercise that works your triceps and chest (pecs), with your shoulders (delts) helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Triceps, Chest (pecs)",
+  "name": "Close-grip bench press",
+  "steps": [
+   "Lie on the bench and grip the bar about shoulder-width apart.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
   ],
   "v": "3"
  },
@@ -424,6 +645,57 @@
   ],
   "v": "3"
  },
+ "decline-bench-press": {
+  "cue": "Lower the bar to your lower chest and press straight up.",
+  "equipment": "Barbell, Bench",
+  "intro": "Decline bench press is an intermediate strength exercise that works your chest (pecs), with your triceps helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs)",
+  "name": "Decline bench press",
+  "steps": [
+   "Hook your legs under the pads of a decline bench and lie back.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "decline-push-up": {
+  "cue": "Lower your chest towards the floor while keeping your hips in line.",
+  "equipment": "Bench",
+  "intro": "Decline push-up is an intermediate strength exercise that works your chest (pecs) and shoulders (delts), with your triceps and abs helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs), Shoulders (delts)",
+  "name": "Decline push-up",
+  "steps": [
+   "Put your feet on a bench and hands on the floor in a plank.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "diamond-push-up": {
+  "cue": "Keep your elbows close to your ribs as you lower.",
+  "equipment": "Bodyweight",
+  "intro": "Diamond push-up is an intermediate strength exercise that works your triceps, with your chest (pecs) and shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Triceps",
+  "name": "Diamond push-up",
+  "steps": [
+   "Place your hands close together under your chest so your fingers make a diamond shape.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
  "donkey-kick": {
   "cue": "Keep the knee bent and kick one foot up towards the ceiling, squeezing your glute.",
   "equipment": "Bodyweight",
@@ -438,6 +710,23 @@
    "Move the working leg slowly from the hip.",
    "Squeeze your glute hard at the top for a second.",
    "Return slowly without letting your knee rest."
+  ],
+  "v": "3"
+ },
+ "dumbbell-bench-press": {
+  "cue": "Press the dumbbells up and slightly together, then lower slowly to a deep stretch.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Dumbbell bench press is a beginner-friendly strength exercise that works your chest (pecs), with your triceps and shoulders (delts) helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Dumbbell bench press",
+  "steps": [
+   "Sit with dumbbells on your thighs, lie back and bring them to chest level.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
   ],
   "v": "3"
  },
@@ -492,6 +781,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-floor-press": {
+  "cue": "Lower until your upper arms touch the floor, pause, then press.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell floor press is a beginner-friendly strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Dumbbell floor press",
+  "steps": [
+   "Lie on the floor with knees bent and dumbbells pressed above your chest.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
  "dumbbell-hip-thrust": {
   "cue": "Push through your heels and finish with your shins vertical.",
   "equipment": "Dumbbells, Bench",
@@ -523,6 +829,23 @@
    "Sit your hips back and down over the working leg, keeping your chest up.",
    "Go as low as you can while your heel stays down.",
    "Push off the bent leg to return to the middle."
+  ],
+  "v": "3"
+ },
+ "dumbbell-lateral-raise": {
+  "cue": "Raise your arms out to the sides to shoulder height with a slight bend in your elbows.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell lateral raise is a beginner-friendly strength exercise that works your shoulders (delts). Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Dumbbell lateral raise",
+  "steps": [
+   "Stand tall with a light dumbbell in each hand by your sides.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
   ],
   "v": "3"
  },
@@ -608,6 +931,23 @@
    "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
    "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
    "Let it swing back down and hinge to absorb it, then go straight into the next rep."
+  ],
+  "v": "3"
+ },
+ "fire-hydrant": {
+  "cue": "Lift one bent knee out to the side without tipping your hips.",
+  "equipment": "Bodyweight",
+  "intro": "Fire hydrant is a beginner-friendly strength exercise that works your outer hips (abductors) and glutes. Kickbacks and hydrants isolate the glutes so you can strengthen them without loading your spine.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Outer hips (abductors), Glutes",
+  "name": "Fire hydrant",
+  "steps": [
+   "Kneel on all fours with a flat back.",
+   "Brace your stomach so your lower back stays flat.",
+   "Move the working leg slowly from the hip.",
+   "Squeeze your glute hard at the top for a second.",
+   "Return slowly without letting your knee rest."
   ],
   "v": "3"
  },
@@ -730,6 +1070,23 @@
   ],
   "v": "3"
  },
+ "handstand-push-up": {
+  "cue": "Lower your head under control to a cushion and press back up.",
+  "equipment": "Bodyweight",
+  "intro": "Handstand push-up is an advanced strength exercise that works your shoulders (delts) and triceps, with your traps and abs helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Shoulders (delts), Triceps",
+  "name": "Handstand push-up",
+  "steps": [
+   "Kick up into a handstand against a wall with hands shoulder-width apart.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
  "high-foot-leg-press": {
   "cue": "Push through your heels and feel your glutes and hamstrings doing more of the work.",
   "equipment": "Gym machine",
@@ -778,6 +1135,57 @@
    "Move only from the hip, slowly and with control.",
    "Pause at the end of the movement and squeeze.",
    "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "incline-barbell-bench-press": {
+  "cue": "Lower the bar to your upper chest and press up over your shoulders.",
+  "equipment": "Barbell, Bench",
+  "intro": "Incline barbell bench press is an intermediate strength exercise that works your chest (pecs) and shoulders (delts), with your triceps helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs), Shoulders (delts)",
+  "name": "Incline barbell bench press",
+  "steps": [
+   "Set the bench to 30 to 45 degrees and lie back with eyes under the bar.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "incline-dumbbell-press": {
+  "cue": "Press up over your upper chest and lower until your elbows are just below the bench.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Incline dumbbell press is a beginner-friendly strength exercise that works your chest (pecs) and shoulders (delts), with your triceps helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Shoulders (delts)",
+  "name": "Incline dumbbell press",
+  "steps": [
+   "Set the bench to about 30 degrees and start with the dumbbells at your shoulders.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "incline-push-up": {
+  "cue": "Keep your body straight as you lower your chest to the edge.",
+  "equipment": "Bench",
+  "intro": "Incline push-up is a beginner-friendly strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Incline push-up",
+  "steps": [
+   "Place your hands on a bench or sturdy table and walk your feet back.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
   ],
   "v": "3"
  },
@@ -866,6 +1274,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-overhead-press": {
+  "cue": "Press straight up and finish with your bicep by your ear.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell overhead press is an intermediate strength exercise that works your shoulders (delts), with your triceps and abs helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts)",
+  "name": "Kettlebell overhead press",
+  "steps": [
+   "Hold the kettlebell in the rack position, resting on your forearm.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
  "kettlebell-romanian-deadlift": {
   "cue": "Send your hips back and keep the bell close to your legs.",
   "equipment": "Kettlebell",
@@ -897,6 +1322,40 @@
    "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
    "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
    "Let it swing back down and hinge to absorb it, then go straight into the next rep."
+  ],
+  "v": "3"
+ },
+ "knee-push-up": {
+  "cue": "Lower your chest between your hands and press back up.",
+  "equipment": "Bodyweight",
+  "intro": "Knee push-up is a beginner-friendly strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Knee push-up",
+  "steps": [
+   "Start on your hands and knees, then walk your hands forward so your body is straight from knees to head.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "landmine-press": {
+  "cue": "Press up and forward until your arm is straight.",
+  "equipment": "Landmine",
+  "intro": "Landmine press is a beginner-friendly strength exercise that works your shoulders (delts) and chest (pecs), with your triceps and abs helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts), Chest (pecs)",
+  "name": "Landmine press",
+  "steps": [
+   "Hold the end of a landmine bar at your shoulder in a staggered stance.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
   ],
   "v": "3"
  },
@@ -1002,6 +1461,57 @@
   ],
   "v": "3"
  },
+ "machine-chest-press": {
+  "cue": "Press the handles forward without locking your elbows, then return slowly.",
+  "equipment": "Gym machine",
+  "intro": "Machine chest press is a beginner-friendly strength exercise that works your chest (pecs), with your triceps and shoulders (delts) helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Machine chest press",
+  "steps": [
+   "Adjust the seat so the handles are at mid-chest height.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "machine-lateral-raise": {
+  "cue": "Lift your elbows out to shoulder height and lower slowly.",
+  "equipment": "Gym machine",
+  "intro": "Machine lateral raise is a beginner-friendly strength exercise that works your shoulders (delts). Raises isolate the shoulder muscles to build width and protect your shoulder joints.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Machine lateral raise",
+  "steps": [
+   "Sit with the pads against the outside of your upper arms.",
+   "Stand tall with a slight bend in your elbows.",
+   "Lift the weight slowly to about shoulder height.",
+   "Pause for a second at the top.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "machine-shoulder-press": {
+  "cue": "Press up smoothly and lower until your hands reach shoulder level.",
+  "equipment": "Gym machine",
+  "intro": "Machine shoulder press is a beginner-friendly strength exercise that works your shoulders (delts), with your triceps helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Machine shoulder press",
+  "steps": [
+   "Adjust the seat so the handles start at shoulder height.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
  "nordic-hamstring-curl": {
   "cue": "Lower your body forwards as slowly as you can, catch yourself with your hands, then push back up.",
   "equipment": "Bodyweight",
@@ -1016,6 +1526,23 @@
    "Lower forwards as slowly as you possibly can.",
    "When you can no longer control it, catch yourself with your hands like a push-up.",
    "Use your hands to push back up, helping your hamstrings as much as you need."
+  ],
+  "v": "3"
+ },
+ "parallel-bar-dip": {
+  "cue": "Lean slightly forward and lower until your shoulders are just below your elbows, then press up.",
+  "equipment": "Pull-up bar",
+  "intro": "Parallel bar dip is an intermediate strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Dips are a powerful bodyweight builder for the chest, triceps and front shoulders.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Parallel bar dip",
+  "steps": [
+   "Hold the bars with arms straight and shoulders down.",
+   "Keep your shoulders pulled down away from your ears.",
+   "Bend your elbows to lower your body under control.",
+   "Stop when your upper arms are about parallel to the floor or before any shoulder discomfort.",
+   "Press back up until your arms are straight."
   ],
   "v": "3"
  },
@@ -1036,6 +1563,23 @@
   ],
   "v": "3"
  },
+ "pike-push-up": {
+  "cue": "Bend your elbows to lower the top of your head towards the floor between your hands.",
+  "equipment": "Bodyweight",
+  "intro": "Pike push-up is an intermediate strength exercise that works your shoulders (delts), with your triceps and traps helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts)",
+  "name": "Pike push-up",
+  "steps": [
+   "Start in a downward dog shape with hips high.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
  "pistol-squat": {
   "cue": "Sit down on the standing leg as low as you can, keeping your heel down, and stand back up.",
   "equipment": "Bodyweight",
@@ -1050,6 +1594,23 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "push-press": {
+  "cue": "Dip at the knees, then drive with your legs to help press the bar overhead.",
+  "equipment": "Barbell",
+  "intro": "Push press is an advanced power exercise that works your shoulders (delts) and triceps, with your quadriceps and glutes helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Advanced",
+  "muscles": "Shoulders (delts), Triceps",
+  "name": "Push press",
+  "steps": [
+   "Hold the bar on the front of your shoulders as for an overhead press.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
   ],
   "v": "3"
  },
@@ -1084,6 +1645,23 @@
    "Pull your shoulders down and back to take the slack out of the weight.",
    "Push the floor away with your legs while keeping the weight close to your body.",
    "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
+ "reverse-hyperextension": {
+  "cue": "Lift your legs until they line up with your body, then lower slowly.",
+  "equipment": "Bench",
+  "intro": "Reverse hyperextension is an intermediate strength exercise that works your glutes, hamstrings and lower back. Back extensions strengthen the muscles along your spine and your glutes, which supports good posture and a healthy lower back.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Hamstrings, Lower back",
+  "name": "Reverse hyperextension",
+  "steps": [
+   "Lie face down on a high bench with your hips at the edge and hold on.",
+   "Keep your neck in line with your spine.",
+   "Lift by squeezing your glutes and lower back together.",
+   "Stop when your body is in a straight line: don\u2019t over-arch.",
+   "Lower slowly."
   ],
   "v": "3"
  },
@@ -1135,6 +1713,23 @@
    "Rise up onto the balls of your feet as high as you can.",
    "Pause for a second at the top.",
    "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "seated-dumbbell-shoulder-press": {
+  "cue": "Press up until your arms are straight, then lower to ear height.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Seated dumbbell shoulder press is a beginner-friendly strength exercise that works your shoulders (delts), with your triceps helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Seated dumbbell shoulder press",
+  "steps": [
+   "Sit on an upright bench with dumbbells at shoulder height, palms forward.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
   ],
   "v": "3"
  },
@@ -1308,6 +1903,23 @@
   ],
   "v": "3"
  },
+ "smith-machine-bench-press": {
+  "cue": "Unrack, lower under control and press without bouncing.",
+  "equipment": "Smith machine, Bench",
+  "intro": "Smith machine bench press is a beginner-friendly strength exercise that works your chest (pecs), with your triceps and shoulders (delts) helping. Pressing builds the chest, shoulders and triceps, the main pushing muscles of your upper body.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Smith machine bench press",
+  "steps": [
+   "Position the bench so the bar lines up with your mid-chest.",
+   "Squeeze your shoulder blades together and plant your feet.",
+   "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
+   "Pause lightly without bouncing.",
+   "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
  "smith-machine-squat": {
   "cue": "Control the way down and press through your whole foot.",
   "equipment": "Smith machine",
@@ -1322,6 +1934,23 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "spiderman-push-up": {
+  "cue": "As you lower, bring one knee out to your elbow, then switch sides each rep.",
+  "equipment": "Bodyweight",
+  "intro": "Spiderman push-up is an intermediate strength exercise that works your chest (pecs), with your obliques, hip flexors and triceps helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs)",
+  "name": "Spiderman push-up",
+  "steps": [
+   "Start in a high plank.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
   ],
   "v": "3"
  },
@@ -1373,6 +2002,23 @@
    "Rise up onto the balls of your feet as high as you can.",
    "Pause for a second at the top.",
    "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "standing-dumbbell-press": {
+  "cue": "Squeeze your glutes and press straight up without leaning back.",
+  "equipment": "Dumbbells",
+  "intro": "Standing dumbbell press is a beginner-friendly strength exercise that works your shoulders (delts), with your triceps and abs helping. Overhead pressing builds strong, rounded shoulders and triceps and trains your core to stay stable under load.",
+  "kicker": "SHOULDERS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Standing dumbbell press",
+  "steps": [
+   "Stand tall with dumbbells at your shoulders.",
+   "Brace your stomach and squeeze your glutes so you don\u2019t lean back.",
+   "Press the weight straight up in a line over your mid-foot.",
+   "Finish with your arms straight and biceps by your ears.",
+   "Lower under control back to shoulder height."
   ],
   "v": "3"
  },
@@ -1495,6 +2141,23 @@
   ],
   "v": "3"
  },
+ "wall-push-up": {
+  "cue": "Bend your elbows to bring your chest towards the wall, then push away.",
+  "equipment": "Bodyweight",
+  "intro": "Wall push-up is a beginner-friendly strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Wall push-up",
+  "steps": [
+   "Stand an arm\u2019s length from a wall and place your palms on it at shoulder height.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
  "wall-sit": {
   "cue": "Slide down until your thighs are as close to parallel as you can hold, then breathe steadily.",
   "equipment": "Bodyweight",
@@ -1509,6 +2172,23 @@
    "Brace your stomach and keep breathing steadily.",
    "Hold for the target time.",
    "Come out of the position slowly and with control."
+  ],
+  "v": "3"
+ },
+ "wide-push-up": {
+  "cue": "Lower until your chest is level with your hands.",
+  "equipment": "Bodyweight",
+  "intro": "Wide push-up is a beginner-friendly strength exercise that works your chest (pecs), with your shoulders (delts) and triceps helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs)",
+  "name": "Wide push-up",
+  "steps": [
+   "Set your hands wider than a normal push-up.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
   ],
   "v": "3"
  },
