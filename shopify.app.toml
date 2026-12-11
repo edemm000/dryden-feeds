@@ -8,7 +8,7 @@ application_url = "https://edemm000.github.io/dryden-feeds"
 embedded = false
 
 [access_scopes]
-scopes = "read_content,read_files,read_metaobjects,read_online_store_pages"
+scopes = "read_content,read_files,read_metaobjects,read_online_store_pages,write_app_proxy"
 
 [app_proxy]
 url = "https://edemm000.github.io/dryden-feeds"

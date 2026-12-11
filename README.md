@@ -53,7 +53,7 @@ the results of the last check.
 1. Open https://dev.shopify.com/dashboard and choose **Create app**, then
    **Start from Dev Dashboard**. Name it `Dryden RSS Feeds`.
 2. Create a **version** with these settings:
-   - Access scopes: `read_content, read_files, read_metaobjects, read_online_store_pages`
+   - Access scopes: `read_content, read_files, read_metaobjects, read_online_store_pages, write_app_proxy` (the App proxy section only appears after `write_app_proxy` is added)
    - **App proxy**: Prefix `apps`, Subpath `feeds`, Proxy URL
      `https://edemm000.github.io/dryden-feeds`
    - App URL: the same GitHub Pages URL
