@@ -1920,6 +1920,23 @@
   ],
   "v": "3"
  },
+ "duck-and-punch": {
+  "cue": "Bend your knees to duck under an imaginary punch, then come up throwing a jab-cross.",
+  "equipment": "Bodyweight",
+  "intro": "Duck and punch is a beginner-friendly cardio exercise that works your quadriceps and shoulders (delts), with your glutes and abs helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Shoulders (delts)",
+  "name": "Duck and punch",
+  "steps": [
+   "Stand in a boxing stance with your hands up.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "dumbbell-bench-press": {
   "cue": "Press the dumbbells up and slightly together, then lower slowly to a deep stretch.",
   "equipment": "Dumbbells, Bench",
@@ -2583,6 +2600,23 @@
   ],
   "v": "3"
  },
+ "front-kicks": {
+  "cue": "Lift your knee, then snap your foot forward and pull it back quickly.",
+  "equipment": "Bodyweight",
+  "intro": "Front kicks are an intermediate cardio exercise that works your hip flexors and quadriceps, with your abs and glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hip flexors, Quadriceps",
+  "name": "Front kicks",
+  "steps": [
+   "Stand in a fighting stance with your hands up.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "front-raise": {
   "cue": "Lift straight in front to shoulder height without swinging.",
   "equipment": "Dumbbells",
@@ -2835,6 +2869,23 @@
    "Curl your ribs towards your hips, lifting your shoulders.",
    "Pause and squeeze your abs at the top.",
    "Lower slowly with control."
+  ],
+  "v": "3"
+ },
+ "heel-to-toe-walk": {
+  "cue": "Walk in a straight line, placing your heel right in front of the toes of your other foot.",
+  "equipment": "Bodyweight",
+  "intro": "Heel-to-toe walk is a beginner-friendly mobility exercise that works your calves, with your abs and inner thighs (adductors) helping. Holding a position builds strength and endurance in a safe, simple way, without any equipment.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Heel-to-toe walk",
+  "steps": [
+   "Stand tall next to a wall or rail so you can hold it if you need to.",
+   "Get into position and check your alignment.",
+   "Brace your stomach and keep breathing steadily.",
+   "Hold for the target time.",
+   "Come out of the position slowly and with control."
   ],
   "v": "3"
  },
@@ -3583,6 +3634,23 @@
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
    "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "knee-strikes": {
+  "cue": "Pull your hands down as you drive one knee up hard, then switch.",
+  "equipment": "Bodyweight",
+  "intro": "Knee strikes are a beginner-friendly cardio exercise that works your hip flexors and abs, with your quadriceps and glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hip flexors, Abs",
+  "name": "Knee strikes",
+  "steps": [
+   "Stand tall with your arms reaching up as if holding a target.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -4399,6 +4467,23 @@
    "Hold the position and relax the muscle you are stretching.",
    "Breathe out and sink a little deeper as the tension eases.",
    "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
+ "pad-work-combos": {
+  "cue": "Throw the combo your partner calls and bring your hands back to your face after every punch.",
+  "equipment": "Boxing gloves and pads",
+  "intro": "Pad work combos are an intermediate cardio exercise that works your shoulders (delts) and chest (pecs), with your abs and obliques helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts), Chest (pecs)",
+  "name": "Pad work combos",
+  "steps": [
+   "Your partner holds the pads at face height while you stand in a boxing stance wearing gloves.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -5439,6 +5524,23 @@
   ],
   "v": "3"
  },
+ "single-leg-balance": {
+  "cue": "Lift one foot off the floor and hold still, then switch legs.",
+  "equipment": "Bodyweight",
+  "intro": "Single-leg balance is a beginner-friendly mobility exercise that works your glutes and calves, with your abs and outer hips (abductors) helping. Holding a position builds strength and endurance in a safe, simple way, without any equipment.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes, Calves",
+  "name": "Single-leg balance",
+  "steps": [
+   "Stand tall next to a wall or chair with your arms out if you need them.",
+   "Get into position and check your alignment.",
+   "Brace your stomach and keep breathing steadily.",
+   "Hold for the target time.",
+   "Come out of the position slowly and with control."
+  ],
+  "v": "3"
+ },
  "single-leg-calf-raise": {
   "cue": "Lower your heel all the way down, then rise as high as you can.",
   "equipment": "Chair or step",
@@ -5762,6 +5864,23 @@
   ],
   "v": "3"
  },
+ "speed-punches": {
+  "cue": "Punch straight out, fast and light, alternating hands.",
+  "equipment": "Bodyweight",
+  "intro": "Speed punches are a beginner-friendly cardio exercise that works your shoulders (delts), with your chest (pecs) and abs helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts)",
+  "name": "Speed punches",
+  "steps": [
+   "Stand square with your feet shoulder-width apart and your fists up.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "sphinx-pose": {
   "cue": "Relax your lower back and breathe slowly.",
   "equipment": "Bodyweight",
@@ -5827,6 +5946,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "sprawls": {
+  "cue": "Drop your hands to the floor and kick your legs back with your hips low, then jump back up.",
+  "equipment": "Bodyweight",
+  "intro": "Sprawls are an intermediate cardio exercise that works your chest (pecs) and quadriceps, with your abs and shoulders (delts) helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs), Quadriceps",
+  "name": "Sprawls",
+  "steps": [
+   "Stand in an athletic stance with your hands up.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
