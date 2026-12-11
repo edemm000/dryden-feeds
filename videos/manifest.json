@@ -101,6 +101,23 @@
   ],
   "v": "3"
  },
+ "band-curl": {
+  "cue": "Curl up and resist the band on the way down.",
+  "equipment": "Resistance band",
+  "intro": "Band curl is a beginner-friendly strength exercise that works your biceps. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps",
+  "name": "Band curl",
+  "steps": [
+   "Stand on a band and hold the ends with palms forward.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "band-lat-pulldown": {
   "cue": "Pull your elbows down to your sides against the band.",
   "equipment": "Resistance band",
@@ -132,6 +149,40 @@
    "Lift the weight slowly to about shoulder height.",
    "Pause for a second at the top.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "band-pull-apart": {
+  "cue": "Pull the band apart until it touches your chest, then return slowly.",
+  "equipment": "Resistance band",
+  "intro": "Band pull-apart is a beginner-friendly strength exercise that works your rear shoulders and upper back. Face pulls and pull-aparts strengthen the rear shoulders and upper back, which helps posture and keeps your shoulders healthy.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Rear shoulders, Upper back",
+  "name": "Band pull-apart",
+  "steps": [
+   "Hold a band in front of your chest with straight arms.",
+   "Stand tall with your ribs down.",
+   "Pull your hands back and apart, leading with your elbows.",
+   "Squeeze between your shoulder blades at the end.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "band-row": {
+  "cue": "Pull your elbows back past your ribs and pause.",
+  "equipment": "Resistance band",
+  "intro": "Band row is a beginner-friendly strength exercise that works your upper back and lats, with your biceps helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Lats",
+  "name": "Band row",
+  "steps": [
+   "Loop a band around a post at chest height and step back.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -339,6 +390,23 @@
   ],
   "v": "3"
  },
+ "barbell-curl": {
+  "cue": "Curl the bar up without swinging and lower it slowly.",
+  "equipment": "Barbell",
+  "intro": "Barbell curl is a beginner-friendly strength exercise that works your biceps, with your forearms and grip helping. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps",
+  "name": "Barbell curl",
+  "steps": [
+   "Stand tall holding the bar with an underhand grip at shoulder-width.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "barbell-front-squat": {
   "cue": "Keep your elbows up and chest tall so the bar stays over your mid-foot.",
   "equipment": "Barbell",
@@ -424,6 +492,40 @@
   ],
   "v": "3"
  },
+ "barbell-shrug": {
+  "cue": "Lift your shoulders straight up towards your ears, pause and lower.",
+  "equipment": "Barbell",
+  "intro": "Barbell shrug is a beginner-friendly strength exercise that works your traps, with your forearms and grip helping. Shrugs and upright rows target the trapezius muscles that support your neck and shoulders.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Traps",
+  "name": "Barbell shrug",
+  "steps": [
+   "Hold the bar at your thighs with a shoulder-width grip.",
+   "Stand tall holding the weight with arms long.",
+   "Lift your shoulders straight up, or lead with your elbows for upright rows.",
+   "Pause and squeeze at the top.",
+   "Lower slowly."
+  ],
+  "v": "3"
+ },
+ "bear-plank-hold": {
+  "cue": "Keep your back flat and hold.",
+  "equipment": "Bodyweight",
+  "intro": "Bear plank hold is a beginner-friendly strength exercise that works your abs, with your shoulders (delts) and quadriceps helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Bear plank hold",
+  "steps": [
+   "Kneel on all fours, then lift your knees an inch off the floor.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
  "bench-dip": {
   "cue": "Bend your elbows straight back to about 90 degrees, then press up.",
   "equipment": "Bench",
@@ -455,6 +557,23 @@
    "Lift the weight slowly to about shoulder height.",
    "Pause for a second at the top.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "bicycle-crunch": {
+  "cue": "Bring one elbow towards the opposite knee while the other leg straightens, then switch.",
+  "equipment": "Bodyweight",
+  "intro": "Bicycle crunch is a beginner-friendly strength exercise that works your abs and obliques, with your hip flexors helping. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs, Obliques",
+  "name": "Bicycle crunch",
+  "steps": [
+   "Lie on your back with hands by your ears and legs raised.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
   ],
   "v": "3"
  },
@@ -591,6 +710,40 @@
    "Open your arms in a wide arc until you feel a stretch across your chest.",
    "Squeeze your chest to bring your hands back together.",
    "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
+ "cable-crunch": {
+  "cue": "Curl your ribs down towards your hips, keeping your hips still.",
+  "equipment": "Cable machine",
+  "intro": "Cable crunch is an intermediate strength exercise that works your abs. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Cable crunch",
+  "steps": [
+   "Kneel facing a high pulley holding a rope beside your head.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
+  ],
+  "v": "3"
+ },
+ "cable-curl": {
+  "cue": "Curl to your chest while keeping constant tension.",
+  "equipment": "Cable machine",
+  "intro": "Cable curl is a beginner-friendly strength exercise that works your biceps, with your forearms and grip helping. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps",
+  "name": "Cable curl",
+  "steps": [
+   "Face a low pulley and hold a bar with an underhand grip.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -744,6 +897,23 @@
    "Pull your shoulders down first, then drive your elbows down.",
    "Bring the handle to your upper chest or thighs, depending on the exercise.",
    "Let it return slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "concentration-curl": {
+  "cue": "Curl the dumbbell to your shoulder and squeeze.",
+  "equipment": "Dumbbells",
+  "intro": "Concentration curl is a beginner-friendly strength exercise that works your biceps. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps",
+  "name": "Concentration curl",
+  "steps": [
+   "Sit on a bench and rest the back of your arm against the inside of your thigh.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -1002,6 +1172,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-curl": {
+  "cue": "Keep your elbows at your sides as you curl and squeeze at the top.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell curl is a beginner-friendly strength exercise that works your biceps, with your forearms and grip helping. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps",
+  "name": "Dumbbell curl",
+  "steps": [
+   "Stand with dumbbells by your sides, palms facing forward.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "dumbbell-deadlift": {
   "cue": "Hinge down with a flat back, grab the weights and stand tall.",
   "equipment": "Dumbbells",
@@ -1138,6 +1325,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-shrug": {
+  "cue": "Shrug straight up without rolling your shoulders.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell shrug is a beginner-friendly strength exercise that works your traps, with your forearms and grip helping. Shrugs and upright rows target the trapezius muscles that support your neck and shoulders.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Traps",
+  "name": "Dumbbell shrug",
+  "steps": [
+   "Hold heavy dumbbells by your sides.",
+   "Stand tall holding the weight with arms long.",
+   "Lift your shoulders straight up, or lead with your elbows for upright rows.",
+   "Pause and squeeze at the top.",
+   "Lower slowly."
+  ],
+  "v": "3"
+ },
  "dumbbell-skull-crusher": {
   "cue": "Lower the weights beside your head and press back up.",
   "equipment": "Dumbbells, Bench",
@@ -1203,6 +1407,57 @@
    "Drive your hips forward powerfully and squeeze your glutes to stand tall.",
    "Let the weight float up to chest height: your arms guide it, they don\u2019t lift it.",
    "Let it swing back down and hinge to absorb it, then go straight into the next rep."
+  ],
+  "v": "3"
+ },
+ "ez-bar-curl": {
+  "cue": "Curl to your shoulders and lower until your arms are straight.",
+  "equipment": "EZ bar",
+  "intro": "EZ bar curl is a beginner-friendly strength exercise that works your biceps, with your forearms and grip helping. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps",
+  "name": "EZ bar curl",
+  "steps": [
+   "Hold an EZ bar on the angled grips.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "face-pull": {
+  "cue": "Pull the rope to your face and spread your hands as your elbows go back.",
+  "equipment": "Cable machine",
+  "intro": "Face pull is a beginner-friendly strength exercise that works your rear shoulders and upper back, with your traps helping. Face pulls and pull-aparts strengthen the rear shoulders and upper back, which helps posture and keeps your shoulders healthy.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Rear shoulders, Upper back",
+  "name": "Face pull",
+  "steps": [
+   "Set a rope at upper chest height and hold the ends with thumbs pointing back.",
+   "Stand tall with your ribs down.",
+   "Pull your hands back and apart, leading with your elbows.",
+   "Squeeze between your shoulder blades at the end.",
+   "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "farmers-carry": {
+  "cue": "Walk with short, steady steps, shoulders down and chest up.",
+  "equipment": "Dumbbells",
+  "intro": "Farmer\u2019s carry is a beginner-friendly strength exercise that works your forearms and grip and traps, with your abs and glutes helping. Carries and sled pushes build grip, core and full-body strength while getting your heart rate up.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Forearms and grip, Traps",
+  "name": "Farmer\u2019s carry",
+  "steps": [
+   "Pick up heavy dumbbells or kettlebells and stand tall.",
+   "Brace your stomach and stand tall.",
+   "Pull your shoulders down and back.",
+   "Walk or push with short, steady steps.",
+   "Set the weight down safely with a straight back."
   ],
   "v": "3"
  },
@@ -1359,6 +1614,23 @@
   ],
   "v": "3"
  },
+ "hammer-curl": {
+  "cue": "Curl up keeping your thumbs pointing to the ceiling.",
+  "equipment": "Dumbbells",
+  "intro": "Hammer curl is a beginner-friendly strength exercise that works your biceps and forearms and grip. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps, Forearms and grip",
+  "name": "Hammer curl",
+  "steps": [
+   "Hold dumbbells by your sides with palms facing each other.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "handstand-push-up": {
   "cue": "Lower your head under control to a cushion and press back up.",
   "equipment": "Bodyweight",
@@ -1390,6 +1662,23 @@
    "Move through a smooth, full range of motion without bouncing.",
    "Pause briefly at the hardest point of each rep.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "high-plank": {
+  "cue": "Push the floor away and hold your body in one straight line.",
+  "equipment": "Bodyweight",
+  "intro": "High plank is a beginner-friendly strength exercise that works your abs, with your shoulders (delts), chest (pecs) and triceps helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "High plank",
+  "steps": [
+   "Start at the top of a push-up with hands under your shoulders.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
   ],
   "v": "3"
  },
@@ -1441,6 +1730,23 @@
    "Lower the weight under control to your chest, with elbows at about 45 degrees from your body.",
    "Pause lightly without bouncing.",
    "Press back up until your arms are straight but not locked."
+  ],
+  "v": "3"
+ },
+ "incline-dumbbell-curl": {
+  "cue": "Curl up without letting your elbows move forward.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Incline dumbbell curl is an intermediate strength exercise that works your biceps. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Biceps",
+  "name": "Incline dumbbell curl",
+  "steps": [
+   "Sit back on a 45-degree bench with arms hanging straight down.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -1648,6 +1954,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-row": {
+  "cue": "Row the bells to your hips and lower slowly.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell row is a beginner-friendly strength exercise that works your lats and upper back, with your biceps helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats, Upper back",
+  "name": "Kettlebell row",
+  "steps": [
+   "Hinge forward with a kettlebell in each hand.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "kettlebell-swing": {
   "cue": "Hike the bell back between your legs, then snap your hips forward so it floats to chest height.",
   "equipment": "Kettlebell",
@@ -1679,6 +2002,23 @@
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
    "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "kneeling-plank": {
+  "cue": "Brace your stomach and hold without letting your hips sag.",
+  "equipment": "Bodyweight",
+  "intro": "Kneeling plank is a beginner-friendly strength exercise that works your abs, with your shoulders (delts) helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Kneeling plank",
+  "steps": [
+   "Rest on your forearms and knees with your body straight from knees to head.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
   ],
   "v": "3"
  },
@@ -1954,6 +2294,23 @@
   ],
   "v": "3"
  },
+ "overhead-carry": {
+  "cue": "Walk slowly with your bicep by your ear and ribs down.",
+  "equipment": "Kettlebell",
+  "intro": "Overhead carry is an intermediate strength exercise that works your shoulders (delts) and abs, with your traps helping. Carries and sled pushes build grip, core and full-body strength while getting your heart rate up.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts), Abs",
+  "name": "Overhead carry",
+  "steps": [
+   "Press a kettlebell or dumbbell overhead and lock your arm.",
+   "Brace your stomach and stand tall.",
+   "Pull your shoulders down and back.",
+   "Walk or push with short, steady steps.",
+   "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
  "parallel-bar-dip": {
   "cue": "Lean slightly forward and lower until your shoulders are just below your elbows, then press up.",
   "equipment": "Pull-up bar",
@@ -2056,6 +2413,57 @@
   ],
   "v": "3"
  },
+ "plank-jack": {
+  "cue": "Jump your feet out wide and back in while keeping your hips level.",
+  "equipment": "Bodyweight",
+  "intro": "Plank jack is an intermediate cardio exercise that works your abs, with your shoulders (delts) and calves helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Plank jack",
+  "steps": [
+   "Start in a high plank with feet together.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "plank-saw": {
+  "cue": "Rock your body forwards and backwards a few inches using your shoulders.",
+  "equipment": "Bodyweight",
+  "intro": "Plank saw is an intermediate strength exercise that works your abs, with your shoulders (delts) helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Plank saw",
+  "steps": [
+   "Hold a forearm plank.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "plank-shoulder-tap": {
+  "cue": "Tap one shoulder with the opposite hand without rocking your hips.",
+  "equipment": "Bodyweight",
+  "intro": "Plank shoulder tap is an intermediate strength exercise that works your abs and obliques, with your shoulders (delts) helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs, Obliques",
+  "name": "Plank shoulder tap",
+  "steps": [
+   "Hold a high plank with feet a little wider than hips.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
  "plate-front-raise": {
   "cue": "Raise the plate to eye level and lower slowly.",
   "equipment": "Weight plate",
@@ -2070,6 +2478,57 @@
    "Lift the weight slowly to about shoulder height.",
    "Pause for a second at the top.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "plate-pinch": {
+  "cue": "Hold or walk for time without letting them slip.",
+  "equipment": "Weight plate",
+  "intro": "Plate pinch is an intermediate strength exercise that works your forearms and grip. Carries and sled pushes build grip, core and full-body strength while getting your heart rate up.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Forearms and grip",
+  "name": "Plate pinch",
+  "steps": [
+   "Pinch two plates together, smooth sides out, with your fingers and thumb.",
+   "Brace your stomach and stand tall.",
+   "Pull your shoulders down and back.",
+   "Walk or push with short, steady steps.",
+   "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
+ "preacher-curl": {
+  "cue": "Curl up and lower slowly until your arms are nearly straight.",
+  "equipment": "EZ bar, Bench",
+  "intro": "Preacher curl is a beginner-friendly strength exercise that works your biceps. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Biceps",
+  "name": "Preacher curl",
+  "steps": [
+   "Sit at a preacher bench with the backs of your arms on the pad.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "prone-y-t-w-raise": {
+  "cue": "Lift your arms into a Y, then a T, then a W shape, squeezing between your shoulder blades.",
+  "equipment": "Bodyweight",
+  "intro": "Prone Y-T-W raise is a beginner-friendly strength exercise that works your upper back and rear shoulders, with your traps and lower back helping. Face pulls and pull-aparts strengthen the rear shoulders and upper back, which helps posture and keeps your shoulders healthy.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Rear shoulders",
+  "name": "Prone Y-T-W raise",
+  "steps": [
+   "Lie face down with arms overhead.",
+   "Stand tall with your ribs down.",
+   "Pull your hands back and apart, leading with your elbows.",
+   "Squeeze between your shoulder blades at the end.",
+   "Return slowly to the start."
   ],
   "v": "3"
  },
@@ -2138,6 +2597,57 @@
    "Pull your shoulders down and back to take the slack out of the weight.",
    "Push the floor away with your legs while keeping the weight close to your body.",
    "Stand tall with your hips through, then reverse the movement to lower the weight under control."
+  ],
+  "v": "3"
+ },
+ "renegade-row": {
+  "cue": "Row one dumbbell to your hip without letting your hips rotate.",
+  "equipment": "Dumbbells",
+  "intro": "Renegade row is an advanced strength exercise that works your lats, upper back and abs, with your biceps and obliques helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Advanced",
+  "muscles": "Lats, Upper back, Abs",
+  "name": "Renegade row",
+  "steps": [
+   "Hold a high plank with your hands on two dumbbells.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "reverse-crunch": {
+  "cue": "Curl your hips off the floor by pulling your knees towards your chest.",
+  "equipment": "Bodyweight",
+  "intro": "Reverse crunch is a beginner-friendly strength exercise that works your abs. Leg raises work the lower part of the abs and the hip flexors, building control through your pelvis.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Reverse crunch",
+  "steps": [
+   "Lie on your back with knees bent at 90 degrees and feet in the air.",
+   "Brace your stomach and press your lower back towards the floor or keep your body still.",
+   "Lift your legs under control.",
+   "Curl your pelvis up slightly at the top to finish with your abs.",
+   "Lower slowly without letting your back arch."
+  ],
+  "v": "3"
+ },
+ "reverse-curl": {
+  "cue": "Curl up keeping your wrists straight.",
+  "equipment": "EZ bar",
+  "intro": "Reverse curl is a beginner-friendly strength exercise that works your forearms and grip and biceps. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Forearms and grip, Biceps",
+  "name": "Reverse curl",
+  "steps": [
+   "Hold the bar with an overhand grip at shoulder-width.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -2226,6 +2736,23 @@
   ],
   "v": "3"
  },
+ "seal-row": {
+  "cue": "Pull the bar to the underside of the bench and lower all the way.",
+  "equipment": "Barbell, Bench",
+  "intro": "Seal row is an intermediate strength exercise that works your upper back and lats, with your rear shoulders helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Upper back, Lats",
+  "name": "Seal row",
+  "steps": [
+   "Lie face down on a high flat bench with the bar underneath.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "seated-cable-row": {
   "cue": "Pull the handle to your belly while sitting tall and squeeze your shoulder blades.",
   "equipment": "Cable machine",
@@ -2308,6 +2835,23 @@
    "Move only from the hip, slowly and with control.",
    "Pause at the end of the movement and squeeze.",
    "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "side-plank": {
+  "cue": "Lift your hips until your body is straight and hold.",
+  "equipment": "Bodyweight",
+  "intro": "Side plank is a beginner-friendly strength exercise that works your obliques, with your abs, outer hips (abductors) and shoulders (delts) helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Obliques",
+  "name": "Side plank",
+  "steps": [
+   "Lie on your side with your elbow under your shoulder and legs stacked.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
   ],
   "v": "3"
  },
@@ -2410,6 +2954,23 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "sit-up": {
+  "cue": "Roll all the way up to sitting, then lower back down with control.",
+  "equipment": "Bodyweight",
+  "intro": "Sit-up is a beginner-friendly strength exercise that works your abs, with your hip flexors helping. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Sit-up",
+  "steps": [
+   "Lie on your back with knees bent and feet anchored or flat.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
   ],
   "v": "3"
  },
@@ -2532,6 +3093,23 @@
   ],
   "v": "3"
  },
+ "stability-ball-crunch": {
+  "cue": "Curl up off the ball and lower into a stretch.",
+  "equipment": "Stability ball",
+  "intro": "Stability ball crunch is a beginner-friendly strength exercise that works your abs. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Stability ball crunch",
+  "steps": [
+   "Sit on a stability ball and walk your feet out until your lower back is supported.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
+  ],
+  "v": "3"
+ },
  "stability-ball-hamstring-curl": {
   "cue": "Keep your hips up and roll the ball towards you with your heels.",
   "equipment": "Stability ball",
@@ -2634,6 +3212,23 @@
   ],
   "v": "3"
  },
+ "suitcase-carry": {
+  "cue": "Walk without leaning towards the weight.",
+  "equipment": "Kettlebell",
+  "intro": "Suitcase carry is an intermediate strength exercise that works your obliques and forearms and grip, with your traps and abs helping. Carries and sled pushes build grip, core and full-body strength while getting your heart rate up.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Obliques, Forearms and grip",
+  "name": "Suitcase carry",
+  "steps": [
+   "Hold one heavy weight in one hand by your side.",
+   "Brace your stomach and stand tall.",
+   "Pull your shoulders down and back.",
+   "Walk or push with short, steady steps.",
+   "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
  "sumo-deadlift": {
   "cue": "Push your knees out and keep your chest up as you drive the floor away.",
   "equipment": "Barbell",
@@ -2665,6 +3260,23 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "suspension-trainer-row": {
+  "cue": "Pull your chest to your hands keeping a straight body.",
+  "equipment": "Suspension trainer",
+  "intro": "Suspension trainer row is a beginner-friendly strength exercise that works your upper back and lats, with your biceps and abs helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Lats",
+  "name": "Suspension trainer row",
+  "steps": [
+   "Hold the handles and lean back with arms straight.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
@@ -2716,6 +3328,23 @@
    "Rise up onto the balls of your feet as high as you can.",
    "Pause for a second at the top.",
    "Lower slowly until your heels drop into a stretch."
+  ],
+  "v": "3"
+ },
+ "toe-touch-crunch": {
+  "cue": "Reach your hands up towards your toes, lifting your shoulders off the floor.",
+  "equipment": "Bodyweight",
+  "intro": "Toe touch crunch is a beginner-friendly strength exercise that works your abs. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Toe touch crunch",
+  "steps": [
+   "Lie on your back with legs straight up towards the ceiling.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
   ],
   "v": "3"
  },
@@ -2804,6 +3433,23 @@
   ],
   "v": "3"
  },
+ "v-up": {
+  "cue": "Lift your arms and legs at the same time to meet in a V, then lower slowly.",
+  "equipment": "Bodyweight",
+  "intro": "V-up is an advanced strength exercise that works your abs, with your hip flexors helping. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Advanced",
+  "muscles": "Abs",
+  "name": "V-up",
+  "steps": [
+   "Lie flat with arms overhead and legs straight.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
+  ],
+  "v": "3"
+ },
  "walking-lunge": {
   "cue": "Lunge forward, then bring the back foot through into the next lunge without stopping.",
   "equipment": "Dumbbells",
@@ -2869,6 +3515,23 @@
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
    "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "wrist-curl": {
+  "cue": "Curl your wrists up as far as you can and lower slowly.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Wrist curl is a beginner-friendly strength exercise that works your forearms and grip. Curls build the biceps and forearms for stronger arms and a better grip for all your pulling exercises.",
+  "kicker": "ARMS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Forearms and grip",
+  "name": "Wrist curl",
+  "steps": [
+   "Sit with your forearms on your thighs, palms up, holding dumbbells.",
+   "Keep your elbows pinned close to your sides.",
+   "Curl the weight up by bending at the elbow only.",
+   "Squeeze your biceps at the top.",
+   "Lower slowly until your arms are straight."
   ],
   "v": "3"
  },
