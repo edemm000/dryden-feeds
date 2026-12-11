@@ -1,1 +1,172 @@
-{}
+{
+ "barbell-back-squat": {
+  "cue": "Brace hard, sit down between your heels and drive the floor away.",
+  "equipment": "Barbell",
+  "intro": "Barbell back squat is an intermediate strength exercise that works your quadriceps and glutes, with your hamstrings, inner thighs (adductors), abs and lower back helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Barbell back squat",
+  "steps": [
+   "Set the bar on your upper back, not your neck, and step back from the rack with feet about shoulder-width apart.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "2"
+ },
+ "bodyweight-squat": {
+  "cue": "Reach your arms forward as you sit back and down, then stand tall and squeeze your glutes.",
+  "equipment": "Bodyweight",
+  "intro": "Bodyweight squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Bodyweight squat",
+  "steps": [
+   "Stand with feet shoulder-width apart, toes turned out slightly, arms relaxed.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "2"
+ },
+ "burpee": {
+  "cue": "Drop your hands to the floor, jump your feet back to a plank, jump them in and leap up.",
+  "equipment": "Bodyweight",
+  "intro": "Burpee is an intermediate cardio exercise that works your quadriceps and chest (pecs), with your shoulders (delts), abs and glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Chest (pecs)",
+  "name": "Burpee",
+  "steps": [
+   "Stand with feet shoulder-width apart.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "2"
+ },
+ "crunch": {
+  "cue": "Curl your shoulders off the floor by squeezing your abs, then lower slowly.",
+  "equipment": "Bodyweight",
+  "intro": "Crunch is a beginner-friendly strength exercise that works your abs. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Crunch",
+  "steps": [
+   "Lie on your back with knees bent, feet flat and fingertips by your ears.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
+  ],
+  "v": "2"
+ },
+ "forearm-plank": {
+  "cue": "Squeeze your glutes, tuck your ribs down and hold a straight line from head to heels.",
+  "equipment": "Bodyweight",
+  "intro": "Forearm plank is a beginner-friendly strength exercise that works your abs, with your shoulders (delts), glutes and obliques helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Forearm plank",
+  "steps": [
+   "Rest on your forearms with elbows under shoulders and legs straight behind you.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "2"
+ },
+ "forward-lunge": {
+  "cue": "Step forward, lower both knees to about 90 degrees, then push back to standing.",
+  "equipment": "Bodyweight",
+  "intro": "Forward lunge is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings and inner thighs (adductors) helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Forward lunge",
+  "steps": [
+   "Stand tall with feet hip-width apart and hands on your hips.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "2"
+ },
+ "glute-bridge": {
+  "cue": "Drive through your heels to lift your hips and squeeze your glutes hard at the top.",
+  "equipment": "Bodyweight",
+  "intro": "Glute bridge is a beginner-friendly strength exercise that works your glutes, with your hamstrings and abs helping. Bridges and hip thrusts are among the best exercises for building the glutes, and they are gentle on your lower back and knees.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Glute bridge",
+  "steps": [
+   "Lie on your back with knees bent and feet flat, hip-width apart.",
+   "Plant your feet so your shins are vertical at the top.",
+   "Tuck your chin and ribs down slightly.",
+   "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+   "Squeeze your glutes hard at the top for a second, then lower with control."
+  ],
+  "v": "2"
+ },
+ "jumping-jacks": {
+  "cue": "Jump your feet out as your arms go overhead, then jump back in.",
+  "equipment": "Bodyweight",
+  "intro": "Jumping jacks are a beginner-friendly cardio exercise that works your calves and shoulders (delts), with your quadriceps and glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves, Shoulders (delts)",
+  "name": "Jumping jacks",
+  "steps": [
+   "Stand with feet together and arms by your sides.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "2"
+ },
+ "push-up": {
+  "cue": "Lower your chest to just above the floor in one straight line, then push the floor away.",
+  "equipment": "Bodyweight",
+  "intro": "Push-up is a beginner-friendly strength exercise that works your chest (pecs) and triceps, with your shoulders (delts) and abs helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Push-up",
+  "steps": [
+   "Start in a high plank with hands slightly wider than shoulders.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "2"
+ },
+ "romanian-deadlift": {
+  "cue": "Push your hips back, slide the bar down your thighs until you feel a hamstring stretch, then stand tall.",
+  "equipment": "Barbell",
+  "intro": "Romanian deadlift is an intermediate strength exercise that works your hamstrings and glutes, with your lower back and forearms and grip helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Romanian deadlift",
+  "steps": [
+   "Hold the bar at hip height with hands just outside your thighs and knees soft.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "2"
+ }
+}
