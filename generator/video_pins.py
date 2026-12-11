@@ -109,7 +109,7 @@ def record(page, handle: str, frames: int) -> tuple[list[Image.Image], dict]:
 # Layout (v2): dark brand design, steps in sync, progress bar, end card
 # --------------------------------------------------------------------------
 
-VIDEO_VERSION = "2"   # bump to rebuild every video after a design change
+VIDEO_VERSION = "3"   # bump to rebuild every video after a design change
 DARK = "#142019"
 CREAM = "#f3f2ec"
 SOFT = "#9fae9a"
@@ -168,9 +168,13 @@ def demo_layers(info: dict, card_fill) -> tuple[list[Image.Image], tuple, tuple]
         img = base.copy()
         dd = ImageDraw.Draw(img)
         label_text(dd, M, sy, f"STEP {i + 1} OF {len(steps)}", LIME, size=26)
-        fs, sl = fit_text(dd, st, "InterDisplay-SemiBold.otf", inner, 3, [46, 42, 38, 34])
-        draw_lines(dd, sl, fs, M, sy + 48, CREAM, 1.22)
         py = H - M - 96
+        room = py - 36 - (sy + 48)            # space between the step label and the button
+        for size in (46, 42, 38, 34, 31, 28):
+            fs, sl = fit_text(dd, st, "InterDisplay-SemiBold.otf", inner, 4, [size])
+            if len(sl) * int(size * 1.22) <= room:
+                break
+        draw_lines(dd, sl, fs, M, sy + 48, CREAM, 1.22)
         label2 = "Full guide on thedryden.com  \u2192"
         fc = font("Inter-SemiBold.otf", 36)
         pw = int(dd.textlength(label2, font=fc)) + 80
