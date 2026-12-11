@@ -3,6 +3,9 @@ name: Build RSS feeds
 on:
   schedule:
     - cron: "7,37 * * * *"      # every 30 minutes
+  push:
+    branches: [main]
+    paths: ["generator/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
       limit:
