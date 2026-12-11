@@ -161,10 +161,15 @@ def fetch_live(cfg: dict) -> dict:
             "pages": list(s.paginate(PAGES_Q, "pages")),
             "metaobjects": [], "metaobject_defs": {}}
     for t in cfg["metaobject_types"]:
-        d = s.gql(METAOBJECT_DEF_Q, {"type": t})["metaobjectDefinitionByType"]
+        try:  # needs read_metaobject_definitions; optional
+            d = s.gql(METAOBJECT_DEF_Q, {"type": t})["metaobjectDefinitionByType"]
+        except Exception:
+            d = None
         data["metaobject_defs"][t] = d
-        if d:
+        try:
             data["metaobjects"] += list(s.paginate(METAOBJECTS_Q, "metaobjects", {"type": t}))
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning title=Metaobjects skipped::{t}: {str(e)[:200]}")
     data["api_calls"] = s.calls
     return data
 
