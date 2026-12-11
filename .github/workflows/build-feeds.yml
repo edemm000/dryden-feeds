@@ -68,7 +68,7 @@ jobs:
           set -e
           touch public/.nojekyll
           if [ -d site ]; then
-            rsync -a --delete --exclude .git public/ site/
+            rsync -a --delete --exclude .git --exclude videos public/ site/
             cd site
             git add -A
             if git diff --cached --quiet -- . ':!stats.json' ':!validation.json'; then

@@ -1,0 +1,51 @@
+name: Build exercise video Pins
+
+on:
+  push:
+    branches: [main]
+    paths: ["generator/video_handles.txt", "generator/video_pins.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-feeds          # never runs at the same time as the feed build
+  cancel-in-progress: false
+
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install pillow==11.* playwright==1.*
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y ffmpeg >/dev/null
+
+      - name: Get the published site
+        run: |
+          git config --global user.name "dryden-feeds-bot"
+          git config --global user.email "dryden-feeds-bot@users.noreply.github.com"
+          git fetch --depth 1 origin +gh-pages:refs/remotes/origin/gh-pages
+          git worktree add -B gh-pages site origin/gh-pages
+
+      - name: Record and build the videos
+        run: |
+          mkdir -p site/videos
+          # only exercises that don't have a video yet
+          comm -23 <(sort -u generator/video_handles.txt) <(ls site/videos | sed -n 's/\.mp4$//p' | sort -u) > todo.txt || true
+          echo "To build: $(wc -l < todo.txt)"
+          if [ -s todo.txt ]; then python generator/video_pins.py --out site/videos --handles-file todo.txt; fi
+
+      - name: Publish
+        run: |
+          cd site
+          git add -A videos
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -q -m "Video Pins $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q origin HEAD:gh-pages
