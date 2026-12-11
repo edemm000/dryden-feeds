@@ -50,6 +50,23 @@
   ],
   "v": "3"
  },
+ "agility-ladder-fast-feet": {
+  "cue": "Put both feet in each square as fast as you can without looking down.",
+  "equipment": "Agility ladder",
+  "intro": "Agility ladder fast feet is a beginner-friendly cardio exercise that works your calves and quadriceps, with your hip flexors helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves, Quadriceps",
+  "name": "Agility ladder fast feet",
+  "steps": [
+   "Stand at the end of the ladder, light on the balls of your feet.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "air-bike-sprint": {
   "cue": "Push and pull with your arms while you drive the pedals hard.",
   "equipment": "Exercise bike",
@@ -149,6 +166,23 @@
    "Bend your elbows to lower your body under control.",
    "Stop when your upper arms are about parallel to the floor or before any shoulder discomfort.",
    "Press back up until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "assisted-pistol-squat": {
+  "cue": "Lower slowly on one leg, using the straps as little as you can.",
+  "equipment": "Suspension trainer",
+  "intro": "Assisted pistol squat is an intermediate strength exercise that works your quadriceps and glutes, with your abs helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Assisted pistol squat",
+  "steps": [
+   "Hold the suspension handles and lift one foot just off the floor in front of you.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  },
@@ -387,6 +421,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "band-squat-to-press": {
+  "cue": "Squat down, then stand and press the handles above your head.",
+  "equipment": "Resistance band",
+  "intro": "Band squat to press is a beginner-friendly strength exercise that works your quadriceps and shoulders (delts), with your glutes and triceps helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Shoulders (delts)",
+  "name": "Band squat to press",
+  "steps": [
+   "Stand on a band with your feet shoulder-width apart and the handles at your shoulders.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  },
@@ -1002,6 +1053,23 @@
   ],
   "v": "3"
  },
+ "box-step-over": {
+  "cue": "Step up onto the box, over and down the other side, then come back.",
+  "equipment": "Box or step",
+  "intro": "Box step-over is a beginner-friendly strength exercise that works your quadriceps and glutes, with your calves and hamstrings helping. Step-ups build single-leg strength and power for stairs, hiking and running, with less stress on the knees than jumping.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Box step-over",
+  "steps": [
+   "Stand side-on to a box or step.",
+   "Lean slightly forward over the top leg.",
+   "Drive through the heel of the top foot to stand up tall on the box.",
+   "Avoid pushing off with the bottom foot: let the top leg do the work.",
+   "Lower back down slowly with control."
+  ],
+  "v": "3"
+ },
  "broad-jump": {
   "cue": "Swing your arms back, then drive them forward and jump as far as you can, landing softly.",
   "equipment": "Bodyweight",
@@ -1050,6 +1118,23 @@
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
    "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "burpee-box-jump-over": {
+  "cue": "Do a burpee, then jump or step over the box and turn round for the next rep.",
+  "equipment": "Box or step",
+  "intro": "Burpee box jump-over is an advanced plyometric exercise that works your quadriceps and chest (pecs), with your glutes and shoulders (delts) helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Chest (pecs)",
+  "name": "Burpee box jump-over",
+  "steps": [
+   "Stand facing a box or low step.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
   ],
   "v": "3"
  },
@@ -1478,6 +1563,23 @@
   ],
   "v": "3"
  },
+ "cone-zig-zag": {
+  "cue": "Sprint to each cone, plant your outside foot and cut hard to the next one.",
+  "equipment": "Cones",
+  "intro": "Cone zig-zag is a beginner-friendly cardio exercise that works your quadriceps and calves, with your glutes and hamstrings helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Calves",
+  "name": "Cone zig-zag",
+  "steps": [
+   "Set five or six cones in a zig-zag about 3 metres apart and start at the first cone.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "conventional-deadlift": {
   "cue": "Brace, pull the slack out of the bar, then push the floor away and stand tall.",
   "equipment": "Barbell",
@@ -1577,6 +1679,23 @@
    "Hold the position and relax the muscle you are stretching.",
    "Breathe out and sink a little deeper as the tension eases.",
    "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
+ "crossover-step-up": {
+  "cue": "Step the far foot across onto the box and drive up.",
+  "equipment": "Box or step",
+  "intro": "Crossover step-up is an intermediate strength exercise that works your glutes and quadriceps, with your outer hips (abductors) helping. Step-ups build single-leg strength and power for stairs, hiking and running, with less stress on the knees than jumping.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Crossover step-up",
+  "steps": [
+   "Stand side-on to a box.",
+   "Lean slightly forward over the top leg.",
+   "Drive through the heel of the top foot to stand up tall on the box.",
+   "Avoid pushing off with the bottom foot: let the top leg do the work.",
+   "Lower back down slowly with control."
   ],
   "v": "3"
  },
@@ -1818,6 +1937,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-bent-over-row": {
+  "cue": "Row both dumbbells to your hips, squeeze, then lower slowly.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell bent-over row is a beginner-friendly strength exercise that works your upper back and lats, with your biceps and rear shoulders helping. Rows build a thick, strong upper back that improves posture and balances out all the pressing in most programmes.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Lats",
+  "name": "Dumbbell bent-over row",
+  "steps": [
+   "Hold a dumbbell in each hand and hinge forward to about 45 degrees with a flat back.",
+   "Brace your stomach and keep your back flat.",
+   "Pull your elbows back close to your body.",
+   "Squeeze your shoulder blades together at the end of the pull.",
+   "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
  "dumbbell-bulgarian-split-squat": {
   "cue": "Drop your back knee straight down and drive up through your front foot.",
   "equipment": "Dumbbells, Bench",
@@ -1866,6 +2002,23 @@
    "Open your arms in a wide arc until you feel a stretch across your chest.",
    "Squeeze your chest to bring your hands back together.",
    "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
+ "dumbbell-clean-and-press": {
+  "cue": "Dip and drive the dumbbells up to your shoulders, then press them overhead.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell clean and press is an intermediate power exercise that works your shoulders (delts) and glutes, with your quadriceps, triceps and traps helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts), Glutes",
+  "name": "Dumbbell clean and press",
+  "steps": [
+   "Stand with a dumbbell in each hand at your sides.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
   ],
   "v": "3"
  },
@@ -2821,6 +2974,40 @@
   ],
   "v": "3"
  },
+ "hooks": {
+  "cue": "Keep your elbow bent to 90 degrees and turn your hips and foot into each punch.",
+  "equipment": "Bodyweight",
+  "intro": "Hooks are a beginner-friendly cardio exercise that works your shoulders (delts) and obliques, with your chest (pecs) and abs helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts), Obliques",
+  "name": "Hooks",
+  "steps": [
+   "Stand in a boxing stance with your hands up.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "hurdle-hops": {
+  "cue": "Jump both feet over each hurdle, land softly and spring straight into the next.",
+  "equipment": "Mini hurdles",
+  "intro": "Hurdle hops are an intermediate plyometric exercise that works your calves and quadriceps, with your glutes helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Calves, Quadriceps",
+  "name": "Hurdle hops",
+  "steps": [
+   "Line up mini hurdles about a metre apart and stand behind the first one.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
+  ],
+  "v": "3"
+ },
  "inchworm": {
   "cue": "Fold down, walk your hands out to a plank, then walk your feet up to your hands.",
   "equipment": "Bodyweight",
@@ -2957,6 +3144,23 @@
   ],
   "v": "3"
  },
+ "jab-cross": {
+  "cue": "Snap the lead hand out, then turn your back foot and hip to throw the cross.",
+  "equipment": "Bodyweight",
+  "intro": "Jab-cross is a beginner-friendly cardio exercise that works your shoulders (delts) and chest (pecs), with your abs, obliques and triceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts), Chest (pecs)",
+  "name": "Jab-cross",
+  "steps": [
+   "Stand in a boxing stance with your feet staggered and your hands up guarding your face.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "jackknife": {
   "cue": "Fold up in the middle so your hands meet your feet.",
   "equipment": "Bodyweight",
@@ -3076,6 +3280,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-around-the-world": {
+  "cue": "Pass the bell around your body from hand to hand, keeping your hips still.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell around the world is a beginner-friendly strength exercise that works your abs and obliques, with your shoulders (delts) and forearms and grip helping. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs, Obliques",
+  "name": "Kettlebell around the world",
+  "steps": [
+   "Stand tall holding a kettlebell by the handle in front of your hips.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
+  ],
+  "v": "3"
+ },
  "kettlebell-clean": {
   "cue": "Drive your hips and guide the bell into the rack position on your forearm.",
   "equipment": "Kettlebell",
@@ -3127,6 +3348,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-goblet-reverse-lunge": {
+  "cue": "Step back and lower your back knee, keeping the bell close and your chest up.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell goblet reverse lunge is an intermediate strength exercise that works your quadriceps and glutes, with your hamstrings and abs helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Kettlebell goblet reverse lunge",
+  "steps": [
+   "Hold a kettlebell by the horns at chest height and stand tall.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
  "kettlebell-goblet-squat": {
   "cue": "Push your knees out over your toes as you sit between your heels.",
   "equipment": "Kettlebell",
@@ -3158,6 +3396,23 @@
    "Gradually increase the range as you warm up.",
    "Keep the movement smooth and controlled.",
    "Work both sides evenly."
+  ],
+  "v": "3"
+ },
+ "kettlebell-high-pull": {
+  "cue": "Drive with your hips and pull the bell to chest height with your elbows high.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell high pull is an intermediate power exercise that works your traps and shoulders (delts), with your glutes, hamstrings and upper back helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Traps, Shoulders (delts)",
+  "name": "Kettlebell high pull",
+  "steps": [
+   "Stand with your feet wide and a kettlebell on the floor between them.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
   ],
   "v": "3"
  },
@@ -3416,6 +3671,23 @@
   ],
   "v": "3"
  },
+ "ladder-lateral-shuffle": {
+  "cue": "Step in and out of each square sideways, quick and light.",
+  "equipment": "Agility ladder",
+  "intro": "Ladder lateral shuffle is a beginner-friendly cardio exercise that works your calves and outer hips (abductors), with your quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves, Outer hips (abductors)",
+  "name": "Ladder lateral shuffle",
+  "steps": [
+   "Stand side-on to the ladder in a quarter squat.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "landmine-press": {
   "cue": "Press up and forward until your arm is straight.",
   "equipment": "Landmine",
@@ -3430,6 +3702,23 @@
    "Press the weight straight up in a line over your mid-foot.",
    "Finish with your arms straight and biceps by your ears.",
    "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
+ "landmine-reverse-lunge": {
+  "cue": "Step back into a lunge and drive up through the front foot.",
+  "equipment": "Landmine",
+  "intro": "Landmine reverse lunge is an intermediate strength exercise that works your glutes and quadriceps, with your abs helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Landmine reverse lunge",
+  "steps": [
+   "Hold the end of a landmine bar at your chest.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
   ],
   "v": "3"
  },
@@ -3532,6 +3821,23 @@
    "Lift the weight slowly to about shoulder height.",
    "Pause for a second at the top.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "lateral-shuffle": {
+  "cue": "Stay low and push off the outside foot, without letting your feet cross.",
+  "equipment": "Bodyweight",
+  "intro": "Lateral shuffle is a beginner-friendly cardio exercise that works your quadriceps and glutes, with your calves and outer hips (abductors) helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Lateral shuffle",
+  "steps": [
+   "Stand in a half squat with your feet just wider than your hips and your hands up in front of you.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -3807,6 +4113,23 @@
   ],
   "v": "3"
  },
+ "man-maker": {
+  "cue": "Push-up, row each side, jump your feet in, then clean and press for one full rep.",
+  "equipment": "Dumbbells",
+  "intro": "Man maker is an advanced power exercise that works your chest (pecs) and shoulders (delts), with your quadriceps, glutes and upper back helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Advanced",
+  "muscles": "Chest (pecs), Shoulders (delts)",
+  "name": "Man maker",
+  "steps": [
+   "Stand with a dumbbell in each hand, then place them on the floor under your shoulders.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
  "marching-on-the-spot": {
   "cue": "March on the spot, lifting each knee and swinging the opposite arm.",
   "equipment": "Bodyweight",
@@ -3838,6 +4161,57 @@
    "Pull your elbows back close to your body.",
    "Squeeze your shoulder blades together at the end of the pull.",
    "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "med-ball-chest-pass": {
+  "cue": "Throw the ball hard at the wall from your chest and catch it on the rebound.",
+  "equipment": "Medicine ball",
+  "intro": "Med ball chest pass is a beginner-friendly power exercise that works your chest (pecs) and triceps, with your shoulders (delts) and abs helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Med ball chest pass",
+  "steps": [
+   "Stand about a metre from a solid wall holding a medicine ball at your chest.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
+ "med-ball-squat-throw": {
+  "cue": "Squat, then explode up and throw the ball as high as you can.",
+  "equipment": "Medicine ball",
+  "intro": "Med ball squat throw is an intermediate plyometric exercise that works your quadriceps and glutes, with your shoulders (delts) and calves helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Med ball squat throw",
+  "steps": [
+   "Hold a medicine ball at your chest in a squat stance, in an open space or facing a high wall.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
+  ],
+  "v": "3"
+ },
+ "med-ball-squat-to-press": {
+  "cue": "Squat down, then drive up and press the ball above your head in one smooth move.",
+  "equipment": "Medicine ball",
+  "intro": "Med ball squat to press is a beginner-friendly strength exercise that works your quadriceps and shoulders (delts), with your glutes and triceps helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Shoulders (delts)",
+  "name": "Med ball squat to press",
+  "steps": [
+   "Hold a medicine ball at your chest with your feet shoulder-width apart.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  },
@@ -4283,6 +4657,23 @@
   ],
   "v": "3"
  },
+ "plate-squat": {
+  "cue": "Sit down between your heels with your chest up, then drive back up.",
+  "equipment": "Weight plate",
+  "intro": "Plate squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your abs and shoulders (delts) helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Plate squat",
+  "steps": [
+   "Hold a weight plate against your chest or straight out in front.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
  "plyometric-push-up": {
   "cue": "Push up hard enough for your hands to leave the floor and land softly.",
   "equipment": "Bodyweight",
@@ -4412,6 +4803,23 @@
   "name": "Push-up plus",
   "steps": [
    "Start in a high plank.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "push-up-with-shoulder-tap": {
+  "cue": "Do a push-up, then tap each shoulder without letting your hips twist.",
+  "equipment": "Bodyweight",
+  "intro": "Push-up with shoulder tap is an intermediate strength exercise that works your chest (pecs) and triceps, with your abs, shoulders (delts) and obliques helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Push-up with shoulder tap",
+  "steps": [
+   "Start in a high plank with your feet a little wider than your hips.",
    "Brace your stomach and squeeze your glutes so your body is one straight line.",
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
@@ -4623,6 +5031,57 @@
   ],
   "v": "3"
  },
+ "sandbag-clean": {
+  "cue": "Drive your hips through and pull the bag up into a bear hug at your chest.",
+  "equipment": "Sandbag",
+  "intro": "Sandbag clean is an intermediate power exercise that works your glutes and hamstrings, with your upper back and biceps helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Hamstrings",
+  "name": "Sandbag clean",
+  "steps": [
+   "Straddle the sandbag, hinge down and grip it underneath.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
+ "sandbag-front-squat": {
+  "cue": "Keep your chest proud and sit down between your heels.",
+  "equipment": "Sandbag",
+  "intro": "Sandbag front squat is an intermediate strength exercise that works your quadriceps and glutes, with your abs and upper back helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Sandbag front squat",
+  "steps": [
+   "Hug the sandbag high on your chest with your elbows tucked in.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "sandbag-lunges": {
+  "cue": "Step forward and lower until both knees are bent to about 90 degrees, then step through.",
+  "equipment": "Sandbag",
+  "intro": "Sandbag lunges are an intermediate strength exercise that works your quadriceps and glutes, with your abs and upper back helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Sandbag lunges",
+  "steps": [
+   "Hold the sandbag at your chest or over one shoulder.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
  "scapular-pull-up": {
   "cue": "Without bending your elbows, pull your shoulders down and back to lift slightly.",
   "equipment": "Pull-up bar",
@@ -4807,6 +5266,23 @@
    "Curl your heels towards your glutes as far as you can.",
    "Squeeze your hamstrings at the top.",
    "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "seated-marching": {
+  "cue": "Lift one knee at a time as high as is comfortable and keep your back tall.",
+  "equipment": "Chair or step",
+  "intro": "Seated marching is a beginner-friendly cardio exercise that works your hip flexors, with your abs and quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hip flexors",
+  "name": "Seated marching",
+  "steps": [
+   "Sit tall near the front of a sturdy chair with your feet flat and your hands holding the sides.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -5116,6 +5592,23 @@
   ],
   "v": "3"
  },
+ "skierg": {
+  "cue": "Drive the handles down with long arms while you hinge at the hips, then rise tall again.",
+  "equipment": "SkiErg",
+  "intro": "SkiErg is a beginner-friendly cardio exercise that works your lats and triceps, with your abs, glutes and shoulders (delts) helping. Cardio machines build fitness with low impact on your joints and let you control the intensity precisely.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats, Triceps",
+  "name": "SkiErg",
+  "steps": [
+   "Stand facing the SkiErg with your feet hip-width apart and hold both handles above your head.",
+   "Start easy for a few minutes to warm up.",
+   "Keep good posture and smooth, even movement.",
+   "Increase the pace or resistance for your main work.",
+   "Finish with a few minutes of easy movement to cool down."
+  ],
+  "v": "3"
+ },
  "skull-crusher": {
   "cue": "Bend your elbows to lower the bar towards your forehead, then extend.",
   "equipment": "EZ bar, Bench",
@@ -5164,6 +5657,57 @@
    "Curl your heels towards your glutes as far as you can.",
    "Squeeze your hamstrings at the top.",
    "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "slider-mountain-climbers": {
+  "cue": "Slide your knees in and out one at a time, keeping your hips low.",
+  "equipment": "Sliders",
+  "intro": "Slider mountain climbers are an intermediate cardio exercise that works your abs and hip flexors, with your shoulders (delts) and quadriceps helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs, Hip flexors",
+  "name": "Slider mountain climbers",
+  "steps": [
+   "Start in a high plank with each foot on a slider.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "slider-pike": {
+  "cue": "Pull your feet towards your hands as you lift your hips high, then slide back out.",
+  "equipment": "Sliders",
+  "intro": "Slider pike is an advanced strength exercise that works your abs, with your shoulders (delts) and hip flexors helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Advanced",
+  "muscles": "Abs",
+  "name": "Slider pike",
+  "steps": [
+   "Start in a high plank with both feet on sliders.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "slider-reverse-lunge": {
+  "cue": "Slide that foot back as you lower, then pull it back in to stand.",
+  "equipment": "Sliders",
+  "intro": "Slider reverse lunge is an intermediate strength exercise that works your quadriceps and glutes, with your hamstrings and inner thighs (adductors) helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Slider reverse lunge",
+  "steps": [
+   "Stand tall with one foot on a slider.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
   ],
   "v": "3"
  },
@@ -5296,6 +5840,23 @@
   "name": "Sprint intervals",
   "steps": [
    "Warm up well and mark out a straight track.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "sprint-on-the-spot": {
+  "cue": "Pump your arms hard and move your feet as fast as you can, staying light.",
+  "equipment": "Bodyweight",
+  "intro": "Sprint on the spot is a beginner-friendly cardio exercise that works your quadriceps and hip flexors, with your calves and glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Hip flexors",
+  "name": "Sprint on the spot",
+  "steps": [
+   "Stand tall on the balls of your feet with your elbows bent to 90 degrees.",
    "Start at a steady pace to warm up.",
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
@@ -5507,6 +6068,23 @@
   ],
   "v": "3"
  },
+ "standing-knee-to-elbow": {
+  "cue": "Lift one knee up and across as you crunch the opposite elbow down to meet it.",
+  "equipment": "Bodyweight",
+  "intro": "Standing knee to elbow is a beginner-friendly strength exercise that works your abs and obliques, with your hip flexors helping. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs, Obliques",
+  "name": "Standing knee to elbow",
+  "steps": [
+   "Stand tall with your hands behind your head.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
+  ],
+  "v": "3"
+ },
  "standing-lat-stretch": {
   "cue": "Hold one wrist and lean to the side.",
   "equipment": "Bodyweight",
@@ -5585,6 +6163,23 @@
   "name": "Step jack",
   "steps": [
    "Stand tall with arms by your sides.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "step-toe-taps": {
+  "cue": "Tap one foot onto the step, then switch feet quickly, staying light.",
+  "equipment": "Chair or step",
+  "intro": "Step toe taps are a beginner-friendly cardio exercise that works your hip flexors and calves, with your quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hip flexors, Calves",
+  "name": "Step toe taps",
+  "steps": [
+   "Stand facing a low step or box.",
    "Start at a steady pace to warm up.",
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
@@ -5708,6 +6303,57 @@
    "Lift by squeezing your glutes and lower back together.",
    "Stop when your body is in a straight line: don\u2019t over-arch.",
    "Lower slowly."
+  ],
+  "v": "3"
+ },
+ "suspension-knee-tuck": {
+  "cue": "Pull both knees to your chest, then push back out to straight legs.",
+  "equipment": "Suspension trainer",
+  "intro": "Suspension knee tuck is an intermediate strength exercise that works your abs and hip flexors, with your shoulders (delts) helping. Planks build a strong, stable core that protects your spine and transfers force in every other exercise.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs, Hip flexors",
+  "name": "Suspension knee tuck",
+  "steps": [
+   "Put your feet in the suspension foot cradles and walk out into a high plank.",
+   "Squeeze your glutes and tuck your pelvis slightly.",
+   "Pull your ribs down towards your hips.",
+   "Keep a straight line from head to heels.",
+   "Hold steady or perform the movement without letting your hips sway."
+  ],
+  "v": "3"
+ },
+ "suspension-push-up": {
+  "cue": "Lower your chest between the handles, keep the straps still, then push back up.",
+  "equipment": "Suspension trainer",
+  "intro": "Suspension push-up is an advanced strength exercise that works your chest (pecs) and triceps, with your abs and shoulders (delts) helping. Push-ups build the chest, shoulders and triceps while training your core to hold your body straight, all with no equipment.",
+  "kicker": "CHEST EXERCISE",
+  "level": "Advanced",
+  "muscles": "Chest (pecs), Triceps",
+  "name": "Suspension push-up",
+  "steps": [
+   "Hold the handles with straight arms and walk your feet back into a leaning plank.",
+   "Brace your stomach and squeeze your glutes so your body is one straight line.",
+   "Lower your chest towards the floor with your elbows at about 45 degrees.",
+   "Go down until your chest is just above the floor.",
+   "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "suspension-squat": {
+  "cue": "Sit back into a deep squat using the straps for balance, then stand up.",
+  "equipment": "Suspension trainer",
+  "intro": "Suspension squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Suspension squat",
+  "steps": [
+   "Hold the suspension handles at chest height and lean back slightly with straight arms.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  },
@@ -5881,6 +6527,23 @@
   ],
   "v": "3"
  },
+ "treadmill-run": {
+  "cue": "Run tall in the middle of the belt with short, quick steps and don\u2019t hold the rails.",
+  "equipment": "Treadmill",
+  "intro": "Treadmill run is a beginner-friendly cardio exercise that works your quadriceps and hamstrings, with your calves and glutes helping. Cardio machines build fitness with low impact on your joints and let you control the intensity precisely.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Hamstrings",
+  "name": "Treadmill run",
+  "steps": [
+   "Straddle the belt, start it at a slow speed, then step on and build up.",
+   "Start easy for a few minutes to warm up.",
+   "Keep good posture and smooth, even movement.",
+   "Increase the pace or resistance for your main work.",
+   "Finish with a few minutes of easy movement to cool down."
+  ],
+  "v": "3"
+ },
  "triceps-kickback": {
   "cue": "Straighten your arm behind you and squeeze before lowering.",
   "equipment": "Dumbbells",
@@ -5963,6 +6626,23 @@
    "Hold the position and relax the muscle you are stretching.",
    "Breathe out and sink a little deeper as the tension eases.",
    "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
+ "uppercuts": {
+  "cue": "Drive up from your legs and punch upwards with your palm facing you.",
+  "equipment": "Bodyweight",
+  "intro": "Uppercuts are a beginner-friendly cardio exercise that works your shoulders (delts) and biceps, with your obliques and quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Shoulders (delts), Biceps",
+  "name": "Uppercuts",
+  "steps": [
+   "Stand in a boxing stance and dip slightly at the knees.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
