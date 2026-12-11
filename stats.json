@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:12:18+00:00",
+  "generated_at": "2026-12-11T15:23:26+00:00",
   "api_calls": 78,
   "content_scanned": {
     "articles": 2529,
@@ -16,114 +16,116 @@
     "all": {
       "url": "https://thedryden.com/apps/feeds/all.xml",
       "eligible": 6188,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 6188,
+      "limit": 0,
       "with_real_photo": 186,
       "using_generated_pin": 6002,
-      "content_hash": "5970721ed0da390c"
+      "content_hash": "518fcbe53784b8fd"
     },
     "blog": {
       "url": "https://thedryden.com/apps/feeds/blog.xml",
       "eligible": 2521,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 2521,
+      "limit": 0,
       "with_real_photo": 186,
       "using_generated_pin": 2335,
-      "content_hash": "d9696d4fcb443f34"
+      "content_hash": "400e806f9ae05db8"
     },
     "fitness": {
       "url": "https://thedryden.com/apps/feeds/fitness.xml",
       "eligible": 2490,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 2490,
+      "limit": 0,
       "with_real_photo": 11,
       "using_generated_pin": 2479,
-      "content_hash": "df59e221c8f2d0f2"
+      "content_hash": "e6c26bd0f6082ba1"
     },
     "calculators": {
       "url": "https://thedryden.com/apps/feeds/calculators.xml",
       "eligible": 151,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 151,
+      "limit": 0,
       "with_real_photo": 0,
       "using_generated_pin": 151,
-      "content_hash": "d5838608f8f614a1"
+      "content_hash": "868822dfc2f8ef4d"
     },
     "tools": {
       "url": "https://thedryden.com/apps/feeds/tools.xml",
       "eligible": 81,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 81,
+      "limit": 0,
       "with_real_photo": 0,
       "using_generated_pin": 81,
-      "content_hash": "93f863942a7793c3"
+      "content_hash": "978f96be1adac5b1"
     },
     "recipes": {
       "url": "https://thedryden.com/apps/feeds/recipes.xml",
       "eligible": 1438,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 1438,
+      "limit": 0,
       "with_real_photo": 0,
       "using_generated_pin": 1438,
-      "content_hash": "ea830a61d2653455"
+      "content_hash": "8da31427be1e62c7"
     },
     "nutrition": {
       "url": "https://thedryden.com/apps/feeds/nutrition.xml",
       "eligible": 995,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 995,
+      "limit": 0,
       "with_real_photo": 2,
       "using_generated_pin": 993,
-      "content_hash": "a25cf2cc695568f1"
+      "content_hash": "494b53e1cd205a13"
     },
     "workouts": {
       "url": "https://thedryden.com/apps/feeds/workouts.xml",
       "eligible": 222,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 222,
+      "limit": 0,
       "with_real_photo": 5,
       "using_generated_pin": 217,
-      "content_hash": "f294017d967fa2ba"
+      "content_hash": "590e9946cb6448fe"
     },
     "running": {
       "url": "https://thedryden.com/apps/feeds/running.xml",
       "eligible": 202,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 202,
+      "limit": 0,
       "with_real_photo": 1,
       "using_generated_pin": 201,
-      "content_hash": "7eed90240453034b"
+      "content_hash": "0280edf440a26815"
     },
     "personal-finance": {
       "url": "https://thedryden.com/apps/feeds/personal-finance.xml",
       "eligible": 61,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 61,
+      "limit": 0,
       "with_real_photo": 0,
       "using_generated_pin": 61,
-      "content_hash": "9efa989bf217cc7d"
+      "content_hash": "a6a44b4b5daf476e"
     },
     "unit-conversions": {
       "url": "https://thedryden.com/apps/feeds/unit-conversions.xml",
       "eligible": 68,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 68,
+      "limit": 0,
       "with_real_photo": 31,
       "using_generated_pin": 37,
-      "content_hash": "1dff6eaf8a6994ed"
+      "content_hash": "53a0f1b73008221c"
     },
     "printables": {
       "url": "https://thedryden.com/apps/feeds/printables.xml",
       "eligible": 51,
-      "in_feed": 50,
-      "limit": 50,
+      "in_feed": 51,
+      "limit": 0,
       "with_real_photo": 0,
       "using_generated_pin": 51,
-      "content_hash": "7b86574f767f5760"
+      "content_hash": "f6facf14db9700c9"
     }
   },
   "pin_images": {
-    "generated": 413,
-    "real_photos": 15
+    "generated": 6002,
+    "drawn_this_run": 6002,
+    "reused": 0,
+    "real_photos": 186
   }
 }
