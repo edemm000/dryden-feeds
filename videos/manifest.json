@@ -14,7 +14,7 @@
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
-  "v": "2"
+  "v": "3"
  },
  "bodyweight-squat": {
   "cue": "Reach your arms forward as you sit back and down, then stand tall and squeeze your glutes.",
@@ -31,7 +31,7 @@
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
-  "v": "2"
+  "v": "3"
  },
  "burpee": {
   "cue": "Drop your hands to the floor, jump your feet back to a plank, jump them in and leap up.",
@@ -48,7 +48,7 @@
    "Build the speed or intensity once your form is solid.",
    "Keep going for the work interval, then rest."
   ],
-  "v": "2"
+  "v": "3"
  },
  "crunch": {
   "cue": "Curl your shoulders off the floor by squeezing your abs, then lower slowly.",
@@ -65,7 +65,7 @@
    "Pause and squeeze your abs at the top.",
    "Lower slowly with control."
   ],
-  "v": "2"
+  "v": "3"
  },
  "forearm-plank": {
   "cue": "Squeeze your glutes, tuck your ribs down and hold a straight line from head to heels.",
@@ -82,7 +82,7 @@
    "Keep a straight line from head to heels.",
    "Hold steady or perform the movement without letting your hips sway."
   ],
-  "v": "2"
+  "v": "3"
  },
  "forward-lunge": {
   "cue": "Step forward, lower both knees to about 90 degrees, then push back to standing.",
@@ -99,7 +99,7 @@
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
   ],
-  "v": "2"
+  "v": "3"
  },
  "glute-bridge": {
   "cue": "Drive through your heels to lift your hips and squeeze your glutes hard at the top.",
@@ -116,7 +116,7 @@
    "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
    "Squeeze your glutes hard at the top for a second, then lower with control."
   ],
-  "v": "2"
+  "v": "3"
  },
  "jumping-jacks": {
   "cue": "Jump your feet out as your arms go overhead, then jump back in.",
@@ -133,7 +133,7 @@
    "Build the speed or intensity once your form is solid.",
    "Keep going for the work interval, then rest."
   ],
-  "v": "2"
+  "v": "3"
  },
  "push-up": {
   "cue": "Lower your chest to just above the floor in one straight line, then push the floor away.",
@@ -150,7 +150,7 @@
    "Go down until your chest is just above the floor.",
    "Push the floor away to return to the top."
   ],
-  "v": "2"
+  "v": "3"
  },
  "romanian-deadlift": {
   "cue": "Push your hips back, slide the bar down your thighs until you feel a hamstring stretch, then stand tall.",
@@ -167,6 +167,6 @@
    "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
    "Drive your hips forward to stand tall and squeeze your glutes at the top."
   ],
-  "v": "2"
+  "v": "3"
  }
 }
