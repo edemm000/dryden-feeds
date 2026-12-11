@@ -56,8 +56,8 @@ jobs:
       - name: Publish to gh-pages only if something changed
         run: |
           set -e
-          git config user.name "dryden-feeds-bot"
-          git config user.email "dryden-feeds-bot@users.noreply.github.com"
+          git config --global user.name "dryden-feeds-bot"
+          git config --global user.email "dryden-feeds-bot@users.noreply.github.com"
           touch public/.nojekyll
           if git ls-remote --exit-code origin gh-pages >/dev/null 2>&1; then
             git fetch --depth 1 origin gh-pages
