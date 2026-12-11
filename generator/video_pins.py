@@ -70,6 +70,9 @@ READ_TEXT_JS = """
   if (cue) out.cue = txt(cue).replace(/^Coach.s cue\\s*/, '');
   const kicker = [...document.querySelectorAll('p')].find(p => /EXERCISE$/i.test(txt(p)));
   if (kicker) out.kicker = txt(kicker);
+  const howH = [...document.querySelectorAll('h2')].find(h => /How to do it/i.test(txt(h)));
+  const howList = howH ? howH.parentElement.querySelector('ol') : null;
+  out.steps = howList ? [...howList.querySelectorAll('li')].map(li => txt(li.querySelector('p') || li)) : [];
   const intro = document.querySelector('h1 ~ p');
   if (intro) out.intro = txt(intro);
   return out;
@@ -103,68 +106,120 @@ def record(page, handle: str, frames: int) -> tuple[list[Image.Image], dict]:
 
 
 # --------------------------------------------------------------------------
-# Layout
+# Layout (v2): dark brand design, steps in sync, progress bar, end card
 # --------------------------------------------------------------------------
 
-def static_layer(info: dict, card_fill=CARD) -> tuple[Image.Image, tuple[int, int, int, int]]:
-    img = Image.new("RGB", (W, H), BG)
-    d = ImageDraw.Draw(img)
-    m = 80
-    inner = W - 2 * m
-    d.text((m, 74), "The Dryden", font=font("InterDisplay-Bold.otf", 40), fill=INK)
-    kicker = (info.get("kicker") or "EXERCISE").upper()
+VIDEO_VERSION = "2"   # bump to rebuild every video after a design change
+DARK = "#142019"
+CREAM = "#f3f2ec"
+SOFT = "#9fae9a"
+LINE = "#2a3a30"
+DEMO_SECONDS = 6
+END_SECONDS = 1.6
+M = 80
+
+
+def pill(d, x, y, text, size, bg, fg, outline=None, pad=None):
+    f = font("Inter-SemiBold.otf", size)
+    pad = pad or int(size * 0.9)
+    w = int(d.textlength(text, font=f)) + 2 * pad
+    h = int(size * 2.1)
+    d.rounded_rectangle((x, y, x + w, y + h), radius=h // 2, fill=bg, outline=outline, width=3 if outline else 0)
+    d.text((x + pad, y + int(size * 0.5)), text, font=f, fill=fg)
+    return w, h
+
+
+def header(d, info):
+    inner = W - 2 * M
+    d.text((M, 78), "The Dryden", font=font("InterDisplay-Bold.otf", 40), fill=CREAM)
+    kicker = (info.get("kicker") or "EXERCISE").replace(" EXERCISE", "").upper()
     lvl = (info.get("level") or "").upper()
-    label = f"{kicker} · {lvl}" if lvl else kicker
-    label_text(d, m, 88, label, ACCENT, size=24, align="right", width=inner)
-    d.line((m, 150, W - m, 150), fill=mix(BG, INK, 0.15), width=2)
+    label = " \u00b7 ".join(x for x in (kicker, lvl) if x)
+    f = font("Inter-SemiBold.otf", 24)
+    w = int(d.textlength(label, font=f)) + 48
+    d.rounded_rectangle((W - M - w, 72, W - M, 72 + 54), radius=27, outline=LIME, width=3)
+    d.text((W - M - w + 24, 84), label, font=f, fill=LIME)
 
-    fh, lines = fit_text(d, info.get("name") or "", "InterDisplay-Bold.otf", inner, 2, [118, 104, 92, 82, 72])
-    y = draw_lines(d, lines, fh, m, 196, INK, 1.04) + 26
-    sub = "How to do it, step by step"
-    d.text((m, y), sub, font=font("Inter-Medium.otf", 40), fill=MUTED)
+
+def demo_layers(info: dict, card_fill) -> tuple[list[Image.Image], tuple, tuple]:
+    """One background per step (the step caption changes), plus the figure box."""
+    inner = W - 2 * M
+    base = Image.new("RGB", (W, H), DARK)
+    d = ImageDraw.Draw(base)
+    header(d, info)
+    label_text(d, M, 190, "SAVE THIS FORM GUIDE", LIME, size=26)
+    fh, lines = fit_text(d, info.get("name") or "", "InterDisplay-Bold.otf", inner, 2, [124, 110, 98, 88, 78])
+    y = draw_lines(d, lines, fh, M, 236, CREAM, 1.02) + 34
+    x = M
+    for mtag in [t.strip() for t in (info.get("muscles") or "").split(",") if t.strip()][:3]:
+        w, hh = pill(d, x, y, mtag, 28, LIME, DARK)
+        x += w + 14
     y += 100
+    card = (M - 24, y, W - M + 24, y + 860)
+    d.rounded_rectangle(card, radius=52, fill=card_fill)
+    fig_box = (card[0] + 20, card[1] + 20, card[2] - 20, card[3] - 32)
+    bar = (card[0] + 40, card[3] - 22, card[2] - 40, card[3] - 14)   # progress bar track
+    d.rounded_rectangle(bar, radius=4, fill=mix(card_fill if isinstance(card_fill, str) else "#e6ebe0", DARK, 0.15))
 
-    # Figure card (filled with the figure's own background colour so it blends)
-    card = (m - 20, y, W - m + 20, y + 820)
-    d.rounded_rectangle(card, radius=48, fill=card_fill)
-    fig_box = (card[0] + 24, card[1] + 24, card[2] - 24, card[3] - 24)
-
-    # Facts
-    y = card[3] + 50
-    facts = []
-    if info.get("muscles"):
-        facts.append(("Works", info["muscles"]))
-    if info.get("equipment"):
-        facts.append(("You need", info["equipment"]))
-    py = H - 80 - 96          # top of the CTA button
-    col_w = (inner - 40) // 2
-    for i, (k, v) in enumerate(facts[:2]):
-        x = m + i * (col_w + 40)
-        d.text((x, y), k.upper(), font=font("Inter-SemiBold.otf", 24), fill=MUTED)
-        fs, vl = fit_text(d, v, "InterDisplay-SemiBold.otf", col_w, 2, [42, 38, 34, 30])
-        draw_lines(d, vl, fs, x, y + 36, INK, 1.15)
-    y += 136 if facts else 0
-    if info.get("cue"):
-        fq, ql = fit_text(d, "\u201c" + info["cue"] + "\u201d", "Inter-Medium.otf", inner, 2, [36, 33, 30])
-        if y + len(ql) * int(fq.size * 1.3) < py - 30:
-            draw_lines(d, ql, fq, m, y, INK, 1.3)
-
-    # CTA
-    label2 = "Full guide on thedryden.com  →"
-    fc = font("Inter-SemiBold.otf", 38)
-    pw = int(d.textlength(label2, font=fc)) + 80
-    d.rounded_rectangle((m, py, m + pw, py + 96), radius=48, fill=INK)
-    d.text((m + 40, py + 25), label2, font=fc, fill=LIME)
-    return img, fig_box
+    steps = [st for st in (info.get("steps") or []) if st][:3] or ["Start position", "Move with control", "Finish strong"]
+    layers = []
+    sy = card[3] + 50
+    for i, st in enumerate(steps):
+        img = base.copy()
+        dd = ImageDraw.Draw(img)
+        label_text(dd, M, sy, f"STEP {i + 1} OF {len(steps)}", LIME, size=26)
+        fs, sl = fit_text(dd, st, "InterDisplay-SemiBold.otf", inner, 3, [46, 42, 38, 34])
+        draw_lines(dd, sl, fs, M, sy + 48, CREAM, 1.22)
+        py = H - M - 96
+        label2 = "Full guide on thedryden.com  \u2192"
+        fc = font("Inter-SemiBold.otf", 36)
+        pw = int(dd.textlength(label2, font=fc)) + 80
+        dd.rounded_rectangle((M, py, M + pw, py + 96), radius=48, fill=LIME)
+        dd.text((M + 40, py + 27), label2, font=fc, fill=DARK)
+        layers.append(img)
+    return layers, fig_box, bar
 
 
-def compose(base: Image.Image, fig_box, shot: Image.Image) -> Image.Image:
+def end_card(info: dict) -> Image.Image:
+    inner = W - 2 * M
+    img = Image.new("RGB", (W, H), DARK)
+    d = ImageDraw.Draw(img)
+    header(d, info)
+    cx, cy, r = W // 2, 640, 170
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=LIME)
+    d.line((cx - 75, cy + 5, cx - 20, cy + 62, cx + 85, cy - 60), fill=DARK, width=30, joint="curve")
+    fh, lines = fit_text(d, "Save this for your next workout", "InterDisplay-Bold.otf", inner, 3, [96, 88, 80])
+    y = draw_lines(d, lines, fh, M, 900, CREAM, 1.05, align="center", width=inner) + 30
+    fs, sl = fit_text(d, f"How to do a {(info.get('name') or '').lower()}, step by step, with sets, reps and common mistakes.",
+                      "Inter-Medium.otf", inner, 3, [40, 36, 32])
+    draw_lines(d, sl, fs, M, y, SOFT, 1.3, align="center", width=inner)
+    py = H - M - 200
+    label2 = "Full guide on thedryden.com  \u2192"
+    fc = font("Inter-SemiBold.otf", 40)
+    pw = int(d.textlength(label2, font=fc)) + 90
+    x = (W - pw) // 2
+    d.rounded_rectangle((x, py, x + pw, py + 104), radius=52, fill=LIME)
+    d.text((x + 45, py + 28), label2, font=fc, fill=DARK)
+    return img
+
+
+def build_frames(info: dict, shots: list[Image.Image]) -> list[Image.Image]:
+    card_fill = shots[0].getpixel((4, shots[0].height // 2))
+    layers, fig_box, bar = demo_layers(info, card_fill)
+    n = len(shots)
     bw, bh = fig_box[2] - fig_box[0], fig_box[3] - fig_box[1]
-    s = min(bw / shot.width, bh / shot.height)
-    fw, fh = int(shot.width * s), int(shot.height * s)
-    fig = shot.resize((fw, fh), Image.LANCZOS)
-    out = base.copy()
-    out.paste(fig, (fig_box[0] + (bw - fw) // 2, fig_box[1] + (bh - fh) // 2))
+    out = []
+    for i, shot in enumerate(shots):
+        base = layers[min(len(layers) - 1, i * len(layers) // n)]
+        s = min(bw / shot.width, bh / shot.height)
+        fw, fhh = int(shot.width * s), int(shot.height * s)
+        frame = base.copy()
+        frame.paste(shot.resize((fw, fhh), Image.LANCZOS), (fig_box[0] + (bw - fw) // 2, fig_box[1] + (bh - fhh) // 2))
+        d = ImageDraw.Draw(frame)
+        x1 = bar[0] + int((bar[2] - bar[0]) * (i + 1) / n)
+        d.rounded_rectangle((bar[0], bar[1], x1, bar[3]), radius=4, fill=ACCENT)
+        out.append(frame)
+    out += [end_card(info)] * int(END_SECONDS * FPS)
     return out
 
 
@@ -195,7 +250,8 @@ def main() -> int:
     ap.add_argument("--handles-file", help="text file with one exercise handle per line")
     ap.add_argument("--board", default="Exercise How-To Videos")
     ap.add_argument("--media-base", default="https://edemm000.github.io/dryden-feeds/videos")
-    ap.add_argument("--seconds", type=int, default=SECONDS)
+    ap.add_argument("--seconds", type=int, default=DEMO_SECONDS)
+    ap.add_argument("--skip-existing", action="store_true", help="skip exercises already built with this design version")
     args = ap.parse_args()
 
     handles = list(args.handles)
@@ -205,7 +261,11 @@ def main() -> int:
     out.mkdir(parents=True, exist_ok=True)
     manifest_path = out / "manifest.json"
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
-    frames_n = FPS * args.seconds
+    frames_n = FPS * (args.seconds or DEMO_SECONDS)
+    if args.skip_existing:
+        handles = [h for h in dict.fromkeys(handles)
+                   if not ((out / f"{h}.mp4").exists() and manifest.get(h, {}).get("v") == VIDEO_VERSION)]
+        print(f"To build: {len(handles)}")
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -215,11 +275,10 @@ def main() -> int:
             page = ctx.new_page()
             try:
                 shots, info = record(page, h, frames_n)
-                base, box = static_layer(info, shots[0].getpixel((4, shots[0].height // 2)))
-                frames = [compose(base, box, s) for s in shots]
+                frames = build_frames(info, shots)
                 encode(frames, out / f"{h}.mp4")
-                frames[len(frames) // 2].save(out / f"{h}.jpg", "JPEG", quality=88)
-                manifest[h] = info
+                frames[int(FPS * 1.2)].save(out / f"{h}.jpg", "JPEG", quality=88)
+                manifest[h] = {**info, "v": VIDEO_VERSION}
                 print(f"ok  {h}")
             except Exception as e:  # noqa: BLE001
                 print(f"::warning title=Video skipped::{h}: {type(e).__name__}: {str(e)[:200]}")

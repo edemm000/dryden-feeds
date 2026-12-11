@@ -37,10 +37,7 @@ jobs:
       - name: Record and build the videos
         run: |
           mkdir -p site/videos
-          # only exercises that don't have a video yet
-          comm -23 <(sort -u generator/video_handles.txt) <(ls site/videos | sed -n 's/\.mp4$//p' | sort -u) > todo.txt || true
-          echo "To build: $(wc -l < todo.txt)"
-          if [ -s todo.txt ]; then python generator/video_pins.py --out site/videos --handles-file todo.txt; fi
+          python generator/video_pins.py --out site/videos --handles-file generator/video_handles.txt --skip-existing
 
       - name: Publish
         run: |
