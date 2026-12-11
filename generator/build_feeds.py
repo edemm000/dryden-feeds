@@ -268,7 +268,7 @@ def parse_date(s: str | None) -> dt.datetime | None:
 
 
 class Item:
-    __slots__ = ("guid", "kind", "url", "title", "description", "date", "image",
+    __slots__ = ("guid", "kind", "url", "title", "description", "feed_description", "date", "image",
                  "tags", "handle", "suffix", "mo_type", "exclude_reason")
 
     def __init__(self, **kw):
@@ -470,6 +470,87 @@ def rfc822(d: dt.datetime) -> str:
     return email.utils.format_datetime(d.astimezone(dt.timezone.utc), usegmt=True)
 
 
+# --------------------------------------------------------------------------
+# Hashtags (added to the end of each description)
+# --------------------------------------------------------------------------
+
+TOPIC_TAGS = {
+    "calculator": ["FreeCalculator", "OnlineCalculator"], "tool": ["FreeTools", "OnlineTools"], "nutrition": ["Nutrition", "HealthyEating"],
+    "recipe": ["HealthyRecipes", "EasyRecipes"], "workout": ["Workout", "HomeWorkout"],
+    "running": ["Running", "RunningTips"], "finance": ["PersonalFinance", "MoneyTips"],
+    "printable": ["FreePrintable", "Printables"], "fitness": ["Fitness", "FitnessTips"],
+    "challenge": ["FitnessChallenge", "30DayChallenge"], "guide": ["HowTo", "UsefulTips"],
+}
+TYPE_TAGS = {
+    "recipe": ["Recipe"], "smoothie": ["Smoothie", "SmoothieRecipe"], "exercise": ["StrengthTraining", "ExerciseTips"],
+    "class_workout": ["WorkoutPlan"], "pilates_workout": ["Pilates", "PilatesWorkout"],
+    "yoga_flow": ["Yoga", "YogaFlow"], "yoga_pose": ["Yoga", "YogaPoses"],
+    "pilates_exercise": ["Pilates"], "activity": ["StayActive"],
+}
+KEYWORD_TAGS = [
+    (r"\bmarathon\b", "Marathon"), (r"\bhalf marathon\b", "HalfMarathon"), (r"\b5k\b", "5K"), (r"\b10k\b", "10K"),
+    (r"\brunn?(ing|er|s)?\b", "Running"), (r"\bpace\b", "RunningPace"), (r"\bwalk(ing)?\b", "Walking"),
+    (r"\bsteps?\b", "StepCount"), (r"\bhyrox\b", "HYROX"), (r"\bcalorie|\bkcal\b", "Calories"),
+    (r"\bprotein\b", "HighProtein"), (r"\bketo\b", "Keto"), (r"\bmacros?\b", "Macros"), (r"\bcarbs?\b", "Carbs"),
+    (r"\bweight loss\b|\blose weight\b", "WeightLoss"), (r"\bbmi\b", "BMI"), (r"\btdee\b", "TDEE"),
+    (r"\bbmr\b", "BMR"), (r"\bmeal prep\b", "MealPrep"), (r"\bmeal plan", "MealPlan"), (r"\bsmoothie", "Smoothie"),
+    (r"\bvegan\b", "Vegan"), (r"\bvegetarian\b", "Vegetarian"), (r"\bbreakfast\b", "BreakfastIdeas"),
+    (r"\bsoup\b", "SoupRecipe"), (r"\bsalad\b", "SaladRecipe"), (r"\bchicken\b", "ChickenRecipes"),
+    (r"\bfruit|\bberr(y|ies)\b|\bapple|\bbanana|\bmango|\borange\b", "Fruit"),
+    (r"\bvegetable|\bcabbage|\bspinach|\bkale|\bcarrot|\bbroccoli|\bpotato", "Vegetables"),
+    (r"\byoga\b", "Yoga"), (r"\bpilates\b", "Pilates"), (r"\bstretch", "Stretching"), (r"\bsquat", "Squats"),
+    (r"\bplank\b", "Plank"), (r"\bpush-?ups?\b", "PushUps"), (r"\bglute", "GluteWorkout"), (r"\babs?\b|\bcore\b", "CoreWorkout"),
+    (r"\bgym\b", "GymLife"), (r"\bstrength\b", "StrengthTraining"), (r"\bhiit\b", "HIIT"), (r"\bkettlebell", "Kettlebell"),
+    (r"\bdumbbell", "Dumbbells"), (r"\bcycling|\bbike\b", "Cycling"), (r"\bswim", "Swimming"),
+    (r"\bsleep\b", "Sleep"), (r"\bwater intake|\bhydration", "Hydration"), (r"\bchallenge\b", "Challenge"),
+    (r"\bbudget", "Budgeting"), (r"\bsav(ing|ings|e)\b", "SavingMoney"), (r"\bdebt\b", "DebtFree"),
+    (r"\bsalary|\bpay rise|\bwage", "Salary"), (r"\binterest\b", "CompoundInterest"), (r"\bmortgage", "Mortgage"),
+    (r"\bvat\b", "VAT"), (r"\bchecklist\b", "Checklist"), (r"\bplanner\b", "Planner"), (r"\bcalendar\b", "Calendar"),
+    (r"\btemplate\b", "Template"), (r"\bconvert|\bconverter|\bin miles\b|\bin km\b|\bto cups\b", "UnitConversion"),
+    (r"\bbaking|\bcups?\b|\bgrams?\b", "BakingTips"), (r"\bworkouts?\b", "Workout"), (r"\browing\b", "Rowing"),
+    (r"\bmeals?\b", "MealIdeas"), (r"\btrampoline|\brebounder", "Rebounding"), (r"\btip\b|\bbill split", "MoneyTips"),
+    (r"\bcertificate|\bpersonal trainer|\bclient", "PersonalTrainer"), (r"\bsugar\b", "LessSugar"),
+    (r"\bmindful", "Mindfulness"), (r"\btraining plan", "TrainingPlan"), (r"\buk\b", "UK"),
+]
+SKIP_TAG = re.compile(r"^(q&a|how-to guide|explainer|plan|health|beginner guides|education|app|digital|"
+                      r"dryden-seo-\d+|age[- ].*|age-grade.*|class by age|uk|black-friday|.*\d{3,}.*)$", re.I)
+
+
+def camel(tag: str) -> str:
+    words = re.findall(r"[A-Za-z0-9]+", tag)
+    out = "".join(w if w.isupper() and len(w) <= 4 else w[:1].upper() + w[1:].lower() for w in words)
+    return out if 3 <= len(out) <= 28 and not out.isdigit() else ""
+
+
+def hashtags_for(it: "Item", style: str, n: int = 5) -> list[str]:
+    tags: list[str] = []
+    for t in it.tags:
+        if not SKIP_TAG.match(t.strip()):
+            c = camel(t)
+            if c:
+                tags.append(c)
+    tags += TYPE_TAGS.get(it.mo_type or "", [])
+    for rx, tg in KEYWORD_TAGS:
+        if re.search(rx, it.title, re.I):
+            tags.append(tg)
+    tags += TOPIC_TAGS.get(style, [])
+    tags += ["TheDryden", "HealthyLiving" if style not in ("finance", "printable", "guide") else "LifeHacks"]
+    seen, out = set(), []
+    for t in tags:
+        if t.lower() not in seen:
+            seen.add(t.lower())
+            out.append(t)
+    return out[:n]
+
+
+def with_hashtags(desc: str, tags: list[str], limit: int = 500) -> str:
+    if not tags:
+        return desc
+    tail = " ".join("#" + t for t in tags)
+    room = limit - len(tail) - 2
+    return f"{truncate(desc, room)}\n\n{tail}" if room > 40 else desc
+
+
 def render_feed(feed: dict, items: list[Item], cfg: dict) -> str:
     site = cfg["site"]
     self_url = f"{site['feed_base_url'].rstrip('/')}/{feed['slug']}.xml"
@@ -497,7 +578,7 @@ def render_feed(feed: dict, items: list[Item], cfg: dict) -> str:
         out.append("<item>")
         out.append(f"<title>{x(it.title)}</title>")
         out.append(f"<link>{x(it.url)}</link>")
-        out.append(f"<description>{x(it.description)}</description>")
+        out.append(f"<description>{x(getattr(it, 'feed_description', None) or it.description)}</description>")
         out.append(f"<pubDate>{rfc822(it.date)}</pubDate>")
         out.append(f'<guid isPermaLink="false">{x(it.guid)}</guid>')
         for t in it.tags[:5]:
@@ -565,6 +646,13 @@ def main() -> int:
     for it in items:
         if it.exclude_reason:
             stats["exclusions"][it.exclude_reason] = stats["exclusions"].get(it.exclude_reason, 0) + 1
+
+    if d.get("hashtags", True):
+        from pins import style_for
+        for it in items:
+            if not it.exclude_reason:
+                st = style_for(it.kind, it.title, it.tags, it.suffix or "", it.mo_type or "", it.handle)
+                it.feed_description = with_hashtags(it.description, hashtags_for(it, st, d.get("max_hashtags", 5)))
 
     in_any_feed: list[Item] = []
     for feed in cfg["feeds"]:

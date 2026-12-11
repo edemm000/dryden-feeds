@@ -17,7 +17,9 @@
     "fallback_image": null,
     "generate_pins": true,
     "check_images": true,
-    "description_max_chars": 480
+    "description_max_chars": 480,
+    "hashtags": true,
+    "max_hashtags": 5
   },
 
   "exclude": {
