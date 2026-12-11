@@ -37,7 +37,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 CONFIG_PATH = HERE / "feeds_config.json"
 sys.path.insert(0, str(HERE))
-PIN_VERSION = "1"  # bump to redraw every Pin image after a design change
+PIN_VERSION = "2"  # bump to redraw every Pin image after a design change
 
 # --------------------------------------------------------------------------
 # Shopify Admin API
@@ -601,7 +601,7 @@ def main() -> int:
         pin_dir.mkdir(parents=True, exist_ok=True)
         for guid, it in needed.items():
             style = style_for(it.kind, it.title, it.tags, it.suffix or "", it.mo_type or "", it.handle)
-            key = hashlib.sha1(f"{PIN_VERSION}|{style}|{it.title}".encode()).hexdigest()[:16]
+            key = hashlib.sha1(f"{PIN_VERSION}|{style}|{it.title}|{it.description}".encode()).hexdigest()[:16]
             manifest[guid] = key
             target = pin_dir / f"{guid}.jpg"
             if target.exists() and old_manifest.get(guid) == key:
@@ -612,7 +612,8 @@ def main() -> int:
                 shutil.copyfile(src, target)
                 reused += 1
                 continue
-            make_pin(it.title, style, target, seed=int(hashlib.md5(guid.encode()).hexdigest()[:6], 16))
+            make_pin(it.title, style, target, seed=int(hashlib.md5(guid.encode()).hexdigest()[:6], 16),
+                     description=it.description)
             drawn += 1
     if pin_dir.exists():
         for f in pin_dir.glob("*.jpg"):   # items that have left every feed
