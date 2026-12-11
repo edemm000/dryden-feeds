@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Video Pin maker for The Dryden exercise library.
+Video Pin maker for The Dryden exercise library (v2 design).
 
 Records the animated exercise figure from each live exercise page
 (https://thedryden.com/pages/exercise/<handle>) and turns it into a branded
