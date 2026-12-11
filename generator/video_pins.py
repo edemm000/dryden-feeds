@@ -223,9 +223,18 @@ def build_frames(info: dict, shots: list[Image.Image]) -> list[Image.Image]:
     return out
 
 
+def ffmpeg_exe() -> str:
+    import shutil
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    import imageio_ffmpeg  # pip install imageio-ffmpeg (bundles a static ffmpeg)
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
 def encode(frames: list[Image.Image], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+    cmd = [ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
            "-movflags", "+faststart", str(path)]

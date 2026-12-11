@@ -27,9 +27,8 @@ jobs:
         env:
           DEBIAN_FRONTEND: noninteractive
         run: |
-          pip install pillow==11.* playwright==1.*
+          pip install pillow==11.* playwright==1.* imageio-ffmpeg
           python -m playwright install chromium
-          ffmpeg -version | head -1
 
       - name: Get the published site
         run: |
