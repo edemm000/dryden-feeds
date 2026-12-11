@@ -605,5 +605,22 @@ def main() -> int:
     return 0
 
 
+def _run() -> int:
+    """Run main(); on failure, print a one-line GitHub annotation (no secrets)."""
+    try:
+        return main()
+    except urllib.error.HTTPError as e:
+        body = e.read()[:300].decode("utf-8", "replace").replace("\n", " ")
+        print(f"::error title=Shopify request failed::HTTP {e.code} from {e.url.split('?')[0]} - {body}")
+        return 1
+    except SystemExit as e:
+        if e.code not in (0, None):
+            print(f"::error title=Feed build stopped::{e.code}")
+        raise
+    except Exception as e:  # noqa: BLE001
+        print(f"::error title=Feed build failed::{type(e).__name__}: {str(e)[:300]}")
+        return 1
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(_run())
