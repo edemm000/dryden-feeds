@@ -594,6 +594,23 @@
   ],
   "v": "3"
  },
+ "barbell-thruster": {
+  "cue": "Front squat and press overhead in one smooth movement.",
+  "equipment": "Barbell",
+  "intro": "Barbell thruster is an advanced power exercise that works your quadriceps and shoulders (delts), with your glutes, triceps and abs helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Shoulders (delts)",
+  "name": "Barbell thruster",
+  "steps": [
+   "Hold the bar on the front of your shoulders in a front rack.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
  "battle-rope-slams": {
   "cue": "Lift both arms overhead and slam the ropes down hard.",
   "equipment": "Battle ropes",
@@ -621,6 +638,23 @@
   "name": "Battle rope waves",
   "steps": [
    "Hold one end of the rope in each hand in a quarter squat.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "bear-crawl": {
+  "cue": "Crawl forward moving opposite hand and foot together, hips low.",
+  "equipment": "Bodyweight",
+  "intro": "Bear crawl is an intermediate cardio exercise that works your shoulders (delts) and abs, with your quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts), Abs",
+  "name": "Bear crawl",
+  "steps": [
+   "Start on all fours with knees an inch off the floor.",
    "Start at a steady pace to warm up.",
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
@@ -849,6 +883,23 @@
   ],
   "v": "3"
  },
+ "butterfly-stretch": {
+  "cue": "Hold your feet and gently lean forward from your hips.",
+  "equipment": "Bodyweight",
+  "intro": "Butterfly stretch is a beginner-friendly stretch exercise that works your inner thighs (adductors), with your hip flexors helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Inner thighs (adductors)",
+  "name": "Butterfly stretch",
+  "steps": [
+   "Sit tall with the soles of your feet together and knees falling out.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
  "cable-chest-fly": {
   "cue": "Bring the handles together in front of your chest like a hug.",
   "equipment": "Cable machine",
@@ -985,6 +1036,23 @@
   ],
   "v": "3"
  },
+ "cat-cow": {
+  "cue": "Round your back up like a cat, then let your belly drop and lift your chest.",
+  "equipment": "Bodyweight",
+  "intro": "Cat-cow is a beginner-friendly mobility exercise that works your lower back and upper back, with your abs helping. Mobility drills move your joints through their full range, which helps you warm up, move better and reduce stiffness.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lower back, Upper back",
+  "name": "Cat-cow",
+  "steps": [
+   "Kneel on all fours with a neutral spine.",
+   "Start with small, easy movements.",
+   "Gradually increase the range as you warm up.",
+   "Keep the movement smooth and controlled.",
+   "Work both sides evenly."
+  ],
+  "v": "3"
+ },
  "chest-supported-dumbbell-row": {
   "cue": "Row both dumbbells up and squeeze your shoulder blades.",
   "equipment": "Dumbbells, Bench",
@@ -999,6 +1067,23 @@
    "Pull your elbows back close to your body.",
    "Squeeze your shoulder blades together at the end of the pull.",
    "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "childs-pose": {
+  "cue": "Walk your hands forward, rest your forehead down and breathe into your back.",
+  "equipment": "Bodyweight",
+  "intro": "Child\u2019s pose is a beginner-friendly stretch exercise that works your lower back and lats, with your shoulders (delts) helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lower back, Lats",
+  "name": "Child\u2019s pose",
+  "steps": [
+   "Kneel and sit your hips back towards your heels.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -1087,6 +1172,23 @@
   ],
   "v": "3"
  },
+ "cobra-stretch": {
+  "cue": "Gently press up to lift your chest, keeping your hips on the floor.",
+  "equipment": "Bodyweight",
+  "intro": "Cobra stretch is a beginner-friendly stretch exercise that works your abs, with your lower back and hip flexors helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Cobra stretch",
+  "steps": [
+   "Lie face down with hands under your shoulders.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
  "concentration-curl": {
   "cue": "Curl the dumbbell to your shoulder and squeeze.",
   "equipment": "Dumbbells",
@@ -1152,6 +1254,23 @@
    "Sit your hips back and down over the working leg, keeping your chest up.",
    "Go as low as you can while your heel stays down.",
    "Push off the bent leg to return to the middle."
+  ],
+  "v": "3"
+ },
+ "couch-stretch": {
+  "cue": "Lift your chest tall and squeeze your back glute.",
+  "equipment": "Bodyweight",
+  "intro": "Couch stretch is an intermediate stretch exercise that works your hip flexors and quadriceps. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Hip flexors, Quadriceps",
+  "name": "Couch stretch",
+  "steps": [
+   "Kneel with your back knee against a wall or sofa and the shin running up it.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -1291,6 +1410,23 @@
   ],
   "v": "3"
  },
+ "devil-press": {
+  "cue": "Do a burpee onto the dumbbells, then swing them from the floor to overhead.",
+  "equipment": "Dumbbells",
+  "intro": "Devil press is an advanced cardio exercise that works your shoulders (delts) and glutes, with your chest (pecs) and hamstrings helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Advanced",
+  "muscles": "Shoulders (delts), Glutes",
+  "name": "Devil press",
+  "steps": [
+   "Hold two dumbbells on the floor in front of your feet.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
  "diamond-push-up": {
   "cue": "Keep your elbows close to your ribs as you lower.",
   "equipment": "Bodyweight",
@@ -1339,6 +1475,23 @@
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
    "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "downward-dog": {
+  "cue": "Press your chest towards your thighs and your heels towards the floor.",
+  "equipment": "Bodyweight",
+  "intro": "Downward dog is a beginner-friendly stretch exercise that works your hamstrings and calves, with your shoulders (delts) and lats helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings, Calves",
+  "name": "Downward dog",
+  "steps": [
+   "Start on all fours, tuck your toes and lift your hips high.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -1614,6 +1767,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-snatch": {
+  "cue": "Drive through your legs and pull the dumbbell overhead in one motion.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell snatch is an intermediate power exercise that works your glutes and shoulders (delts), with your hamstrings and traps helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Shoulders (delts)",
+  "name": "Dumbbell snatch",
+  "steps": [
+   "Stand over a dumbbell with feet hip-width apart.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
  "dumbbell-squat": {
   "cue": "Keep the weights hanging straight down and your chest proud as you squat.",
   "equipment": "Dumbbells",
@@ -1665,6 +1835,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-thruster": {
+  "cue": "Squat, then drive up and use the momentum to press the weights overhead.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell thruster is an intermediate power exercise that works your quadriceps and shoulders (delts), with your glutes and triceps helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Shoulders (delts)",
+  "name": "Dumbbell thruster",
+  "steps": [
+   "Hold dumbbells at your shoulders and stand tall.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
  "ez-bar-curl": {
   "cue": "Curl to your shoulders and lower until your arms are straight.",
   "equipment": "EZ bar",
@@ -1713,6 +1900,23 @@
    "Pull your shoulders down and back.",
    "Walk or push with short, steady steps.",
    "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
+ "figure-four-stretch": {
+  "cue": "Pull the bottom thigh towards your chest until you feel a stretch in the crossed hip.",
+  "equipment": "Bodyweight",
+  "intro": "Figure-four stretch is a beginner-friendly stretch exercise that works your glutes, with your lower back helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Figure-four stretch",
+  "steps": [
+   "Lie on your back and cross one ankle over the opposite knee.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -1798,6 +2002,23 @@
    "Tuck your chin and ribs down slightly.",
    "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
    "Squeeze your glutes hard at the top for a second, then lower with control."
+  ],
+  "v": "3"
+ },
+ "frog-stretch": {
+  "cue": "Gently rock your hips back towards your heels.",
+  "equipment": "Bodyweight",
+  "intro": "Frog stretch is an intermediate stretch exercise that works your inner thighs (adductors), with your hip flexors helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Inner thighs (adductors)",
+  "name": "Frog stretch",
+  "steps": [
+   "Kneel on all fours and slide your knees wide apart.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -1917,6 +2138,23 @@
    "Press the weight straight up in a line over your mid-foot.",
    "Finish with your arms straight and biceps by your ears.",
    "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
+ "hang-clean": {
+  "cue": "Jump the bar up with your hips and catch it on your shoulders in a quarter squat.",
+  "equipment": "Barbell",
+  "intro": "Hang clean is an advanced power exercise that works your glutes and traps, with your hamstrings and shoulders (delts) helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Advanced",
+  "muscles": "Glutes, Traps",
+  "name": "Hang clean",
+  "steps": [
+   "Hold the bar at your hips, then lower it to just above your knees.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
   ],
   "v": "3"
  },
@@ -2070,6 +2308,23 @@
    "Move your arms and legs slowly while your trunk stays still.",
    "Only go as far as you can without your back arching.",
    "Return to the start under control."
+  ],
+  "v": "3"
+ },
+ "inchworm": {
+  "cue": "Fold down, walk your hands out to a plank, then walk your feet up to your hands.",
+  "equipment": "Bodyweight",
+  "intro": "Inchworm is a beginner-friendly mobility exercise that works your hamstrings and shoulders (delts), with your abs helping. Mobility drills move your joints through their full range, which helps you warm up, move better and reduce stiffness.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings, Shoulders (delts)",
+  "name": "Inchworm",
+  "steps": [
+   "Stand tall with feet hip-width apart.",
+   "Start with small, easy movements.",
+   "Gradually increase the range as you warm up.",
+   "Keep the movement smooth and controlled.",
+   "Work both sides evenly."
   ],
   "v": "3"
  },
@@ -2277,6 +2532,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-clean": {
+  "cue": "Drive your hips and guide the bell into the rack position on your forearm.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell clean is an intermediate power exercise that works your glutes, with your forearms and grip and biceps helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes",
+  "name": "Kettlebell clean",
+  "steps": [
+   "Hike the kettlebell back between your legs.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
  "kettlebell-deadlift": {
   "cue": "Hinge down, grip the handle, brace and stand up tall.",
   "equipment": "Kettlebell",
@@ -2362,6 +2634,23 @@
   ],
   "v": "3"
  },
+ "kettlebell-snatch": {
+  "cue": "Drive your hips and punch the bell overhead so it flips softly onto your forearm.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell snatch is an advanced power exercise that works your glutes and shoulders (delts), with your hamstrings and forearms and grip helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Advanced",
+  "muscles": "Glutes, Shoulders (delts)",
+  "name": "Kettlebell snatch",
+  "steps": [
+   "Hike a kettlebell back between your legs with one hand.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
  "kettlebell-swing": {
   "cue": "Hike the bell back between your legs, then snap your hips forward so it floats to chest height.",
   "equipment": "Kettlebell",
@@ -2393,6 +2682,23 @@
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
    "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "kneeling-hip-flexor-stretch": {
+  "cue": "Tuck your pelvis under and shift forward until you feel a stretch at the front of the hip.",
+  "equipment": "Bodyweight",
+  "intro": "Kneeling hip flexor stretch is a beginner-friendly stretch exercise that works your hip flexors, with your quadriceps helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hip flexors",
+  "name": "Kneeling hip flexor stretch",
+  "steps": [
+   "Kneel on one knee with the other foot flat in front of you.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -2532,6 +2838,23 @@
   ],
   "v": "3"
  },
+ "low-lunge-stretch": {
+  "cue": "Sink your hips forward and reach your arms overhead.",
+  "equipment": "Bodyweight",
+  "intro": "Low lunge stretch is a beginner-friendly stretch exercise that works your hip flexors, with your quadriceps and glutes helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hip flexors",
+  "name": "Low lunge stretch",
+  "steps": [
+   "Step into a long lunge and lower your back knee to the floor.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
  "low-to-high-cable-fly": {
   "cue": "Sweep your hands up and together to upper chest height.",
   "equipment": "Cable machine",
@@ -2546,6 +2869,23 @@
    "Open your arms in a wide arc until you feel a stretch across your chest.",
    "Squeeze your chest to bring your hands back together.",
    "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
+ "lying-hamstring-stretch": {
+  "cue": "Raise the straight leg until you feel a stretch, keeping the other leg on the floor.",
+  "equipment": "Resistance band",
+  "intro": "Lying hamstring stretch is a beginner-friendly stretch exercise that works your hamstrings, with your calves helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Lying hamstring stretch",
+  "steps": [
+   "Lie on your back and loop a band or towel around one foot.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -2580,6 +2920,40 @@
    "Lift your legs under control.",
    "Curl your pelvis up slightly at the top to finish with your abs.",
    "Lower slowly without letting your back arch."
+  ],
+  "v": "3"
+ },
+ "lying-quad-stretch": {
+  "cue": "Hold your top ankle and draw your heel back towards your bum.",
+  "equipment": "Bodyweight",
+  "intro": "Lying quad stretch is a beginner-friendly stretch exercise that works your quadriceps, with your hip flexors helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps",
+  "name": "Lying quad stretch",
+  "steps": [
+   "Lie on your side with your bottom leg straight.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
+ "lying-spinal-twist": {
+  "cue": "Drop both bent knees to one side and keep your shoulders on the floor.",
+  "equipment": "Bodyweight",
+  "intro": "Lying spinal twist is a beginner-friendly stretch exercise that works your lower back and obliques, with your glutes helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lower back, Obliques",
+  "name": "Lying spinal twist",
+  "steps": [
+   "Lie on your back with arms out to the sides.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -2668,6 +3042,23 @@
   ],
   "v": "3"
  },
+ "medicine-ball-slam": {
+  "cue": "Slam the ball down as hard as you can, bending at the hips, then pick it up.",
+  "equipment": "Medicine ball",
+  "intro": "Medicine ball slam is an intermediate plyometric exercise that works your lats and abs, with your shoulders (delts) and glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Lats, Abs",
+  "name": "Medicine ball slam",
+  "steps": [
+   "Stand with feet shoulder-width apart holding a slam ball overhead.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "mountain-climbers": {
   "cue": "Drive your knees towards your chest one at a time as fast as you can.",
   "equipment": "Bodyweight",
@@ -2750,6 +3141,23 @@
    "Pull your elbows back close to your body.",
    "Squeeze your shoulder blades together at the end of the pull.",
    "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "open-book-stretch": {
+  "cue": "Sweep your top arm over to the other side, following it with your eyes.",
+  "equipment": "Bodyweight",
+  "intro": "Open book stretch is a beginner-friendly mobility exercise that works your upper back and chest (pecs), with your obliques helping. Mobility drills move your joints through their full range, which helps you warm up, move better and reduce stiffness.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Chest (pecs)",
+  "name": "Open book stretch",
+  "steps": [
+   "Lie on your side with knees bent and arms straight in front of you.",
+   "Start with small, easy movements.",
+   "Gradually increase the range as you warm up.",
+   "Keep the movement smooth and controlled.",
+   "Work both sides evenly."
   ],
   "v": "3"
  },
@@ -2852,6 +3260,23 @@
    "Pull your elbows back close to your body.",
    "Squeeze your shoulder blades together at the end of the pull.",
    "Lower slowly until your arms are straight."
+  ],
+  "v": "3"
+ },
+ "pigeon-pose": {
+  "cue": "Square your hips and fold forward over your front leg.",
+  "equipment": "Bodyweight",
+  "intro": "Pigeon pose is an intermediate stretch exercise that works your glutes, with your hip flexors helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes",
+  "name": "Pigeon pose",
+  "steps": [
+   "From all fours, bring one knee forward behind your wrist and slide the other leg back.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -2971,6 +3396,23 @@
    "Pull your shoulders down and back.",
    "Walk or push with short, steady steps.",
    "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
+ "power-clean": {
+  "cue": "Pull, extend your hips explosively and pull yourself under to catch the bar on your shoulders.",
+  "equipment": "Barbell",
+  "intro": "Power clean is an advanced power exercise that works your glutes, hamstrings and traps, with your quadriceps and shoulders (delts) helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Advanced",
+  "muscles": "Glutes, Hamstrings, Traps",
+  "name": "Power clean",
+  "steps": [
+   "Start as for a deadlift with a grip just outside your shins.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
   ],
   "v": "3"
  },
@@ -3331,6 +3773,40 @@
   ],
   "v": "3"
  },
+ "seated-figure-four-stretch": {
+  "cue": "Keep your back long and lean forward from your hips.",
+  "equipment": "Chair or step",
+  "intro": "Seated figure-four stretch is a beginner-friendly stretch exercise that works your glutes, with your lower back helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes",
+  "name": "Seated figure-four stretch",
+  "steps": [
+   "Sit on a chair and cross one ankle over the opposite knee.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
+ "seated-hamstring-stretch": {
+  "cue": "Hinge forward from your hips towards your straight leg and keep your back long.",
+  "equipment": "Bodyweight",
+  "intro": "Seated hamstring stretch is a beginner-friendly stretch exercise that works your hamstrings, with your calves and lower back helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Seated hamstring stretch",
+  "steps": [
+   "Sit with one leg straight and the other foot against your inner thigh.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
  "seated-leg-curl": {
   "cue": "Pull your heels down and back, then let them return slowly.",
   "equipment": "Gym machine",
@@ -3345,6 +3821,40 @@
    "Curl your heels towards your glutes as far as you can.",
    "Squeeze your hamstrings at the top.",
    "Lower slowly until your legs are almost straight."
+  ],
+  "v": "3"
+ },
+ "shuttle-run": {
+  "cue": "Sprint to one marker, touch the floor, turn and sprint back.",
+  "equipment": "Bodyweight",
+  "intro": "Shuttle run is an intermediate cardio exercise that works your quadriceps and hamstrings, with your calves and glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Hamstrings",
+  "name": "Shuttle run",
+  "steps": [
+   "Set two markers about 10 metres apart.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "side-lunge-stretch": {
+  "cue": "Bend one knee and shift your weight over it until the inner thigh of the straight leg stretches.",
+  "equipment": "Bodyweight",
+  "intro": "Side lunge stretch is a beginner-friendly stretch exercise that works your inner thighs (adductors), with your hamstrings helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Inner thighs (adductors)",
+  "name": "Side lunge stretch",
+  "steps": [
+   "Take a very wide stance with toes forward.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -3552,6 +4062,23 @@
   ],
   "v": "3"
  },
+ "sled-push": {
+  "cue": "Drive the sled with short, powerful steps.",
+  "equipment": "Sled",
+  "intro": "Sled push is an intermediate cardio exercise that works your quadriceps and glutes, with your calves and shoulders (delts) helping. Carries and sled pushes build grip, core and full-body strength while getting your heart rate up.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Sled push",
+  "steps": [
+   "Hold the sled poles with straight arms and lean forward at about 45 degrees.",
+   "Brace your stomach and stand tall.",
+   "Pull your shoulders down and back.",
+   "Walk or push with short, steady steps.",
+   "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
  "slider-hamstring-curl": {
   "cue": "Slide your heels out slowly, then pull them back in while your hips stay high.",
   "equipment": "Bodyweight",
@@ -3603,6 +4130,40 @@
   ],
   "v": "3"
  },
+ "soleus-stretch": {
+  "cue": "Bend both knees and keep your back heel down to stretch lower in the calf.",
+  "equipment": "Bodyweight",
+  "intro": "Soleus stretch is a beginner-friendly stretch exercise that works your calves. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Soleus stretch",
+  "steps": [
+   "Face a wall with one foot stepped back.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
+ "sphinx-pose": {
+  "cue": "Relax your lower back and breathe slowly.",
+  "equipment": "Bodyweight",
+  "intro": "Sphinx pose is a beginner-friendly stretch exercise that works your lower back and abs. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lower back, Abs",
+  "name": "Sphinx pose",
+  "steps": [
+   "Lie face down and prop yourself up on your forearms.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
  "spiderman-push-up": {
   "cue": "As you lower, bring one knee out to your elbow, then switch sides each rep.",
   "equipment": "Bodyweight",
@@ -3634,6 +4195,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "squat-thrust": {
+  "cue": "Jump your feet back to a plank and jump them back in.",
+  "equipment": "Bodyweight",
+  "intro": "Squat thrust is a beginner-friendly cardio exercise that works your quadriceps, with your shoulders (delts) and abs helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps",
+  "name": "Squat thrust",
+  "steps": [
+   "Squat down and place your hands on the floor.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -3736,6 +4314,40 @@
    "Press the weight straight up in a line over your mid-foot.",
    "Finish with your arms straight and biceps by your ears.",
    "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
+ "standing-hamstring-stretch": {
+  "cue": "Lean forward from your hips until you feel a stretch behind the thigh.",
+  "equipment": "Bodyweight",
+  "intro": "Standing hamstring stretch is a beginner-friendly stretch exercise that works your hamstrings, with your calves helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Standing hamstring stretch",
+  "steps": [
+   "Put one heel on a low step with the leg straight.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
+  ],
+  "v": "3"
+ },
+ "standing-quad-stretch": {
+  "cue": "Bend one knee, hold your ankle and gently pull your heel towards your bum with knees together.",
+  "equipment": "Bodyweight",
+  "intro": "Standing quad stretch is a beginner-friendly stretch exercise that works your quadriceps, with your hip flexors helping. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps",
+  "name": "Standing quad stretch",
+  "steps": [
+   "Stand tall and hold a wall or chair for balance.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
@@ -3960,6 +4572,23 @@
   ],
   "v": "3"
  },
+ "thread-the-needle": {
+  "cue": "Slide one arm under your body along the floor and rest your shoulder down.",
+  "equipment": "Bodyweight",
+  "intro": "Thread the needle is a beginner-friendly mobility exercise that works your upper back and shoulders (delts), with your rear shoulders helping. Mobility drills move your joints through their full range, which helps you warm up, move better and reduce stiffness.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Upper back, Shoulders (delts)",
+  "name": "Thread the needle",
+  "steps": [
+   "Kneel on all fours.",
+   "Start with small, easy movements.",
+   "Gradually increase the range as you warm up.",
+   "Keep the movement smooth and controlled.",
+   "Work both sides evenly."
+  ],
+  "v": "3"
+ },
  "tibialis-raise": {
   "cue": "Lift your toes towards your shins as high as you can, then lower.",
   "equipment": "Bodyweight",
@@ -4062,6 +4691,23 @@
   ],
   "v": "3"
  },
+ "turkish-get-up": {
+  "cue": "Rise to standing in steps while keeping the weight locked out overhead, then reverse.",
+  "equipment": "Kettlebell",
+  "intro": "Turkish get-up is an advanced strength exercise that works your shoulders (delts) and abs, with your glutes and obliques helping. The Turkish get-up trains your shoulders, core, hips and coordination all at once.",
+  "kicker": "FULL BODY EXERCISE",
+  "level": "Advanced",
+  "muscles": "Shoulders (delts), Abs",
+  "name": "Turkish get-up",
+  "steps": [
+   "Lie on your back holding a kettlebell straight up in one hand.",
+   "Keep your eyes on the weight the whole time.",
+   "Move one step at a time: roll to your elbow, then your hand, then lift your hips.",
+   "Sweep your leg through to a kneeling position, then stand up.",
+   "Reverse every step slowly to return to the floor."
+  ],
+  "v": "3"
+ },
  "upright-row": {
   "cue": "Lead with your elbows and pull up to chest height, no higher.",
   "equipment": "Barbell",
@@ -4110,6 +4756,40 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "wall-ball": {
+  "cue": "Squat, then drive up and throw the ball to a target on the wall.",
+  "equipment": "Medicine ball",
+  "intro": "Wall ball is an intermediate cardio exercise that works your quadriceps and shoulders (delts), with your glutes and abs helping. Explosive lifts train power, coordination and full-body strength, making you faster and more athletic.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Shoulders (delts)",
+  "name": "Wall ball",
+  "steps": [
+   "Stand facing a wall holding a medicine ball at your chest.",
+   "Start from a strong, balanced position with your stomach braced.",
+   "Drive explosively through your legs and hips.",
+   "Use that momentum to move the weight, keeping it close to your body.",
+   "Catch or finish in a stable position, then reset before the next rep."
+  ],
+  "v": "3"
+ },
+ "wall-calf-stretch": {
+  "cue": "Press your back heel into the floor with the leg straight and lean in.",
+  "equipment": "Bodyweight",
+  "intro": "Wall calf stretch is a beginner-friendly stretch exercise that works your calves. Stretching improves flexibility, eases tightness and helps you feel looser and more comfortable day to day.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Wall calf stretch",
+  "steps": [
+   "Face a wall with hands on it and one foot stepped back.",
+   "Ease into the stretch slowly until you feel gentle tension, not pain.",
+   "Hold the position and relax the muscle you are stretching.",
+   "Breathe out and sink a little deeper as the tension eases.",
+   "Come out of the stretch slowly."
   ],
   "v": "3"
  },
