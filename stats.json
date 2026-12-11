@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-11T15:12:18+00:00",
+  "api_calls": 78,
+  "content_scanned": {
+    "articles": 2529,
+    "pages": 1126,
+    "metaobjects": 2565
+  },
+  "exclusions": {
+    "duplicate (canonical points elsewhere)": 5,
+    "duplicate title or URL": 4,
+    "utility, hub or excluded page": 22,
+    "draft or unpublished": 1
+  },
+  "feeds": {
+    "all": {
+      "url": "https://thedryden.com/apps/feeds/all.xml",
+      "eligible": 6188,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 186,
+      "using_generated_pin": 6002,
+      "content_hash": "5970721ed0da390c"
+    },
+    "blog": {
+      "url": "https://thedryden.com/apps/feeds/blog.xml",
+      "eligible": 2521,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 186,
+      "using_generated_pin": 2335,
+      "content_hash": "d9696d4fcb443f34"
+    },
+    "fitness": {
+      "url": "https://thedryden.com/apps/feeds/fitness.xml",
+      "eligible": 2490,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 11,
+      "using_generated_pin": 2479,
+      "content_hash": "df59e221c8f2d0f2"
+    },
+    "calculators": {
+      "url": "https://thedryden.com/apps/feeds/calculators.xml",
+      "eligible": 151,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 0,
+      "using_generated_pin": 151,
+      "content_hash": "d5838608f8f614a1"
+    },
+    "tools": {
+      "url": "https://thedryden.com/apps/feeds/tools.xml",
+      "eligible": 81,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 0,
+      "using_generated_pin": 81,
+      "content_hash": "93f863942a7793c3"
+    },
+    "recipes": {
+      "url": "https://thedryden.com/apps/feeds/recipes.xml",
+      "eligible": 1438,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 0,
+      "using_generated_pin": 1438,
+      "content_hash": "ea830a61d2653455"
+    },
+    "nutrition": {
+      "url": "https://thedryden.com/apps/feeds/nutrition.xml",
+      "eligible": 995,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 2,
+      "using_generated_pin": 993,
+      "content_hash": "a25cf2cc695568f1"
+    },
+    "workouts": {
+      "url": "https://thedryden.com/apps/feeds/workouts.xml",
+      "eligible": 222,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 5,
+      "using_generated_pin": 217,
+      "content_hash": "f294017d967fa2ba"
+    },
+    "running": {
+      "url": "https://thedryden.com/apps/feeds/running.xml",
+      "eligible": 202,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 1,
+      "using_generated_pin": 201,
+      "content_hash": "7eed90240453034b"
+    },
+    "personal-finance": {
+      "url": "https://thedryden.com/apps/feeds/personal-finance.xml",
+      "eligible": 61,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 0,
+      "using_generated_pin": 61,
+      "content_hash": "9efa989bf217cc7d"
+    },
+    "unit-conversions": {
+      "url": "https://thedryden.com/apps/feeds/unit-conversions.xml",
+      "eligible": 68,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 31,
+      "using_generated_pin": 37,
+      "content_hash": "1dff6eaf8a6994ed"
+    },
+    "printables": {
+      "url": "https://thedryden.com/apps/feeds/printables.xml",
+      "eligible": 51,
+      "in_feed": 50,
+      "limit": 50,
+      "with_real_photo": 0,
+      "using_generated_pin": 51,
+      "content_hash": "7b86574f767f5760"
+    }
+  },
+  "pin_images": {
+    "generated": 413,
+    "real_photos": 15
+  }
+}

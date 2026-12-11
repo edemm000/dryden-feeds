@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>The Dryden – Workouts</title>
+<link>https://thedryden.com</link>
+<description>Workouts, yoga flows, Pilates sessions and workout generators from The Dryden.</description>
+<language>en-gb</language>
+<atom:link href="https://thedryden.com/apps/feeds/workouts.xml" rel="self" type="application/rss+xml"/>
+<generator>The Dryden feed generator</generator>
+<ttl>60</ttl>
+<lastBuildDate>Sat, 05 Dec 2026 14:10:23 GMT</lastBuildDate>
+<pubDate>Sat, 05 Dec 2026 14:10:23 GMT</pubDate>
+<item>
+<title>30-day stretch challenge: free daily routine and tracker</title>
+<link>https://thedryden.com/pages/30-day-stretch-challenge</link>
+<description>How the 30-day stretch challenge worksEach day gives you a focus area and a time, building from 5 to 15 minutes, with a rest day each week. Tick ea...</description>
+<pubDate>Sat, 05 Dec 2026 14:10:23 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136906211363</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136906211363.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-day stretch challenge: free daily routine and tracker</media:title>
+<media:description type="plain">30-day stretch challenge: free daily routine and tracker</media:description>
+</media:content>
+</item>
+<item>
+<title>Pre and Post Workout Meal Picker</title>
+<link>https://thedryden.com/pages/pre-and-post-workout-meal-picker</link>
+<description>How to use the pre and post workout meal pickerChoose what you are training, how long you have until you start, your body weight and any diet needs...</description>
+<pubDate>Thu, 03 Dec 2026 14:41:46 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136819769379</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136819769379.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Pre and Post Workout Meal Picker</media:title>
+<media:description type="plain">Pre and Post Workout Meal Picker</media:description>
+</media:content>
+</item>
+<item>
+<title>Rowing Training Plan Generator</title>
+<link>https://thedryden.com/pages/rowing-training-plan-generator</link>
+<description>Free rowing training plan generatorChoose a goal, from a 2 km test to a 5 km, 10 km or half marathon row, a 30-minute distance, general fitness or ...</description>
+<pubDate>Thu, 03 Dec 2026 14:08:56 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136819441699</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136819441699.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Rowing Training Plan Generator</media:title>
+<media:description type="plain">Rowing Training Plan Generator</media:description>
+</media:content>
+</item>
+<item>
+<title>Custom Workout Builder</title>
+<link>https://thedryden.com/pages/custom-workout-builder</link>
+<description>Free custom workout builderChoose your own exercises from a library of more than 90 animated moves, then set the reps or time, sets and rest for ea...</description>
+<pubDate>Thu, 03 Dec 2026 13:36:03 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136819015715</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136819015715.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Custom Workout Builder</media:title>
+<media:description type="plain">Custom Workout Builder</media:description>
+</media:content>
+</item>
+<item>
+<title>Warm-Up Generator</title>
+<link>https://thedryden.com/pages/warm-up-generator</link>
+<description>Free warm-up generator and ramp-up set plannerPick what you are about to do, how long you have and your level, and get a guided warm-up that raises...</description>
+<pubDate>Thu, 03 Dec 2026 13:10:53 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136818950179</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136818950179.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Warm-Up Generator</media:title>
+<media:description type="plain">Warm-Up Generator</media:description>
+</media:content>
+</item>
+<item>
+<title>Resistance Band Workout Generator</title>
+<link>https://thedryden.com/pages/resistance-band-workout-generator</link>
+<description>How to use the resistance band workout generatorChoose loop or tube bands, your goal, focus, level and time and get a workout with animated moves, ...</description>
+<pubDate>Thu, 03 Dec 2026 13:00:34 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136818884643</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136818884643.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Resistance Band Workout Generator</media:title>
+<media:description type="plain">Resistance Band Workout Generator</media:description>
+</media:content>
+</item>
+<item>
+<title>Dumbbell Workout Generator</title>
+<link>https://thedryden.com/pages/dumbbell-workout-generator</link>
+<description>How to use the dumbbell workout generatorChoose fixed or adjustable dumbbells, a bench or no bench, your goal, focus, level and time. You get a ful...</description>
+<pubDate>Thu, 03 Dec 2026 13:00:34 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136818851875</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136818851875.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Dumbbell Workout Generator</media:title>
+<media:description type="plain">Dumbbell Workout Generator</media:description>
+</media:content>
+</item>
+<item>
+<title>Kettlebell Workout Generator</title>
+<link>https://thedryden.com/pages/kettlebell-workout-generator</link>
+<description>How to use the kettlebell workout generatorSay how many kettlebells you have, pick a goal, focus, level and time, and get a full workout with anima...</description>
+<pubDate>Thu, 03 Dec 2026 13:00:34 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136818819107</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136818819107.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Kettlebell Workout Generator</media:title>
+<media:description type="plain">Kettlebell Workout Generator</media:description>
+</media:content>
+</item>
+<item>
+<title>Desk Break and Posture Routine Generator</title>
+<link>https://thedryden.com/pages/desk-break-posture-routine-generator</link>
+<description>How to use the desk break generatorChoose the areas that feel tight, pick how long you have and your level, and get an animated routine you can fol...</description>
+<pubDate>Thu, 03 Dec 2026 12:51:34 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136818786339</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136818786339.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Desk Break and Posture Routine Generator</media:title>
+<media:description type="plain">Desk Break and Posture Routine Generator</media:description>
+</media:content>
+</item>
+<item>
+<title>Triathlon Training Plan Generator: Sprint to Full Distance</title>
+<link>https://thedryden.com/pages/triathlon-training-plan-generator</link>
+<description>Free triathlon training plan generator. Get a week-by-week swim, bike and run plan for super sprint, sprint, Olympic, middle or full distance, with brick sessions, your own zones and estimated race splits.</description>
+<pubDate>Thu, 03 Dec 2026 10:39:47 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136817770531</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136817770531.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Triathlon Training Plan Generator: Sprint to Full Distance</media:title>
+<media:description type="plain">Triathlon Training Plan Generator: Sprint to Full Distance</media:description>
+</media:content>
+</item>
+<item>
+<title>Swimming Training Plan Generator: First 1 km to 5 km Open Water</title>
+<link>https://thedryden.com/pages/swimming-training-plan-generator</link>
+<description>Free swimming training plan generator. Go from a few lengths to 1 km, train for 1,500 m, 3.8 km or 5 km, or get faster over 400 m, with every set written out and your own paces per 100 m.</description>
+<pubDate>Thu, 03 Dec 2026 10:39:47 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136817737763</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136817737763.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Swimming Training Plan Generator: First 1 km to 5 km Open Water</media:title>
+<media:description type="plain">Swimming Training Plan Generator: First 1 km to 5 km Open Water</media:description>
+</media:content>
+</item>
+<item>
+<title>Cycling Training Plan Generator: 50 km, 100 km, 100 Miles &amp; FTP</title>
+<link>https://thedryden.com/pages/cycling-training-plan-generator</link>
+<description>Free cycling training plan generator. Build a 4 to 20-week plan for a 50 km, 100 km or 100-mile ride, or to raise your FTP, with power and heart rate zones, a tracker and an interval timer.</description>
+<pubDate>Thu, 03 Dec 2026 10:39:46 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136817704995</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136817704995.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Cycling Training Plan Generator: 50 km, 100 km, 100 Miles &amp; FTP</media:title>
+<media:description type="plain">Cycling Training Plan Generator: 50 km, 100 km, 100 Miles &amp; FTP</media:description>
+</media:content>
+</item>
+<item>
+<title>Gym Calories Burned Calculator: Your Whole Workout</title>
+<link>https://thedryden.com/pages/gym-calories-burned-calculator</link>
+<description>Add up the calories you burn in a whole gym session: treadmill, bikes, rower, stair climber, weights, classes and more, from your weight and minutes.</description>
+<pubDate>Thu, 26 Nov 2026 23:14:11 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136736079907</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136736079907.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Gym Calories Burned Calculator: Your Whole Workout</media:title>
+<media:description type="plain">Gym Calories Burned Calculator: Your Whole Workout</media:description>
+</media:content>
+</item>
+<item>
+<title>Exercise Ball Calories Calculator: Swiss Ball Workout</title>
+<link>https://thedryden.com/pages/exercise-ball-calories-calculator</link>
+<description>Estimate calories burned in an exercise ball (Swiss ball or stability ball) workout from effort, time and body weight.</description>
+<pubDate>Thu, 26 Nov 2026 23:14:11 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136735948835</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136735948835.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Exercise Ball Calories Calculator: Swiss Ball Workout</media:title>
+<media:description type="plain">Exercise Ball Calories Calculator: Swiss Ball Workout</media:description>
+</media:content>
+</item>
+<item>
+<title>Punch Bag Calories Calculator: Boxing Bag Workout</title>
+<link>https://thedryden.com/pages/punch-bag-calories-calculator</link>
+<description>Estimate calories burned on a punch bag or heavy bag from effort, rounds, rest and body weight.</description>
+<pubDate>Thu, 26 Nov 2026 23:14:11 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136735916067</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136735916067.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Punch Bag Calories Calculator: Boxing Bag Workout</media:title>
+<media:description type="plain">Punch Bag Calories Calculator: Boxing Bag Workout</media:description>
+</media:content>
+</item>
+<item>
+<title>Resistance Band Workout Calories Calculator</title>
+<link>https://thedryden.com/pages/resistance-band-calories-calculator</link>
+<description>Estimate calories burned in a resistance band workout, from gentle rehab to fast circuits, by time and body weight.</description>
+<pubDate>Thu, 26 Nov 2026 23:14:11 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136735850531</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136735850531.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Resistance Band Workout Calories Calculator</media:title>
+<media:description type="plain">Resistance Band Workout Calories Calculator</media:description>
+</media:content>
+</item>
+<item>
+<title>Dumbbell Workout Calories Calculator</title>
+<link>https://thedryden.com/pages/dumbbell-workout-calories-calculator</link>
+<description>Estimate calories burned in a dumbbell or free weights workout from session style, time and body weight.</description>
+<pubDate>Thu, 26 Nov 2026 23:14:10 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136735719459</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136735719459.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Dumbbell Workout Calories Calculator</media:title>
+<media:description type="plain">Dumbbell Workout Calories Calculator</media:description>
+</media:content>
+</item>
+<item>
+<title>HYROX Workout Generator: Free Session Builder</title>
+<link>https://thedryden.com/pages/hyrox-workout-generator</link>
+<description>Free HYROX workout generator. Enter your time, goal, focus and kit to get a complete session with race loads, timings and equipment swaps.</description>
+<pubDate>Thu, 26 Nov 2026 21:47:34 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136727658531</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136727658531.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>HYROX Workout Generator: Free Session Builder</media:title>
+<media:description type="plain">HYROX Workout Generator: Free Session Builder</media:description>
+</media:content>
+</item>
+<item>
+<title>HYROX Workout Library: 24 Ready-Made Sessions</title>
+<link>https://thedryden.com/pages/hyrox-workout-library</link>
+<description>Free HYROX workout library: 24 ready-made sessions, from race simulations and compromised running to station strength and no-equipment days.</description>
+<pubDate>Thu, 26 Nov 2026 21:47:33 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136729100323</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136729100323.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>HYROX Workout Library: 24 Ready-Made Sessions</media:title>
+<media:description type="plain">HYROX Workout Library: 24 Ready-Made Sessions</media:description>
+</media:content>
+</item>
+<item>
+<title>HYROX Warm-Up: Follow-Along Timer</title>
+<link>https://thedryden.com/pages/hyrox-warm-up</link>
+<description>Free HYROX warm-up timer. Follow a step-by-step warm-up with a countdown and beeps, so you reach the start line ready, not tired.</description>
+<pubDate>Thu, 26 Nov 2026 21:47:32 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136730116131</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136730116131.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>HYROX Warm-Up: Follow-Along Timer</media:title>
+<media:description type="plain">HYROX Warm-Up: Follow-Along Timer</media:description>
+</media:content>
+</item>
+<item>
+<title>Workout Split Analyser: Check Your Training Programme</title>
+<link>https://thedryden.com/pages/workout-split-analyser</link>
+<description>Check if your training split is balanced. Enter the exercises, sets and reps you do each day and see your weekly sets per muscle and how your week stacks up.</description>
+<pubDate>Wed, 25 Nov 2026 15:24:20 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136716517411</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136716517411.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Workout Split Analyser: Check Your Training Programme</media:title>
+<media:description type="plain">Workout Split Analyser: Check Your Training Programme</media:description>
+</media:content>
+</item>
+<item>
+<title>Free Gym Workout Tracker: Log Sets, PBs and Progress</title>
+<link>https://thedryden.com/pages/gym-workout-tracker</link>
+<description>Free gym workout tracker that works in your browser. Log every set, see last time&apos;s weights and reps, track personal bests and watch your progress.</description>
+<pubDate>Wed, 25 Nov 2026 15:24:20 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136716484643</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136716484643.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Free Gym Workout Tracker: Log Sets, PBs and Progress</media:title>
+<media:description type="plain">Free Gym Workout Tracker: Log Sets, PBs and Progress</media:description>
+</media:content>
+</item>
+<item>
+<title>Pilates workout generator</title>
+<link>https://thedryden.com/pages/pilates-workout-generator</link>
+<description>Create a mat Pilates workout by focus, length, level and kit. 69 illustrated exercises with reps, cues and a guided follow-along timer. Free to use.</description>
+<pubDate>Sun, 22 Nov 2026 15:07:36 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-136676507683</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136676507683.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Pilates workout generator</media:title>
+<media:description type="plain">Pilates workout generator</media:description>
+</media:content>
+</item>
+<item>
+<title>25-minute Pilates full body burn</title>
+<link>https://thedryden.com/pages/pilates-workout/25-minute-pilates-full-body-burn</link>
+<description>A free guided 25-minute full-body Pilates workout for intermediates: 25 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:04 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748628003</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748628003.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>25-minute Pilates full body burn</media:title>
+<media:description type="plain">25-minute Pilates full body burn</media:description>
+</media:content>
+</item>
+<item>
+<title>15-minute Pilates for lower back pain</title>
+<link>https://thedryden.com/pages/pilates-workout/15-minute-pilates-for-lower-back-pain</link>
+<description>A free guided 15-minute gentle Pilates workout for beginners: 13 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:03 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748595235</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748595235.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>15-minute Pilates for lower back pain</media:title>
+<media:description type="plain">15-minute Pilates for lower back pain</media:description>
+</media:content>
+</item>
+<item>
+<title>10-minute Pilates morning routine</title>
+<link>https://thedryden.com/pages/pilates-workout/10-minute-pilates-morning-routine</link>
+<description>A free guided 10-minute flexibility Pilates workout for beginners: 11 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:03 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748562467</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748562467.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>10-minute Pilates morning routine</media:title>
+<media:description type="plain">10-minute Pilates morning routine</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates for runners</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-for-runners</link>
+<description>A free guided 20-minute legs and glutes Pilates workout for beginners: 17 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:03 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748529699</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748529699.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates for runners</media:title>
+<media:description type="plain">20-minute Pilates for runners</media:description>
+</media:content>
+</item>
+<item>
+<title>45-minute advanced Pilates mat</title>
+<link>https://thedryden.com/pages/pilates-workout/45-minute-advanced-pilates-mat</link>
+<description>A free guided 45-minute full-body Pilates workout for advanced users: 43 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:03 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748496931</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748496931.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>45-minute advanced Pilates mat</media:title>
+<media:description type="plain">45-minute advanced Pilates mat</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute wrist-free Pilates</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-wrist-free-pilates</link>
+<description>A free guided 20-minute full-body Pilates workout for beginners: 18 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:03 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748464163</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748464163.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute wrist-free Pilates</media:title>
+<media:description type="plain">20-minute wrist-free Pilates</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates without neck strain</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-without-neck-strain</link>
+<description>A free guided 20-minute core Pilates workout for beginners: 15 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:03 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748431395</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748431395.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates without neck strain</media:title>
+<media:description type="plain">20-minute Pilates without neck strain</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute Pilates with props</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-pilates-with-props</link>
+<description>A free guided 30-minute full-body Pilates workout for intermediates: 31 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:02 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748398627</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748398627.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute Pilates with props</media:title>
+<media:description type="plain">30-minute Pilates with props</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute foam roller Pilates</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-foam-roller-pilates</link>
+<description>A free guided 20-minute core Pilates workout for intermediates: 20 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:02 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748365859</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748365859.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute foam roller Pilates</media:title>
+<media:description type="plain">20-minute foam roller Pilates</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates ball workout</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-ball-workout</link>
+<description>A free guided 20-minute core Pilates workout for beginners: 17 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:02 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748333091</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748333091.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates ball workout</media:title>
+<media:description type="plain">20-minute Pilates ball workout</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute Pilates band workout</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-pilates-band-workout</link>
+<description>A free guided 30-minute legs and glutes Pilates workout for intermediates: 28 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:02 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748300323</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748300323.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute Pilates band workout</media:title>
+<media:description type="plain">30-minute Pilates band workout</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates resistance band workout</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-resistance-band-workout</link>
+<description>A free guided 20-minute full-body Pilates workout for beginners: 18 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:02 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748267555</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748267555.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates resistance band workout</media:title>
+<media:description type="plain">20-minute Pilates resistance band workout</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute Pilates ring workout</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-pilates-ring-workout</link>
+<description>A free guided 30-minute full-body Pilates workout for intermediates: 29 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:01 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748234787</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748234787.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute Pilates ring workout</media:title>
+<media:description type="plain">30-minute Pilates ring workout</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates ring workout</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-ring-workout</link>
+<description>A free guided 20-minute full-body Pilates workout for beginners: 17 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:01 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748202019</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748202019.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates ring workout</media:title>
+<media:description type="plain">20-minute Pilates ring workout</media:description>
+</media:content>
+</item>
+<item>
+<title>45-minute classical Pilates mat</title>
+<link>https://thedryden.com/pages/pilates-workout/45-minute-classical-pilates-mat</link>
+<description>A free guided 45-minute full-body Pilates workout for advanced users: 44 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:01 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748169251</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748169251.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>45-minute classical Pilates mat</media:title>
+<media:description type="plain">45-minute classical Pilates mat</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute classical Pilates mat</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-classical-pilates-mat</link>
+<description>A free guided 30-minute full-body Pilates workout for intermediates: 29 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:01 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748136483</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748136483.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute classical Pilates mat</media:title>
+<media:description type="plain">30-minute classical Pilates mat</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute gentle Pilates for seniors</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-gentle-pilates-for-seniors</link>
+<description>A free guided 30-minute gentle Pilates workout for beginners: 21 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:01 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748103715</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748103715.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute gentle Pilates for seniors</media:title>
+<media:description type="plain">30-minute gentle Pilates for seniors</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute gentle Pilates</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-gentle-pilates</link>
+<description>A free guided 20-minute gentle Pilates workout for beginners: 17 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:01 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748070947</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748070947.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute gentle Pilates</media:title>
+<media:description type="plain">20-minute gentle Pilates</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute Pilates for flexibility</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-pilates-for-flexibility</link>
+<description>A free guided 30-minute flexibility Pilates workout for beginners: 25 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:44:01 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188748038179</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748038179.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute Pilates for flexibility</media:title>
+<media:description type="plain">30-minute Pilates for flexibility</media:description>
+</media:content>
+</item>
+<item>
+<title>15-minute Pilates stretch</title>
+<link>https://thedryden.com/pages/pilates-workout/15-minute-pilates-stretch</link>
+<description>A free guided 15-minute flexibility Pilates workout for beginners: 15 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:20 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747841571</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747841571.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>15-minute Pilates stretch</media:title>
+<media:description type="plain">15-minute Pilates stretch</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates for posture</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-for-posture</link>
+<description>A free guided 20-minute back and posture Pilates workout for beginners: 15 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:20 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747808803</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747808803.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates for posture</media:title>
+<media:description type="plain">20-minute Pilates for posture</media:description>
+</media:content>
+</item>
+<item>
+<title>15-minute Pilates for a healthy back</title>
+<link>https://thedryden.com/pages/pilates-workout/15-minute-pilates-for-a-healthy-back</link>
+<description>A free guided 15-minute back and posture Pilates workout for beginners: 12 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:20 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747776035</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747776035.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>15-minute Pilates for a healthy back</media:title>
+<media:description type="plain">15-minute Pilates for a healthy back</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute Pilates legs and glutes</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-pilates-legs-and-glutes</link>
+<description>A free guided 30-minute legs and glutes Pilates workout for intermediates: 26 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:20 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747743267</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747743267.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute Pilates legs and glutes</media:title>
+<media:description type="plain">30-minute Pilates legs and glutes</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates bum workout</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-bum-workout</link>
+<description>A free guided 20-minute legs and glutes Pilates workout for intermediates: 18 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:19 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747710499</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747710499.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates bum workout</media:title>
+<media:description type="plain">20-minute Pilates bum workout</media:description>
+</media:content>
+</item>
+<item>
+<title>10-minute Pilates for legs and glutes</title>
+<link>https://thedryden.com/pages/pilates-workout/10-minute-pilates-for-legs-and-glutes</link>
+<description>A free guided 10-minute legs and glutes Pilates workout for beginners: 7 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:19 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747677731</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747677731.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>10-minute Pilates for legs and glutes</media:title>
+<media:description type="plain">10-minute Pilates for legs and glutes</media:description>
+</media:content>
+</item>
+<item>
+<title>30-minute core Pilates</title>
+<link>https://thedryden.com/pages/pilates-workout/30-minute-core-pilates</link>
+<description>A free guided 30-minute core Pilates workout for intermediates: 29 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:19 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747644963</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747644963.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>30-minute core Pilates</media:title>
+<media:description type="plain">30-minute core Pilates</media:description>
+</media:content>
+</item>
+<item>
+<title>20-minute Pilates abs workout</title>
+<link>https://thedryden.com/pages/pilates-workout/20-minute-pilates-abs-workout</link>
+<description>A free guided 20-minute core Pilates workout for intermediates: 21 exercises with illustrations, a timer and a warm-up and cool-down.</description>
+<pubDate>Sun, 22 Nov 2026 14:42:19 GMT</pubDate>
+<guid isPermaLink="false">thedryden-pilates-workout-188747612195</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188747612195.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>20-minute Pilates abs workout</media:title>
+<media:description type="plain">20-minute Pilates abs workout</media:description>
+</media:content>
+</item>
+</channel>
+</rss>

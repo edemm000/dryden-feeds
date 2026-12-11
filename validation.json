@@ -1,0 +1,62 @@
+{
+  "all": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "blog": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "calculators": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "fitness": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "nutrition": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "personal-finance": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "printables": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "recipes": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "running": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "tools": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "unit-conversions": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  },
+  "workouts": {
+    "items": 50,
+    "errors": [],
+    "warnings": []
+  }
+}
