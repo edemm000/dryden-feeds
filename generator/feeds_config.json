@@ -1,0 +1,163 @@
+{
+  "site": {
+    "name": "The Dryden",
+    "base_url": "https://thedryden.com",
+    "feed_base_url": "https://thedryden.com/apps/feeds",
+    "language": "en-gb",
+    "shop_domain": "littlebylittle01.myshopify.com",
+    "api_version": "2026-10",
+    "blog_handles": ["blog"],
+    "logo_url": ""
+  },
+
+  "defaults": {
+    "limit": 50,
+    "require_image": true,
+    "min_image_width": 600,
+    "fallback_image": null,
+    "generate_pins": true,
+    "check_images": true,
+    "description_max_chars": 480
+  },
+
+  "exclude": {
+    "page_handles": [
+      "shipping-information", "refund-policy", "faq-the-dryden", "order-information",
+      "returns-information", "shop-klarna", "site-search", "about", "contact",
+      "how-our-data-works", "indexnow", "tools", "challenges", "calories-in-food",
+      "library", "video-library", "workout-video-library"
+    ],
+    "page_template_suffixes": [
+      "contact", "indexnow", "info", "marketplace", "sca-affiliate", "sca-affiliate-empty",
+      "judgeme_all_reviews", "calculator-hub", "tools", "recipes", "exercises", "food-hub",
+      "sections", "beae-work-out", "faq"
+    ],
+    "article_tags": ["rss-exclude", "noindex"]
+  },
+
+  "metaobject_types": {
+    "recipe":           {"url_handle": "recipe",           "title_field": "title", "description_fields": ["intro", "method"],   "image_field": "photo"},
+    "smoothie":         {"url_handle": "smoothie",         "title_field": "title", "description_fields": ["intro", "tagline"],  "image_field": "photo"},
+    "exercise":         {"url_handle": "exercise",         "title_field": "title", "description_fields": ["intro", "setup"],    "image_field": "photo"},
+    "class_workout":    {"url_handle": "class-workout",    "title_field": "title", "description_fields": ["intro"],             "image_field": "photo"},
+    "pilates_workout":  {"url_handle": "pilates-workout",  "title_field": "title", "description_fields": ["summary", "intro"],  "image_field": "photo"},
+    "yoga_flow":        {"url_handle": "yoga-flow",        "title_field": "title", "description_fields": ["summary", "intro"],  "image_field": "photo"},
+    "yoga_pose":        {"url_handle": "yoga-pose",        "title_field": "title", "description_fields": ["intro", "summary"],  "image_field": "photo"},
+    "pilates_exercise": {"url_handle": "pilates-exercise", "title_field": "title", "description_fields": ["intro", "summary"],  "image_field": "photo"},
+    "activity":         {"url_handle": "activity",         "title_field": "title", "description_fields": ["intro", "summary"],  "image_field": "photo"}
+  },
+
+  "feeds": [
+    {
+      "slug": "all",
+      "title": "All content",
+      "description": "New articles, calculators, tools, recipes and workouts from The Dryden.",
+      "match": {"articles": {"all": true}, "pages": {"all": true}, "metaobjects": ["*"]}
+    },
+    {
+      "slug": "blog",
+      "title": "Blog articles",
+      "description": "The latest articles from The Dryden blog.",
+      "match": {"articles": {"all": true}}
+    },
+    {
+      "slug": "fitness",
+      "title": "Fitness",
+      "description": "Fitness guides, exercises, challenges and fitness calculators from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(fitness|strength|cardio|cardiovascular|exercise|exercises|training|workout|walking|running|core|hiit|yoga|pilates|muscle|endurance|stamina|mobility|stretch\\w*|vo2|calisthenics|plyometrics|abs|glutes|hamstrings|quads|calves|chest|arms|shoulders|biceps|triceps|aerobic|athletic|heart rate|steps)\\b"},
+        "pages": {"template_suffixes": ["gym-calories", "challenge", "fx-tool", "endurance-plan", "race-hub", "marathon-pace", "workout-generator", "home-workout-generator", "stretching-routine-generator", "fitness-challenge-generator", "exercise-substitution-finder", "fitness-goal-roadmap-generator", "fitness-assessment-scorecard", "hyrox-training-plan-generator", "camera-rep-counter", "group-workout-class-planner", "muscle-recovery-map", "yoga-flow-builder", "pilates-workout-generator", "yoga-pose-checker", "gym-workout-tracker", "workout-split-analyser", "running-training-plan-generator", "activity-matcher"],
+                  "title_regex": "\\b(workout|exercise|fitness|gym|plank|push-up|pull-up|strength|1rm|rep|reps|sets|training|stretch\\w*|yoga|pilates|hyrox|cardio|heart rate|vo2|beep test|steps?|walking|running|swimming|cycling|rucking|hiking|calisthenics|treadmill|elliptical|bmi|body fat|waist|tdee|bmr)\\b"},
+        "metaobjects": ["exercise", "class_workout", "pilates_workout", "yoga_flow", "yoga_pose", "pilates_exercise", "activity"]
+      }
+    },
+    {
+      "slug": "calculators",
+      "title": "Calculators",
+      "description": "Free online calculators for fitness, nutrition, money and home projects from The Dryden.",
+      "match": {
+        "pages": {"title_regex": "\\b(calculator|predictor)\\b", "handle_regex": "calculator|predictor", "template_suffixes": ["gym-calories"]}
+      }
+    },
+    {
+      "slug": "tools",
+      "title": "Online tools",
+      "description": "Free online tools, generators, planners and trackers from The Dryden.",
+      "match": {
+        "pages": {"title_regex": "\\b(generator|finder|builder|planner|timer|tracker|checker|matcher|counter|maker|scorecard|analyser|analyzer|map|simulator|quiz)\\b",
+                  "template_suffixes": ["fx-tool", "endurance-plan"],
+                  "not_title_regex": "\\b(calculator|predictor)\\b"}
+      }
+    },
+    {
+      "slug": "recipes",
+      "title": "Recipes",
+      "description": "Healthy recipes and smoothies with nutrition information from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(recipes?|meal prep|smoothies?|baking|cooking)\\b"},
+        "pages": {"template_suffixes": ["veg-meal-prep"]},
+        "metaobjects": ["recipe", "smoothie"]
+      }
+    },
+    {
+      "slug": "nutrition",
+      "title": "Nutrition",
+      "description": "Calories, macros, nutrition guides and nutrition calculators from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(nutrition|calorie\\w*|diet\\w*|protein|macros?|keto\\w*|carbs?|low carb|weight loss|fat loss|meal\\w*|food\\w*|sugar|hydration|vitamins?|fibre|fiber)\\b"},
+        "pages": {"handle_regex": "^calories-in-", "template_suffixes": ["food", "protein-meal-generator", "meal-plan-generator", "high-protein-lunchbox-builder", "smoothie-builder", "grams-to-cups"],
+                  "title_regex": "\\b(protein|carbohydrate|carbs?|fat intake|macros?|keto|calorie|calories|nutrition|water intake|water bottle|bmr|tdee|lean bulk|weight loss)\\b"}
+      }
+    },
+    {
+      "slug": "workouts",
+      "title": "Workouts",
+      "description": "Workouts, yoga flows, Pilates sessions and workout generators from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(workouts?|hiit|circuit training|home workout|full body workout|workout planning|workout split|routine)\\b"},
+        "pages": {"title_regex": "\\b(workout|routine|warm-up|training plan)\\b"},
+        "metaobjects": ["class_workout", "pilates_workout", "yoga_flow"]
+      }
+    },
+    {
+      "slug": "running",
+      "title": "Running",
+      "description": "Running guides, race prep, pace calculators and training plans from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(running|run|jogging|marathon|half marathon|5k|10k|parkrun|race guides|trail running)\\b"},
+        "pages": {"template_suffixes": ["race-hub", "marathon-pace", "running-training-plan-generator", "run-club-finder"],
+                  "title_regex": "\\b(running|run|race|marathon|pace|track lap|cadence|split|mileage|hyrox|beep test)\\b"}
+      }
+    },
+    {
+      "slug": "personal-finance",
+      "title": "Personal finance",
+      "description": "Budgeting, saving and money calculators from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(budget\\w*|saving\\w*|savings|money|personal finance|finance|financial|debt|salary|income|loan|mortgage|pension|invest\\w*|spending|vat|pay rise|hourly (rate|wage)|emergency fund|no spend|renovation (costs?|budget))\\b"},
+        "pages": {"title_regex": "\\b(budget|savings?|interest|loan|credit card|debt|vat|profit|break-even|discount|subscription|rent vs buy|emergency fund|smoking cost|salary|overtime|unit price|bill split|cost|costs|renovation)\\b",
+                  "template_suffixes": ["financial", "rentandbuy", "smokingcost", "houserenovationcalculator"]}
+      }
+    },
+    {
+      "slug": "unit-conversions",
+      "title": "Unit conversions",
+      "description": "Unit converters and conversion guides from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(conversions?|converter|weight conversion)\\b",
+                     "title_regex": "\\b(in miles|in km|in kilometres|to miles|to km|in metres|in feet|in cups|in grams|in ounces|in pounds|in stone|convert\\w*)\\b"},
+        "pages": {"title_regex": "\\b(converter|convert|to miles|to km|grams to cups|fraction to percentage|percentage change|percentage difference)\\b",
+                  "template_suffixes": ["grams-to-cups"]}
+      }
+    },
+    {
+      "slug": "printables",
+      "title": "Free printable resources",
+      "description": "Free printable planners, checklists, trackers, calendars and templates from The Dryden.",
+      "match": {
+        "articles": {"tag_regex": "\\b(printables?|template\\w*|planner|checklist|calendar|chart|tracker sheet|habit tracker\\w*|worksheet|packing list|to do list\\w*|grocery list|shopping list|timetable|schedule)\\b"},
+        "pages": {"title_regex": "\\b(printable|template|certificate|welcome pack)\\b"}
+      }
+    }
+  ]
+}

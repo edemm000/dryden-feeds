@@ -1,0 +1,19 @@
+# Optional: lets you configure the "Dryden RSS Feeds" app with Shopify CLI
+# (`shopify app deploy`). You can also enter the same settings by hand in the
+# Dev Dashboard (see README.md, step 2). Replace the two placeholders.
+
+client_id = "REPLACE_WITH_CLIENT_ID"
+name = "Dryden RSS Feeds"
+application_url = "https://edemm000.github.io/dryden-feeds"
+embedded = false
+
+[access_scopes]
+scopes = "read_content,read_files,read_metaobjects,read_online_store_pages"
+
+[app_proxy]
+url = "https://edemm000.github.io/dryden-feeds"
+prefix = "apps"
+subpath = "feeds"
+
+[webhooks]
+api_version = "2026-10"

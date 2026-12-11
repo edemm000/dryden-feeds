@@ -1,0 +1,80 @@
+name: Build RSS feeds
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"      # every 30 minutes
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Items per feed (leave empty to use feeds_config.json)"
+        required: false
+  repository_dispatch:
+    types: [content-published]   # optional instant rebuild (see README)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-feeds
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pillow==11.*
+
+      - name: Restore image-check cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: image-checks-${{ github.run_id }}
+          restore-keys: image-checks-
+
+      - name: Build feeds
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: |
+          LIMIT_ARG=""
+          if [ -n "${{ github.event.inputs.limit }}" ]; then LIMIT_ARG="--limit ${{ github.event.inputs.limit }}"; fi
+          python generator/build_feeds.py --out public $LIMIT_ARG
+
+      - name: Validate feeds (stops the deploy if any feed is invalid)
+        run: python generator/validate_feeds.py public
+
+      - name: Publish to gh-pages only if something changed
+        run: |
+          set -e
+          git config user.name "dryden-feeds-bot"
+          git config user.email "dryden-feeds-bot@users.noreply.github.com"
+          touch public/.nojekyll
+          if git ls-remote --exit-code origin gh-pages >/dev/null 2>&1; then
+            git fetch --depth 1 origin gh-pages
+            mkdir -p /tmp/old && git archive origin/gh-pages | tar -x -C /tmp/old
+            # Compare everything except the timestamp inside stats.json
+            if diff -rq --exclude=stats.json --exclude=validation.json /tmp/old public >/dev/null 2>&1; then
+              echo "No content changes - nothing to publish."; exit 0
+            fi
+          fi
+          cd public
+          git init -q -b gh-pages
+          git add -A
+          git commit -q -m "Feeds $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
+          echo "Published."
+
+      - name: Monthly keep-alive (GitHub pauses schedules after 60 idle days)
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(date -u +%d%H)" = "0100" ]; then
+            date -u > .github/keepalive && git add .github/keepalive
+            git commit -q -m "keep-alive" && git push -q || true
+          fi
