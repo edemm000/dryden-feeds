@@ -12,7 +12,7 @@ Standard library only (Python 3.10+). Typical use (GitHub Actions):
     SHOPIFY_CLIENT_ID=... SHOPIFY_CLIENT_SECRET=... \
         python generator/build_feeds.py --out public
 
-Other options (see README.md for setup):
+Other options (see README.md):
     --limit N              override the item limit for every feed
     --from-survey DIR      build from JSONL snapshots instead of the live API
     --no-image-check       skip HTTP checks of image URLs
