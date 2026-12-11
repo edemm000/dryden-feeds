@@ -554,7 +554,7 @@ def main() -> int:
         elif d.get("require_image", True):
             it.exclude_reason = "no image"
 
-    out_dir = Path(args.out) / "feeds"
+    out_dir = Path(args.out)  # the app proxy maps /apps/feeds/FILE to the site root
     out_dir.mkdir(parents=True, exist_ok=True)
     stats = {"generated_at": now.isoformat(timespec="seconds"), "api_calls": data["api_calls"],
              "content_scanned": {"articles": len(data["articles"]), "pages": len(data["pages"]),

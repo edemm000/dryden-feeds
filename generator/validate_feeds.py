@@ -88,7 +88,7 @@ def main() -> int:
     cfg = json.loads((Path(__file__).parent / "feeds_config.json").read_text())
     host = urllib.parse.urlparse(cfg["site"]["base_url"]).netloc
     report, failed = {}, False
-    for f in sorted((out_root / "feeds").glob("*.xml")):
+    for f in sorted(out_root.glob("*.xml")):
         e, w, n = check_feed(f, out_root, host)
         report[f.stem] = {"items": n, "errors": e, "warnings": w}
         failed |= bool(e)
