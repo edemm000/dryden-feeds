@@ -1,4 +1,21 @@
 {
+ "banded-squat": {
+  "cue": "Squat against the band and stand up fast, keeping tension at the top.",
+  "equipment": "Resistance band",
+  "intro": "Banded squat is a beginner-friendly strength exercise that works your quadriceps and glutes. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Banded squat",
+  "steps": [
+   "Stand on the middle of the band with feet shoulder-width and hold the ends at your shoulders.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
  "barbell-back-squat": {
   "cue": "Brace hard, sit down between your heels and drive the floor away.",
   "equipment": "Barbell",
@@ -13,6 +30,40 @@
    "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
    "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
    "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "barbell-front-squat": {
+  "cue": "Keep your elbows up and chest tall so the bar stays over your mid-foot.",
+  "equipment": "Barbell",
+  "intro": "Barbell front squat is an advanced strength exercise that works your quadriceps, with your glutes, abs and upper back helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps",
+  "name": "Barbell front squat",
+  "steps": [
+   "Rest the bar on the front of your shoulders with elbows high and fingertips under the bar.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "barbell-reverse-lunge": {
+  "cue": "Step back with control and keep your torso upright as you lower.",
+  "equipment": "Barbell",
+  "intro": "Barbell reverse lunge is an advanced strength exercise that works your glutes and quadriceps, with your hamstrings and abs helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Advanced",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Barbell reverse lunge",
+  "steps": [
+   "Set the bar on your upper back as for a squat and stand tall.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
   ],
   "v": "3"
  },
@@ -33,6 +84,74 @@
   ],
   "v": "3"
  },
+ "box-jump": {
+  "cue": "Swing your arms, jump and land softly on the whole foot in a quarter squat, then step down.",
+  "equipment": "Box or step",
+  "intro": "Box jump is an intermediate plyometric exercise that works your quadriceps and glutes, with your calves and hamstrings helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Box jump",
+  "steps": [
+   "Stand about a foot from a sturdy box, feet hip-width apart.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
+  ],
+  "v": "3"
+ },
+ "box-squat": {
+  "cue": "Sit back until you lightly touch the box, pause without relaxing, then drive up.",
+  "equipment": "Barbell, Box or step",
+  "intro": "Box squat is an intermediate strength exercise that works your glutes and quadriceps, with your hamstrings and lower back helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Box squat",
+  "steps": [
+   "Set a box or bench behind you at about knee height and the bar on your upper back.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "broad-jump": {
+  "cue": "Swing your arms back, then drive them forward and jump as far as you can, landing softly.",
+  "equipment": "Bodyweight",
+  "intro": "Broad jump is an intermediate plyometric exercise that works your glutes and quadriceps, with your hamstrings and calves helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Broad jump",
+  "steps": [
+   "Stand with feet hip-width apart and plenty of clear space in front of you.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
+  ],
+  "v": "3"
+ },
+ "bulgarian-split-squat": {
+  "cue": "Lower straight down until your front thigh is about parallel, keeping your front heel planted.",
+  "equipment": "Bench",
+  "intro": "Bulgarian split squat is an intermediate strength exercise that works your quadriceps and glutes, with your inner thighs (adductors) and hamstrings helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Bulgarian split squat",
+  "steps": [
+   "Stand a long stride in front of a bench and rest the top of your back foot on it.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
  "burpee": {
   "cue": "Drop your hands to the floor, jump your feet back to a plank, jump them in and leap up.",
   "equipment": "Bodyweight",
@@ -50,6 +169,23 @@
   ],
   "v": "3"
  },
+ "cossack-squat": {
+  "cue": "Shift onto one leg and sit deep while the other leg stays straight with toes pointing up.",
+  "equipment": "Bodyweight",
+  "intro": "Cossack squat is an intermediate strength exercise that works your inner thighs (adductors), quadriceps and glutes, with your hamstrings helping. Side-to-side movements strengthen your inner thighs and hips and improve mobility in directions most training ignores.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Inner thighs (adductors), Quadriceps, Glutes",
+  "name": "Cossack squat",
+  "steps": [
+   "Take a very wide stance with toes slightly turned out.",
+   "Keep the straight leg long with your foot flat on the floor.",
+   "Sit your hips back and down over the working leg, keeping your chest up.",
+   "Go as low as you can while your heel stays down.",
+   "Push off the bent leg to return to the middle."
+  ],
+  "v": "3"
+ },
  "crunch": {
   "cue": "Curl your shoulders off the floor by squeezing your abs, then lower slowly.",
   "equipment": "Bodyweight",
@@ -64,6 +200,142 @@
    "Curl your ribs towards your hips, lifting your shoulders.",
    "Pause and squeeze your abs at the top.",
    "Lower slowly with control."
+  ],
+  "v": "3"
+ },
+ "cup-squat-hold": {
+  "cue": "Sink into a deep squat, press your elbows against your knees and breathe.",
+  "equipment": "Bodyweight",
+  "intro": "Cup squat hold is a beginner-friendly mobility exercise that works your quadriceps and glutes, with your inner thighs (adductors) helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "STRETCHING & MOBILITY EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Cup squat hold",
+  "steps": [
+   "Stand with feet a little wider than shoulder-width and toes turned out.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "curtsy-lunge": {
+  "cue": "Step one leg behind and across, like a curtsy, then stand back up.",
+  "equipment": "Bodyweight",
+  "intro": "Curtsy lunge is an intermediate strength exercise that works your glutes and inner thighs (adductors), with your quadriceps and outer hips (abductors) helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Inner thighs (adductors)",
+  "name": "Curtsy lunge",
+  "steps": [
+   "Stand tall with feet hip-width apart and hands together at your chest.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "dumbbell-bulgarian-split-squat": {
+  "cue": "Drop your back knee straight down and drive up through your front foot.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Dumbbell Bulgarian split squat is an intermediate strength exercise that works your quadriceps and glutes, with your inner thighs (adductors) and forearms and grip helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Dumbbell Bulgarian split squat",
+  "steps": [
+   "Hold a dumbbell in each hand and rest your back foot on a bench behind you.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "dumbbell-lateral-lunge": {
+  "cue": "Step wide, sit into the hip and push back to the centre through your heel.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell lateral lunge is an intermediate strength exercise that works your inner thighs (adductors), glutes and quadriceps, with your hamstrings helping. Side-to-side movements strengthen your inner thighs and hips and improve mobility in directions most training ignores.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Inner thighs (adductors), Glutes, Quadriceps",
+  "name": "Dumbbell lateral lunge",
+  "steps": [
+   "Hold a dumbbell at your chest with both hands.",
+   "Keep the straight leg long with your foot flat on the floor.",
+   "Sit your hips back and down over the working leg, keeping your chest up.",
+   "Go as low as you can while your heel stays down.",
+   "Push off the bent leg to return to the middle."
+  ],
+  "v": "3"
+ },
+ "dumbbell-lunge": {
+  "cue": "Step forward, sink straight down and keep your front knee in line with your toes.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell lunge is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings and forearms and grip helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Dumbbell lunge",
+  "steps": [
+   "Hold a dumbbell in each hand by your sides and stand tall.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "dumbbell-romanian-deadlift": {
+  "cue": "Hinge at the hips and keep the dumbbells close to your legs as they lower.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell Romanian deadlift is a beginner-friendly strength exercise that works your hamstrings and glutes, with your lower back and forearms and grip helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Dumbbell Romanian deadlift",
+  "steps": [
+   "Hold a dumbbell in each hand in front of your thighs with knees slightly bent.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "dumbbell-squat": {
+  "cue": "Keep the weights hanging straight down and your chest proud as you squat.",
+  "equipment": "Dumbbells",
+  "intro": "Dumbbell squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings and forearms and grip helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Dumbbell squat",
+  "steps": [
+   "Hold a dumbbell in each hand by your sides with arms long.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "dumbbell-step-up": {
+  "cue": "Push through the top foot only and lower back down slowly.",
+  "equipment": "Dumbbells, Box or step",
+  "intro": "Dumbbell step-up is an intermediate strength exercise that works your quadriceps and glutes, with your hamstrings and forearms and grip helping. Step-ups build single-leg strength and power for stairs, hiking and running, with less stress on the knees than jumping.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Dumbbell step-up",
+  "steps": [
+   "Hold a dumbbell in each hand and face a box at knee height.",
+   "Lean slightly forward over the top leg.",
+   "Drive through the heel of the top foot to stand up tall on the box.",
+   "Avoid pushing off with the bottom foot: let the top leg do the work.",
+   "Lower back down slowly with control."
   ],
   "v": "3"
  },
@@ -118,6 +390,74 @@
   ],
   "v": "3"
  },
+ "goblet-squat": {
+  "cue": "Sit tall between your knees and let your elbows brush the inside of your knees at the bottom.",
+  "equipment": "Dumbbells",
+  "intro": "Goblet squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your abs and inner thighs (adductors) helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Goblet squat",
+  "steps": [
+   "Hold one dumbbell vertically against your chest with both hands cupping the top end.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "hack-squat": {
+  "cue": "Go as deep as you can control, then press through your mid-foot.",
+  "equipment": "Gym machine",
+  "intro": "Hack squat is an intermediate strength exercise that works your quadriceps, with your glutes helping. Machine and isolation leg exercises let you train your quads hard with a fixed path, which is great for beginners and for adding volume safely.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps",
+  "name": "Hack squat",
+  "steps": [
+   "Stand on the platform with your back flat against the pad and shoulders under the pads.",
+   "Set the machine so the joint you are moving lines up with its pivot point.",
+   "Move through a smooth, full range of motion without bouncing.",
+   "Pause briefly at the hardest point of each rep.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "high-foot-leg-press": {
+  "cue": "Push through your heels and feel your glutes and hamstrings doing more of the work.",
+  "equipment": "Gym machine",
+  "intro": "High-foot leg press is a beginner-friendly strength exercise that works your glutes and hamstrings, with your quadriceps helping. Machine and isolation leg exercises let you train your quads hard with a fixed path, which is great for beginners and for adding volume safely.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes, Hamstrings",
+  "name": "High-foot leg press",
+  "steps": [
+   "Sit in the leg press and place your feet high on the platform, hip-width apart.",
+   "Set the machine so the joint you are moving lines up with its pivot point.",
+   "Move through a smooth, full range of motion without bouncing.",
+   "Pause briefly at the hardest point of each rep.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "jump-squat": {
+  "cue": "Squat to about parallel, then jump as high as you can and land softly into the next rep.",
+  "equipment": "Bodyweight",
+  "intro": "Jump squat is an intermediate plyometric exercise that works your quadriceps and glutes, with your calves helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Jump squat",
+  "steps": [
+   "Stand with feet shoulder-width apart, arms ready to swing.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
+  ],
+  "v": "3"
+ },
  "jumping-jacks": {
   "cue": "Jump your feet out as your arms go overhead, then jump back in.",
   "equipment": "Bodyweight",
@@ -132,6 +472,159 @@
    "Keep your core braced and your movements controlled.",
    "Build the speed or intensity once your form is solid.",
    "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "jumping-lunge": {
+  "cue": "Jump up, switch legs in the air and land softly in a lunge on the other side.",
+  "equipment": "Bodyweight",
+  "intro": "Jumping lunge is an advanced plyometric exercise that works your quadriceps and glutes, with your calves and hamstrings helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Jumping lunge",
+  "steps": [
+   "Start in a split stance with both knees bent.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "kettlebell-goblet-squat": {
+  "cue": "Push your knees out over your toes as you sit between your heels.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell goblet squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your abs and inner thighs (adductors) helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Kettlebell goblet squat",
+  "steps": [
+   "Hold the kettlebell by the horns at chest height, elbows tucked down.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "kettlebell-romanian-deadlift": {
+  "cue": "Send your hips back and keep the bell close to your legs.",
+  "equipment": "Kettlebell",
+  "intro": "Kettlebell Romanian deadlift is a beginner-friendly strength exercise that works your hamstrings and glutes, with your lower back helping. Hip hinges build the hamstrings, glutes and lower back, the muscles that protect your back when you bend and lift.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings, Glutes",
+  "name": "Kettlebell Romanian deadlift",
+  "steps": [
+   "Hold one kettlebell with both hands in front of your thighs.",
+   "Keep a soft bend in your knees and a long, neutral spine.",
+   "Push your hips back as if closing a car door with your bum.",
+   "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
+   "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "lateral-lunge": {
+  "cue": "Step out wide, sit back into that hip and keep the other leg straight.",
+  "equipment": "Bodyweight",
+  "intro": "Lateral lunge is a beginner-friendly strength exercise that works your inner thighs (adductors) and glutes, with your quadriceps helping. Side-to-side movements strengthen your inner thighs and hips and improve mobility in directions most training ignores.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Inner thighs (adductors), Glutes",
+  "name": "Lateral lunge",
+  "steps": [
+   "Stand with feet together and hands clasped at your chest.",
+   "Keep the straight leg long with your foot flat on the floor.",
+   "Sit your hips back and down over the working leg, keeping your chest up.",
+   "Go as low as you can while your heel stays down.",
+   "Push off the bent leg to return to the middle."
+  ],
+  "v": "3"
+ },
+ "lateral-step-up": {
+  "cue": "Drive up through the top foot and tap the other foot on the box before lowering.",
+  "equipment": "Box or step",
+  "intro": "Lateral step-up is an intermediate strength exercise that works your glutes and quadriceps, with your outer hips (abductors) helping. Step-ups build single-leg strength and power for stairs, hiking and running, with less stress on the knees than jumping.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Lateral step-up",
+  "steps": [
+   "Stand side-on to a box with the near foot on top.",
+   "Lean slightly forward over the top leg.",
+   "Drive through the heel of the top foot to stand up tall on the box.",
+   "Avoid pushing off with the bottom foot: let the top leg do the work.",
+   "Lower back down slowly with control."
+  ],
+  "v": "3"
+ },
+ "leg-extension": {
+  "cue": "Straighten your legs fully, squeeze your quads for a second and lower slowly.",
+  "equipment": "Gym machine",
+  "intro": "Leg extension is a beginner-friendly strength exercise that works your quadriceps. Machine and isolation leg exercises let you train your quads hard with a fixed path, which is great for beginners and for adding volume safely.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps",
+  "name": "Leg extension",
+  "steps": [
+   "Sit with the pad on your lower shins and line your knees up with the machine\u2019s pivot.",
+   "Set the machine so the joint you are moving lines up with its pivot point.",
+   "Move through a smooth, full range of motion without bouncing.",
+   "Pause briefly at the hardest point of each rep.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "leg-press": {
+  "cue": "Lower until your hips start to tuck, then press through your whole foot without locking your knees.",
+  "equipment": "Gym machine",
+  "intro": "Leg press is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings and inner thighs (adductors) helping. Machine and isolation leg exercises let you train your quads hard with a fixed path, which is great for beginners and for adding volume safely.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Leg press",
+  "steps": [
+   "Sit with your back flat on the pad and feet hip-width in the middle of the platform.",
+   "Set the machine so the joint you are moving lines up with its pivot point.",
+   "Move through a smooth, full range of motion without bouncing.",
+   "Pause briefly at the hardest point of each rep.",
+   "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "pause-squat": {
+  "cue": "Hold the bottom position for two full seconds while staying tight, then stand up.",
+  "equipment": "Barbell",
+  "intro": "Pause squat is an advanced strength exercise that works your quadriceps and glutes, with your abs helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Pause squat",
+  "steps": [
+   "Set up exactly as for a back squat with a slightly lighter weight.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "pistol-squat": {
+  "cue": "Sit down on the standing leg as low as you can, keeping your heel down, and stand back up.",
+  "equipment": "Bodyweight",
+  "intro": "Pistol squat is an advanced strength exercise that works your quadriceps and glutes, with your abs and hip flexors helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Pistol squat",
+  "steps": [
+   "Stand on one leg and hold the other leg straight out in front of you.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  },
@@ -152,6 +645,23 @@
   ],
   "v": "3"
  },
+ "reverse-lunge": {
+  "cue": "Step back, lower your back knee towards the floor, then drive through your front heel to stand.",
+  "equipment": "Bodyweight",
+  "intro": "Reverse lunge is a beginner-friendly strength exercise that works your glutes and quadriceps, with your hamstrings helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "GLUTES EXERCISE",
+  "level": "Beginner",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Reverse lunge",
+  "steps": [
+   "Stand tall with feet hip-width apart and arms by your sides.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
  "romanian-deadlift": {
   "cue": "Push your hips back, slide the bar down your thighs until you feel a hamstring stretch, then stand tall.",
   "equipment": "Barbell",
@@ -166,6 +676,176 @@
    "Push your hips back as if closing a car door with your bum.",
    "Lower until you feel a strong stretch in your hamstrings, usually around mid-shin.",
    "Drive your hips forward to stand tall and squeeze your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "sit-to-stand": {
+  "cue": "Lightly touch the chair with your bum, then stand back up without using your hands.",
+  "equipment": "Chair or step",
+  "intro": "Sit-to-stand is a beginner-friendly strength exercise that works your quadriceps and glutes. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Sit-to-stand",
+  "steps": [
+   "Stand in front of a sturdy chair with feet hip-width apart.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "skater-squat": {
+  "cue": "Lower until your back knee lightly touches the floor, then drive up through the standing leg.",
+  "equipment": "Bodyweight",
+  "intro": "Skater squat is an advanced strength exercise that works your quadriceps and glutes, with your abs helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Skater squat",
+  "steps": [
+   "Stand on one leg with the other knee bent so the foot is behind you.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "smith-machine-squat": {
+  "cue": "Control the way down and press through your whole foot.",
+  "equipment": "Smith machine",
+  "intro": "Smith machine squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Smith machine squat",
+  "steps": [
+   "Set the bar on your upper back and place your feet slightly in front of the bar.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "split-squat": {
+  "cue": "Stay in the stance and lower straight down until your back knee nearly touches the floor.",
+  "equipment": "Bodyweight",
+  "intro": "Split squat is a beginner-friendly strength exercise that works your quadriceps and glutes, with your inner thighs (adductors) helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Split squat",
+  "steps": [
+   "Take a long split stance with your back heel lifted.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "step-up": {
+  "cue": "Put your whole foot on the box and drive through that heel to stand tall on top.",
+  "equipment": "Box or step",
+  "intro": "Step-up is a beginner-friendly strength exercise that works your quadriceps and glutes, with your hamstrings and calves helping. Step-ups build single-leg strength and power for stairs, hiking and running, with less stress on the knees than jumping.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Step-up",
+  "steps": [
+   "Stand facing a sturdy box or step at about knee height.",
+   "Lean slightly forward over the top leg.",
+   "Drive through the heel of the top foot to stand up tall on the box.",
+   "Avoid pushing off with the bottom foot: let the top leg do the work.",
+   "Lower back down slowly with control."
+  ],
+  "v": "3"
+ },
+ "sumo-squat": {
+  "cue": "Push your knees out in line with your toes as you lower straight down.",
+  "equipment": "Dumbbells",
+  "intro": "Sumo squat is a beginner-friendly strength exercise that works your inner thighs (adductors) and glutes, with your quadriceps helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Inner thighs (adductors), Glutes",
+  "name": "Sumo squat",
+  "steps": [
+   "Take a wide stance with toes turned out and hold one dumbbell between your legs.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
+  ],
+  "v": "3"
+ },
+ "tuck-jump": {
+  "cue": "Jump straight up and pull your knees towards your chest, then land quietly.",
+  "equipment": "Bodyweight",
+  "intro": "Tuck jump is an advanced plyometric exercise that works your quadriceps and hip flexors, with your calves and abs helping. Jumps train power and speed, making you more athletic and helping build strong tendons and bones.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Hip flexors",
+  "name": "Tuck jump",
+  "steps": [
+   "Stand tall with feet hip-width apart and arms at your sides.",
+   "Load by dropping into a quarter or half squat and swinging your arms back.",
+   "Explode up by driving through your feet and swinging your arms forward.",
+   "Land softly on the balls of your feet and sink into your hips and knees.",
+   "Reset your stance before the next rep, or rebound if the exercise calls for it."
+  ],
+  "v": "3"
+ },
+ "walking-lunge": {
+  "cue": "Lunge forward, then bring the back foot through into the next lunge without stopping.",
+  "equipment": "Dumbbells",
+  "intro": "Walking lunge is an intermediate strength exercise that works your quadriceps and glutes, with your hamstrings and calves helping. Lunges train one leg at a time, which builds balance and fixes strength differences between your left and right sides.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Walking lunge",
+  "steps": [
+   "Hold dumbbells by your sides with a long clear space in front of you.",
+   "Keep your torso tall and your weight mostly over your front foot.",
+   "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
+   "Keep your front knee tracking in line with your middle toes.",
+   "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "wall-sit": {
+  "cue": "Slide down until your thighs are as close to parallel as you can hold, then breathe steadily.",
+  "equipment": "Bodyweight",
+  "intro": "Wall sit is a beginner-friendly strength exercise that works your quadriceps, with your glutes and inner thighs (adductors) helping. Holding a position builds strength and endurance in a safe, simple way, without any equipment.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps",
+  "name": "Wall sit",
+  "steps": [
+   "Lean your back flat against a wall and walk your feet out about two feet.",
+   "Get into position and check your alignment.",
+   "Brace your stomach and keep breathing steadily.",
+   "Hold for the target time.",
+   "Come out of the position slowly and with control."
+  ],
+  "v": "3"
+ },
+ "zercher-squat": {
+  "cue": "Stay upright and keep the bar tight to your body throughout.",
+  "equipment": "Barbell",
+  "intro": "Zercher squat is an advanced strength exercise that works your quadriceps and glutes, with your upper back, abs and biceps helping. Squats build strong legs and glutes and carry straight over to everyday life, from standing up out of a chair to lifting shopping off the floor.",
+  "kicker": "LEGS EXERCISE",
+  "level": "Advanced",
+  "muscles": "Quadriceps, Glutes",
+  "name": "Zercher squat",
+  "steps": [
+   "Cradle the bar in the crook of your elbows, hands clasped in front of your chest.",
+   "Brace your stomach as if someone is about to poke you in the belly, and keep your chest proud.",
+   "Push your hips back and bend your knees at the same time, letting your knees travel out over your toes.",
+   "Lower until your thighs are at least parallel to the floor, or as deep as you can keep a neutral back.",
+   "Drive through your whole foot to stand up, squeezing your glutes at the top."
   ],
   "v": "3"
  }
