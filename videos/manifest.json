@@ -1,4 +1,38 @@
 {
+ "ab-wheel-rollout": {
+  "cue": "Roll forward as far as you can without your back arching, then pull back.",
+  "equipment": "Ab wheel",
+  "intro": "Ab wheel rollout is an advanced strength exercise that works your abs, with your lats and shoulders (delts) helping. These core exercises train your abs to stop your lower back from arching, which builds real-world core strength and protects your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Advanced",
+  "muscles": "Abs",
+  "name": "Ab wheel rollout",
+  "steps": [
+   "Kneel holding an ab wheel under your shoulders.",
+   "Brace your stomach and press your lower back towards the floor or keep it neutral.",
+   "Move your arms and legs slowly while your trunk stays still.",
+   "Only go as far as you can without your back arching.",
+   "Return to the start under control."
+  ],
+  "v": "3"
+ },
+ "air-bike-sprint": {
+  "cue": "Push and pull with your arms while you drive the pedals hard.",
+  "equipment": "Exercise bike",
+  "intro": "Air bike sprint is an intermediate cardio exercise that works your quadriceps and shoulders (delts), with your hamstrings and glutes helping. Cardio machines build fitness with low impact on your joints and let you control the intensity precisely.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Quadriceps, Shoulders (delts)",
+  "name": "Air bike sprint",
+  "steps": [
+   "Sit on the air bike with hands on the moving handles.",
+   "Start easy for a few minutes to warm up.",
+   "Keep good posture and smooth, even movement.",
+   "Increase the pace or resistance for your main work.",
+   "Finish with a few minutes of easy movement to cool down."
+  ],
+  "v": "3"
+ },
  "arnold-press": {
   "cue": "Rotate your palms forward as you press up, then reverse on the way down.",
   "equipment": "Dumbbells, Bench",
@@ -47,6 +81,23 @@
    "Pull your shoulders down and back before you bend your arms.",
    "Drive your elbows down towards your ribs to pull your chest to the bar.",
    "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
+ "back-extension": {
+  "cue": "Lower your upper body, then lift until it lines up with your legs.",
+  "equipment": "Bench",
+  "intro": "Back extension is a beginner-friendly strength exercise that works your lower back and glutes, with your hamstrings helping. Back extensions strengthen the muscles along your spine and your glutes, which supports good posture and a healthy lower back.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lower back, Glutes",
+  "name": "Back extension",
+  "steps": [
+   "Set the hip pad of a 45-degree bench just below your hips.",
+   "Keep your neck in line with your spine.",
+   "Lift by squeezing your glutes and lower back together.",
+   "Stop when your body is in a straight line: don\u2019t over-arch.",
+   "Lower slowly."
   ],
   "v": "3"
  },
@@ -152,6 +203,23 @@
   ],
   "v": "3"
  },
+ "band-pallof-press": {
+  "cue": "Press out and hold without letting your body twist.",
+  "equipment": "Resistance band",
+  "intro": "Band Pallof press is a beginner-friendly strength exercise that works your obliques and abs. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Obliques, Abs",
+  "name": "Band Pallof press",
+  "steps": [
+   "Anchor a band at chest height and stand side-on to it.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
+  ],
+  "v": "3"
+ },
  "band-pull-apart": {
   "cue": "Pull the band apart until it touches your chest, then return slowly.",
   "equipment": "Resistance band",
@@ -217,6 +285,23 @@
    "Bend only at the elbow to lower the weight.",
    "Extend your arms fully and squeeze the triceps.",
    "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
+ "band-woodchop": {
+  "cue": "Chop diagonally across your body and control the return.",
+  "equipment": "Resistance band",
+  "intro": "Band woodchop is a beginner-friendly strength exercise that works your obliques and abs. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Obliques, Abs",
+  "name": "Band woodchop",
+  "steps": [
+   "Anchor a band high and hold it with both hands.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
   ],
   "v": "3"
  },
@@ -509,6 +594,40 @@
   ],
   "v": "3"
  },
+ "battle-rope-slams": {
+  "cue": "Lift both arms overhead and slam the ropes down hard.",
+  "equipment": "Battle ropes",
+  "intro": "Battle rope slams are an intermediate cardio exercise that works your shoulders (delts) and abs, with your lats helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts), Abs",
+  "name": "Battle rope slams",
+  "steps": [
+   "Hold the rope ends in a quarter squat.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
+ "battle-rope-waves": {
+  "cue": "Whip your arms up and down fast to make continuous waves.",
+  "equipment": "Battle ropes",
+  "intro": "Battle rope waves are an intermediate cardio exercise that works your shoulders (delts), with your abs and forearms and grip helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Shoulders (delts)",
+  "name": "Battle rope waves",
+  "steps": [
+   "Hold one end of the rope in each hand in a quarter squat.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "bear-plank-hold": {
   "cue": "Keep your back flat and hold.",
   "equipment": "Bodyweight",
@@ -574,6 +693,23 @@
    "Curl your ribs towards your hips, lifting your shoulders.",
    "Pause and squeeze your abs at the top.",
    "Lower slowly with control."
+  ],
+  "v": "3"
+ },
+ "bird-dog": {
+  "cue": "Reach one arm forward and the opposite leg back, pause and switch.",
+  "equipment": "Bodyweight",
+  "intro": "Bird dog is a beginner-friendly strength exercise that works your abs, lower back and glutes, with your shoulders (delts) helping. These core exercises train your abs to stop your lower back from arching, which builds real-world core strength and protects your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs, Lower back, Glutes",
+  "name": "Bird dog",
+  "steps": [
+   "Kneel on all fours with hands under shoulders and knees under hips.",
+   "Brace your stomach and press your lower back towards the floor or keep it neutral.",
+   "Move your arms and legs slowly while your trunk stays still.",
+   "Only go as far as you can without your back arching.",
+   "Return to the start under control."
   ],
   "v": "3"
  },
@@ -696,6 +832,23 @@
   ],
   "v": "3"
  },
+ "butt-kicks": {
+  "cue": "Jog on the spot kicking your heels up to your glutes.",
+  "equipment": "Bodyweight",
+  "intro": "Butt kicks are a beginner-friendly cardio exercise that works your hamstrings, with your calves helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hamstrings",
+  "name": "Butt kicks",
+  "steps": [
+   "Stand tall ready to jog.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "cable-chest-fly": {
   "cue": "Bring the handles together in front of your chest like a hug.",
   "equipment": "Cable machine",
@@ -795,6 +948,40 @@
    "Bend only at the elbow to lower the weight.",
    "Extend your arms fully and squeeze the triceps.",
    "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
+ "cable-woodchop": {
+  "cue": "Pull diagonally down across your body, rotating from your hips and torso.",
+  "equipment": "Cable machine",
+  "intro": "Cable woodchop is an intermediate strength exercise that works your obliques and abs, with your shoulders (delts) helping. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Obliques, Abs",
+  "name": "Cable woodchop",
+  "steps": [
+   "Set a pulley high, stand side-on and hold the handle with both hands.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
+  ],
+  "v": "3"
+ },
+ "captains-chair-knee-raise": {
+  "cue": "Lift your knees to chest height and lower slowly.",
+  "equipment": "Gym machine",
+  "intro": "Captain\u2019s chair knee raise is a beginner-friendly strength exercise that works your abs, with your hip flexors helping. Leg raises work the lower part of the abs and the hip flexors, building control through your pelvis.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Captain\u2019s chair knee raise",
+  "steps": [
+   "Rest your forearms on the pads with your back against the backrest.",
+   "Brace your stomach and press your lower back towards the floor or keep your body still.",
+   "Lift your legs under control.",
+   "Curl your pelvis up slightly at the top to finish with your abs.",
+   "Lower slowly without letting your back arch."
   ],
   "v": "3"
  },
@@ -968,6 +1155,23 @@
   ],
   "v": "3"
  },
+ "cross-body-mountain-climbers": {
+  "cue": "Drive each knee towards the opposite elbow.",
+  "equipment": "Bodyweight",
+  "intro": "Cross-body mountain climbers are an intermediate cardio exercise that works your obliques and abs, with your hip flexors and shoulders (delts) helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Obliques, Abs",
+  "name": "Cross-body mountain climbers",
+  "steps": [
+   "Start in a high plank.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "crunch": {
   "cue": "Curl your shoulders off the floor by squeezing your abs, then lower slowly.",
   "equipment": "Bodyweight",
@@ -1016,6 +1220,23 @@
    "Lower your back knee straight down towards the floor until both knees are bent to about 90 degrees.",
    "Keep your front knee tracking in line with your middle toes.",
    "Push through your front heel to come back up, then complete all reps or alternate legs."
+  ],
+  "v": "3"
+ },
+ "dead-bug": {
+  "cue": "Lower one arm and the opposite leg towards the floor while your back stays flat, then switch.",
+  "equipment": "Bodyweight",
+  "intro": "Dead bug is a beginner-friendly strength exercise that works your abs, with your hip flexors helping. These core exercises train your abs to stop your lower back from arching, which builds real-world core strength and protects your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Dead bug",
+  "steps": [
+   "Lie on your back with arms up and knees bent at 90 degrees.",
+   "Brace your stomach and press your lower back towards the floor or keep it neutral.",
+   "Move your arms and legs slowly while your trunk stays still.",
+   "Only go as far as you can without your back arching.",
+   "Return to the start under control."
   ],
   "v": "3"
  },
@@ -1101,6 +1322,23 @@
    "Move the working leg slowly from the hip.",
    "Squeeze your glute hard at the top for a second.",
    "Return slowly without letting your knee rest."
+  ],
+  "v": "3"
+ },
+ "double-unders": {
+  "cue": "Jump a little higher and spin the rope twice under your feet in one jump.",
+  "equipment": "Skipping rope",
+  "intro": "Double-unders are an advanced cardio exercise that works your calves, with your shoulders (delts) and forearms and grip helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Advanced",
+  "muscles": "Calves",
+  "name": "Double-unders",
+  "steps": [
+   "Start skipping with a steady rhythm.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -1308,6 +1546,23 @@
   ],
   "v": "3"
  },
+ "dumbbell-pullover": {
+  "cue": "Lower the weight back behind your head with slightly bent arms, then pull it back over.",
+  "equipment": "Dumbbells, Bench",
+  "intro": "Dumbbell pullover is an intermediate strength exercise that works your lats and chest (pecs), with your triceps helping. Pullovers work the lats and chest together through a big stretch and open up your upper body.",
+  "kicker": "BACK EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Lats, Chest (pecs)",
+  "name": "Dumbbell pullover",
+  "steps": [
+   "Lie across or along a bench holding one dumbbell above your chest with both hands.",
+   "Keep a slight bend in your elbows throughout.",
+   "Lower the weight back behind your head until you feel a stretch in your lats.",
+   "Pull it back over your chest using your lats.",
+   "Keep your ribs down so your lower back doesn\u2019t arch."
+  ],
+  "v": "3"
+ },
  "dumbbell-romanian-deadlift": {
   "cue": "Hinge at the hips and keep the dumbbells close to your legs as they lower.",
   "equipment": "Dumbbells",
@@ -1475,6 +1730,23 @@
    "Move the working leg slowly from the hip.",
    "Squeeze your glute hard at the top for a second.",
    "Return slowly without letting your knee rest."
+  ],
+  "v": "3"
+ },
+ "flutter-kicks": {
+  "cue": "Kick your legs up and down in small, fast movements.",
+  "equipment": "Bodyweight",
+  "intro": "Flutter kicks are a beginner-friendly strength exercise that works your abs, with your hip flexors helping. Leg raises work the lower part of the abs and the hip flexors, building control through your pelvis.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Flutter kicks",
+  "steps": [
+   "Lie on your back with legs straight and lifted a few inches.",
+   "Brace your stomach and press your lower back towards the floor or keep your body still.",
+   "Lift your legs under control.",
+   "Curl your pelvis up slightly at the top to finish with your abs.",
+   "Lower slowly without letting your back arch."
   ],
   "v": "3"
  },
@@ -1648,6 +1920,57 @@
   ],
   "v": "3"
  },
+ "hanging-knee-raise": {
+  "cue": "Pull your knees up towards your chest and tilt your pelvis up.",
+  "equipment": "Pull-up bar",
+  "intro": "Hanging knee raise is an intermediate strength exercise that works your abs, with your hip flexors and forearms and grip helping. Leg raises work the lower part of the abs and the hip flexors, building control through your pelvis.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Hanging knee raise",
+  "steps": [
+   "Hang from a pull-up bar.",
+   "Brace your stomach and press your lower back towards the floor or keep your body still.",
+   "Lift your legs under control.",
+   "Curl your pelvis up slightly at the top to finish with your abs.",
+   "Lower slowly without letting your back arch."
+  ],
+  "v": "3"
+ },
+ "hanging-leg-raise": {
+  "cue": "Raise your legs towards the bar without swinging, then lower slowly.",
+  "equipment": "Pull-up bar",
+  "intro": "Hanging leg raise is an advanced strength exercise that works your abs, with your hip flexors and forearms and grip helping. Leg raises work the lower part of the abs and the hip flexors, building control through your pelvis.",
+  "kicker": "CORE EXERCISE",
+  "level": "Advanced",
+  "muscles": "Abs",
+  "name": "Hanging leg raise",
+  "steps": [
+   "Hang from a pull-up bar with arms straight.",
+   "Brace your stomach and press your lower back towards the floor or keep your body still.",
+   "Lift your legs under control.",
+   "Curl your pelvis up slightly at the top to finish with your abs.",
+   "Lower slowly without letting your back arch."
+  ],
+  "v": "3"
+ },
+ "heel-taps": {
+  "cue": "Reach side to side to tap your heels.",
+  "equipment": "Bodyweight",
+  "intro": "Heel taps are a beginner-friendly strength exercise that works your obliques, with your abs helping. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Obliques",
+  "name": "Heel taps",
+  "steps": [
+   "Lie on your back with knees bent and shoulders lifted.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
+  ],
+  "v": "3"
+ },
  "high-foot-leg-press": {
   "cue": "Push through your heels and feel your glutes and hamstrings doing more of the work.",
   "equipment": "Gym machine",
@@ -1662,6 +1985,23 @@
    "Move through a smooth, full range of motion without bouncing.",
    "Pause briefly at the hardest point of each rep.",
    "Lower slowly for two to three seconds."
+  ],
+  "v": "3"
+ },
+ "high-knees": {
+  "cue": "Run on the spot driving your knees up to hip height.",
+  "equipment": "Bodyweight",
+  "intro": "High knees are a beginner-friendly cardio exercise that works your hip flexors and quadriceps, with your calves and abs helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Hip flexors, Quadriceps",
+  "name": "High knees",
+  "steps": [
+   "Stand tall with your arms bent.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -1713,6 +2053,23 @@
    "Move only from the hip, slowly and with control.",
    "Pause at the end of the movement and squeeze.",
    "Return slowly to the start."
+  ],
+  "v": "3"
+ },
+ "hollow-body-hold": {
+  "cue": "Press your lower back into the floor and lift your arms and legs a few inches.",
+  "equipment": "Bodyweight",
+  "intro": "Hollow body hold is an intermediate strength exercise that works your abs, with your hip flexors helping. These core exercises train your abs to stop your lower back from arching, which builds real-world core strength and protects your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Hollow body hold",
+  "steps": [
+   "Lie on your back with arms overhead.",
+   "Brace your stomach and press your lower back towards the floor or keep it neutral.",
+   "Move your arms and legs slowly while your trunk stays still.",
+   "Only go as far as you can without your back arching.",
+   "Return to the start under control."
   ],
   "v": "3"
  },
@@ -1818,6 +2175,23 @@
   ],
   "v": "3"
  },
+ "jackknife": {
+  "cue": "Fold up in the middle so your hands meet your feet.",
+  "equipment": "Bodyweight",
+  "intro": "Jackknife is an intermediate strength exercise that works your abs, with your hip flexors helping. Crunches and sit-ups strengthen the six-pack muscles that flex your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Jackknife",
+  "steps": [
+   "Lie flat with arms overhead.",
+   "Press your lower back gently into the floor.",
+   "Curl your ribs towards your hips, lifting your shoulders.",
+   "Pause and squeeze your abs at the top.",
+   "Lower slowly with control."
+  ],
+  "v": "3"
+ },
  "jm-press": {
   "cue": "Lower the bar towards your chin by bending your elbows forward, then press up.",
   "equipment": "Barbell, Bench",
@@ -1832,6 +2206,23 @@
    "Bend only at the elbow to lower the weight.",
    "Extend your arms fully and squeeze the triceps.",
    "Return slowly to the stretched position."
+  ],
+  "v": "3"
+ },
+ "jump-rope": {
+  "cue": "Turn the rope from your wrists and hop just high enough to clear it.",
+  "equipment": "Skipping rope",
+  "intro": "Jump rope is a beginner-friendly cardio exercise that works your calves, with your shoulders (delts) and forearms and grip helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves",
+  "name": "Jump rope",
+  "steps": [
+   "Hold the handles at hip height with the rope behind your heels.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -2039,6 +2430,23 @@
   ],
   "v": "3"
  },
+ "landmine-rotation": {
+  "cue": "Rotate the bar down to one hip, then across to the other.",
+  "equipment": "Landmine",
+  "intro": "Landmine rotation is an intermediate strength exercise that works your obliques and abs, with your shoulders (delts) helping. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Obliques, Abs",
+  "name": "Landmine rotation",
+  "steps": [
+   "Hold the end of a landmine bar with straight arms above your head.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
+  ],
+  "v": "3"
+ },
  "lat-pulldown": {
   "cue": "Pull the bar to your upper chest by driving your elbows down, then let it rise slowly.",
   "equipment": "Gym machine",
@@ -2158,6 +2566,23 @@
   ],
   "v": "3"
  },
+ "lying-leg-raise": {
+  "cue": "Lift your legs to vertical, then lower slowly without letting your back arch.",
+  "equipment": "Bodyweight",
+  "intro": "Lying leg raise is an intermediate strength exercise that works your abs, with your hip flexors helping. Leg raises work the lower part of the abs and the hip flexors, building control through your pelvis.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Lying leg raise",
+  "steps": [
+   "Lie on your back with legs straight and hands under your hips.",
+   "Brace your stomach and press your lower back towards the floor or keep your body still.",
+   "Lift your legs under control.",
+   "Curl your pelvis up slightly at the top to finish with your abs.",
+   "Lower slowly without letting your back arch."
+  ],
+  "v": "3"
+ },
  "machine-calf-raise": {
   "cue": "Drive up onto your toes and control the stretch at the bottom.",
   "equipment": "Gym machine",
@@ -2243,6 +2668,23 @@
   ],
   "v": "3"
  },
+ "mountain-climbers": {
+  "cue": "Drive your knees towards your chest one at a time as fast as you can.",
+  "equipment": "Bodyweight",
+  "intro": "Mountain climbers are a beginner-friendly cardio exercise that works your abs and hip flexors, with your shoulders (delts) and quadriceps helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs, Hip flexors",
+  "name": "Mountain climbers",
+  "steps": [
+   "Start in a high plank.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "negative-pull-up": {
   "cue": "Lower yourself as slowly as you can, aiming for five seconds.",
   "equipment": "Pull-up bar",
@@ -2257,6 +2699,23 @@
    "Pull your shoulders down and back before you bend your arms.",
    "Drive your elbows down towards your ribs to pull your chest to the bar.",
    "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
+ "no-jump-burpee": {
+  "cue": "Step back to a plank one foot at a time, step back in and stand up.",
+  "equipment": "Bodyweight",
+  "intro": "No-jump burpee is a beginner-friendly cardio exercise that works your quadriceps and chest (pecs), with your abs helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps, Chest (pecs)",
+  "name": "No-jump burpee",
+  "steps": [
+   "Stand tall with plenty of space in front of you.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -2308,6 +2767,23 @@
    "Pull your shoulders down and back.",
    "Walk or push with short, steady steps.",
    "Set the weight down safely with a straight back."
+  ],
+  "v": "3"
+ },
+ "pallof-press": {
+  "cue": "Press straight out and resist the pull to the side, then bring it back.",
+  "equipment": "Cable machine",
+  "intro": "Pallof press is a beginner-friendly strength exercise that works your obliques and abs. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Obliques, Abs",
+  "name": "Pallof press",
+  "steps": [
+   "Stand side-on to a cable at chest height and hold the handle at your sternum.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
   ],
   "v": "3"
  },
@@ -2719,6 +3195,40 @@
   ],
   "v": "3"
  },
+ "rowing-machine": {
+  "cue": "Push with your legs, lean back slightly, then pull the handle to your ribs. Reverse the order to return.",
+  "equipment": "Rowing machine",
+  "intro": "Rowing machine is a beginner-friendly cardio exercise that works your lats and quadriceps, with your hamstrings, biceps and glutes helping. Cardio machines build fitness with low impact on your joints and let you control the intensity precisely.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lats, Quadriceps",
+  "name": "Rowing machine",
+  "steps": [
+   "Strap your feet in and grip the handle with straight arms, knees bent.",
+   "Start easy for a few minutes to warm up.",
+   "Keep good posture and smooth, even movement.",
+   "Increase the pace or resistance for your main work.",
+   "Finish with a few minutes of easy movement to cool down."
+  ],
+  "v": "3"
+ },
+ "russian-twist": {
+  "cue": "Rotate your shoulders to tap the floor beside each hip.",
+  "equipment": "Bodyweight",
+  "intro": "Russian twist is a beginner-friendly strength exercise that works your obliques and abs. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Obliques, Abs",
+  "name": "Russian twist",
+  "steps": [
+   "Sit with knees bent, lean back slightly and lift your feet if you can.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
+  ],
+  "v": "3"
+ },
  "scapular-pull-up": {
   "cue": "Without bending your elbows, pull your shoulders down and back to lift slightly.",
   "equipment": "Pull-up bar",
@@ -2733,6 +3243,23 @@
    "Pull your shoulders down and back before you bend your arms.",
    "Drive your elbows down towards your ribs to pull your chest to the bar.",
    "Lower yourself all the way back down under control."
+  ],
+  "v": "3"
+ },
+ "scissor-kicks": {
+  "cue": "Cross your legs over each other, switching quickly.",
+  "equipment": "Bodyweight",
+  "intro": "Scissor kicks are a beginner-friendly strength exercise that works your abs, with your hip flexors and inner thighs (adductors) helping. Leg raises work the lower part of the abs and the hip flexors, building control through your pelvis.",
+  "kicker": "CORE EXERCISE",
+  "level": "Beginner",
+  "muscles": "Abs",
+  "name": "Scissor kicks",
+  "steps": [
+   "Lie on your back with legs lifted and hands under your hips.",
+   "Brace your stomach and press your lower back towards the floor or keep your body still.",
+   "Lift your legs under control.",
+   "Curl your pelvis up slightly at the top to finish with your abs.",
+   "Lower slowly without letting your back arch."
   ],
   "v": "3"
  },
@@ -2991,6 +3518,23 @@
   ],
   "v": "3"
  },
+ "skaters": {
+  "cue": "Leap sideways onto the other foot and swing the free leg behind you.",
+  "equipment": "Bodyweight",
+  "intro": "Skaters are an intermediate cardio exercise that works your glutes and quadriceps, with your outer hips (abductors) and calves helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Glutes, Quadriceps",
+  "name": "Skaters",
+  "steps": [
+   "Stand on one leg with a slight bend in your knee.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
+  ],
+  "v": "3"
+ },
  "skull-crusher": {
   "cue": "Bend your elbows to lower the bar towards your forehead, then extend.",
   "equipment": "EZ bar, Bench",
@@ -3127,6 +3671,40 @@
   ],
   "v": "3"
  },
+ "stability-ball-pike": {
+  "cue": "Lift your hips high so the ball rolls to your toes.",
+  "equipment": "Stability ball",
+  "intro": "Stability ball pike is an advanced strength exercise that works your abs, with your shoulders (delts) and hip flexors helping. These core exercises train your abs to stop your lower back from arching, which builds real-world core strength and protects your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Advanced",
+  "muscles": "Abs",
+  "name": "Stability ball pike",
+  "steps": [
+   "Start in a high plank with your shins on a stability ball.",
+   "Brace your stomach and press your lower back towards the floor or keep it neutral.",
+   "Move your arms and legs slowly while your trunk stays still.",
+   "Only go as far as you can without your back arching.",
+   "Return to the start under control."
+  ],
+  "v": "3"
+ },
+ "stability-ball-rollout": {
+  "cue": "Roll the ball forward until your body is long, then pull it back.",
+  "equipment": "Stability ball",
+  "intro": "Stability ball rollout is an intermediate strength exercise that works your abs, with your shoulders (delts) helping. These core exercises train your abs to stop your lower back from arching, which builds real-world core strength and protects your spine.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Abs",
+  "name": "Stability ball rollout",
+  "steps": [
+   "Kneel with your forearms on a stability ball.",
+   "Brace your stomach and press your lower back towards the floor or keep it neutral.",
+   "Move your arms and legs slowly while your trunk stays still.",
+   "Only go as far as you can without your back arching.",
+   "Return to the start under control."
+  ],
+  "v": "3"
+ },
  "standing-calf-raise": {
   "cue": "Rise as high as you can, pause, then lower your heels below the step.",
   "equipment": "Bodyweight",
@@ -3158,6 +3736,40 @@
    "Press the weight straight up in a line over your mid-foot.",
    "Finish with your arms straight and biceps by your ears.",
    "Lower under control back to shoulder height."
+  ],
+  "v": "3"
+ },
+ "stationary-bike": {
+  "cue": "Pedal smoothly at a steady pace, keeping your upper body relaxed.",
+  "equipment": "Exercise bike",
+  "intro": "Stationary bike is a beginner-friendly cardio exercise that works your quadriceps, with your hamstrings, glutes and calves helping. Cardio machines build fitness with low impact on your joints and let you control the intensity precisely.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Quadriceps",
+  "name": "Stationary bike",
+  "steps": [
+   "Set the seat so your knee is slightly bent at the bottom of each pedal stroke.",
+   "Start easy for a few minutes to warm up.",
+   "Keep good posture and smooth, even movement.",
+   "Increase the pace or resistance for your main work.",
+   "Finish with a few minutes of easy movement to cool down."
+  ],
+  "v": "3"
+ },
+ "step-jack": {
+  "cue": "Step one foot out as your arms rise overhead, then return and switch sides.",
+  "equipment": "Bodyweight",
+  "intro": "Step jack is a beginner-friendly cardio exercise that works your calves and shoulders (delts), with your glutes helping. Conditioning exercises raise your heart rate, burn calories and build fitness you can feel in everyday life.",
+  "kicker": "CARDIO & CONDITIONING EXERCISE",
+  "level": "Beginner",
+  "muscles": "Calves, Shoulders (delts)",
+  "name": "Step jack",
+  "steps": [
+   "Stand tall with arms by your sides.",
+   "Start at a steady pace to warm up.",
+   "Keep your core braced and your movements controlled.",
+   "Build the speed or intensity once your form is solid.",
+   "Keep going for the work interval, then rest."
   ],
   "v": "3"
  },
@@ -3263,6 +3875,23 @@
   ],
   "v": "3"
  },
+ "superman": {
+  "cue": "Lift your chest, arms and legs off the floor together, pause and lower.",
+  "equipment": "Bodyweight",
+  "intro": "Superman is a beginner-friendly strength exercise that works your lower back and glutes, with your upper back helping. Back extensions strengthen the muscles along your spine and your glutes, which supports good posture and a healthy lower back.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lower back, Glutes",
+  "name": "Superman",
+  "steps": [
+   "Lie face down with arms stretched overhead.",
+   "Keep your neck in line with your spine.",
+   "Lift by squeezing your glutes and lower back together.",
+   "Stop when your body is in a straight line: don\u2019t over-arch.",
+   "Lower slowly."
+  ],
+  "v": "3"
+ },
  "suspension-trainer-row": {
   "cue": "Pull your chest to your hands keeping a straight body.",
   "equipment": "Suspension trainer",
@@ -3294,6 +3923,23 @@
    "Open your arms in a wide arc until you feel a stretch across your chest.",
    "Squeeze your chest to bring your hands back together.",
    "Pause and squeeze before the next rep."
+  ],
+  "v": "3"
+ },
+ "swimmers": {
+  "cue": "Flutter opposite arms and legs quickly while keeping your chest up.",
+  "equipment": "Bodyweight",
+  "intro": "Swimmers are a beginner-friendly strength exercise that works your lower back and upper back, with your glutes helping. Back extensions strengthen the muscles along your spine and your glutes, which supports good posture and a healthy lower back.",
+  "kicker": "BACK EXERCISE",
+  "level": "Beginner",
+  "muscles": "Lower back, Upper back",
+  "name": "Swimmers",
+  "steps": [
+   "Lie face down with arms and legs extended and slightly lifted.",
+   "Keep your neck in line with your spine.",
+   "Lift by squeezing your glutes and lower back together.",
+   "Stop when your body is in a straight line: don\u2019t over-arch.",
+   "Lower slowly."
   ],
   "v": "3"
  },
@@ -3501,6 +4147,23 @@
   ],
   "v": "3"
  },
+ "weighted-russian-twist": {
+  "cue": "Turn your whole upper body from side to side.",
+  "equipment": "Medicine ball",
+  "intro": "Weighted Russian twist is an intermediate strength exercise that works your obliques and abs. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Intermediate",
+  "muscles": "Obliques, Abs",
+  "name": "Weighted Russian twist",
+  "steps": [
+   "Sit leaning back holding a medicine ball at your chest.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
+  ],
+  "v": "3"
+ },
  "wide-push-up": {
   "cue": "Lower until your chest is level with your hands.",
   "equipment": "Bodyweight",
@@ -3515,6 +4178,23 @@
    "Lower your chest towards the floor with your elbows at about 45 degrees.",
    "Go down until your chest is just above the floor.",
    "Push the floor away to return to the top."
+  ],
+  "v": "3"
+ },
+ "windshield-wipers": {
+  "cue": "Lower your legs to one side and back up, then to the other side.",
+  "equipment": "Bodyweight",
+  "intro": "Windshield wipers are an advanced strength exercise that works your obliques and abs, with your hip flexors helping. Rotation and anti-rotation exercises strengthen the obliques and teach your core to control twisting forces, important for sport and back health.",
+  "kicker": "CORE EXERCISE",
+  "level": "Advanced",
+  "muscles": "Obliques, Abs",
+  "name": "Windshield wipers",
+  "steps": [
+   "Lie on your back with arms out and legs straight up.",
+   "Brace your stomach before you start.",
+   "Move from your upper back and hips together, or resist movement if it is an anti-rotation exercise.",
+   "Control the movement in both directions.",
+   "Keep your hips and pelvis stable unless the exercise says to turn them."
   ],
   "v": "3"
  },
