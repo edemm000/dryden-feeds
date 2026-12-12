@@ -28,7 +28,8 @@
       "seed_feeds": [
         "all",
         "blog"
-      ]
+      ],
+      "epoch": "2026-12-12-roundrobin"
     }
   },
   "exclude": {

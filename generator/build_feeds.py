@@ -673,8 +673,11 @@ def main() -> int:
         eligible_by_feed[feed["slug"]] = el
     all_eligible = {i.guid: i for el in eligible_by_feed.values() for i in el}
     if drip.get("per_day"):
+        if state is not None and state.get("epoch") != drip.get("epoch"):
+            state = None    # config asked for a fresh start
         if state is None:   # first run: what Pinterest already saw keeps its real date
-            state = {"started": now.isoformat(timespec="seconds"), "released": {}, "last_release_day": ""}
+            state = {"started": now.isoformat(timespec="seconds"), "released": {}, "last_release_day": "",
+                     "epoch": drip.get("epoch")}
             for slug in drip.get("seed_feeds", list(eligible_by_feed)):
                 for i in eligible_by_feed.get(slug, [])[: drip.get("seed_per_feed", 50)]:
                     state["released"][i.guid] = i.date.isoformat(timespec="seconds")
@@ -686,8 +689,16 @@ def main() -> int:
         today = now.date().isoformat()
         done_today = state.get("last_release_count", 0) if state.get("last_release_day") == today else 0
         if done_today < drip["per_day"]:
-            todo = sorted((i for g, i in all_eligible.items() if g not in rel),
-                          key=lambda i: (i.date, i.guid), reverse=True)[: drip["per_day"] - done_today]
+            # Take turns across the feeds (newest first within each) so every
+            # feed gets some new items each day.
+            queues = [[i for i in eligible_by_feed[f["slug"]] if i.guid not in rel] for f in cfg["feeds"]]
+            todo, picked, want = [], set(), drip["per_day"] - done_today
+            while len(todo) < want and any(queues):
+                for q in queues:
+                    while q and q[0].guid in picked:
+                        q.pop(0)
+                    if q and len(todo) < want:
+                        i = q.pop(0); picked.add(i.guid); todo.append(i)
             for n, i in enumerate(todo):
                 rel[i.guid] = (now - dt.timedelta(seconds=n)).replace(microsecond=0).isoformat()
             state["last_release_day"] = today
