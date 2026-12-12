@@ -684,13 +684,14 @@ def main() -> int:
             if g not in rel and i.date >= started:
                 rel[g] = i.date.isoformat(timespec="seconds")
         today = now.date().isoformat()
-        if state.get("last_release_day") != today:
+        done_today = state.get("last_release_count", 0) if state.get("last_release_day") == today else 0
+        if done_today < drip["per_day"]:
             todo = sorted((i for g, i in all_eligible.items() if g not in rel),
-                          key=lambda i: (i.date, i.guid), reverse=True)[: drip["per_day"]]
+                          key=lambda i: (i.date, i.guid), reverse=True)[: drip["per_day"] - done_today]
             for n, i in enumerate(todo):
                 rel[i.guid] = (now - dt.timedelta(seconds=n)).replace(microsecond=0).isoformat()
             state["last_release_day"] = today
-            state["last_release_count"] = len(todo)
+            state["last_release_count"] = done_today + len(todo)
         for g, i in all_eligible.items():
             if g in rel:
                 i.feed_date = parse_date(rel[g])

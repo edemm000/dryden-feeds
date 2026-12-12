@@ -22,8 +22,8 @@
     "hashtags": true,
     "max_hashtags": 5,
     "drip": {
-      "per_day": 100,
-      "window": 300,
+      "per_day": 200,
+      "window": 400,
       "seed_per_feed": 50,
       "seed_feeds": [
         "all",
