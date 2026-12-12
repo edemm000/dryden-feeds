@@ -1,6 +1,6 @@
 {
   "all": {
-    "items": 151,
+    "items": 251,
     "errors": [],
     "warnings": []
   },
@@ -20,7 +20,7 @@
     "warnings": []
   },
   "nutrition": {
-    "items": 38,
+    "items": 138,
     "errors": [],
     "warnings": []
   },
