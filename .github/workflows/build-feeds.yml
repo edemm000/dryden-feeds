@@ -11,6 +11,9 @@ on:
       limit:
         description: "Items per feed (leave empty to use feeds_config.json)"
         required: false
+      chain:
+        description: "Internal: started by the previous run"
+        required: false
   repository_dispatch:
     types: [content-published]   # optional instant rebuild (see README)
 
@@ -92,4 +95,31 @@ jobs:
           if [ "$(date -u +%d%H)" = "0100" ]; then
             date -u > .github/keepalive && git add .github/keepalive
             git commit -q -m "keep-alive" && git push -q || true
+          fi
+
+  # GitHub's own timer often skips scheduled runs, so each run starts the next
+  # one about 30 minutes later. The timer above stays as a backup. If another
+  # run is already waiting or running, no new one is started (one chain only).
+  next:
+    needs: build
+    if: always() && github.event.inputs.limit == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      actions: write
+    steps:
+      - name: Wait about 30 minutes
+        run: sleep 1680
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          others=$(gh run list -R "$REPO" -w build-feeds.yml -L 20 --json databaseId,status \
+            -q '[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != "completed")] | length')
+          if [ "$others" = "0" ]; then
+            gh workflow run build-feeds.yml -R "$REPO" --ref main -f chain=yes
+            echo "Next run started."
+          else
+            echo "Another run is already queued or running ($others) - not starting a new one."
           fi
