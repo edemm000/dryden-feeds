@@ -1,61 +1,61 @@
 {
   "all": {
-    "items": 6188,
-    "errors": [],
-    "warnings": []
-  },
-  "blog": {
-    "items": 2521,
-    "errors": [],
-    "warnings": []
-  },
-  "calculators": {
     "items": 151,
     "errors": [],
     "warnings": []
   },
+  "blog": {
+    "items": 99,
+    "errors": [],
+    "warnings": []
+  },
+  "calculators": {
+    "items": 0,
+    "errors": [],
+    "warnings": []
+  },
   "fitness": {
-    "items": 2490,
+    "items": 114,
     "errors": [],
     "warnings": []
   },
   "nutrition": {
-    "items": 995,
+    "items": 38,
     "errors": [],
     "warnings": []
   },
   "personal-finance": {
-    "items": 61,
+    "items": 0,
     "errors": [],
     "warnings": []
   },
   "printables": {
-    "items": 51,
+    "items": 0,
     "errors": [],
     "warnings": []
   },
   "recipes": {
-    "items": 1438,
+    "items": 0,
     "errors": [],
     "warnings": []
   },
   "running": {
-    "items": 202,
+    "items": 37,
     "errors": [],
     "warnings": []
   },
   "tools": {
-    "items": 81,
+    "items": 15,
     "errors": [],
     "warnings": []
   },
   "unit-conversions": {
-    "items": 68,
+    "items": 26,
     "errors": [],
     "warnings": []
   },
   "workouts": {
-    "items": 222,
+    "items": 1,
     "errors": [],
     "warnings": []
   }
