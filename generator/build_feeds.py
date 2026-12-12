@@ -268,7 +268,7 @@ def parse_date(s: str | None) -> dt.datetime | None:
 
 
 class Item:
-    __slots__ = ("guid", "kind", "url", "title", "description", "feed_description", "date", "image",
+    __slots__ = ("guid", "kind", "url", "title", "description", "feed_description", "feed_date", "date", "image",
                  "tags", "handle", "suffix", "mo_type", "exclude_reason")
 
     def __init__(self, **kw):
@@ -555,7 +555,7 @@ def render_feed(feed: dict, items: list[Item], cfg: dict) -> str:
     site = cfg["site"]
     self_url = f"{site['feed_base_url'].rstrip('/')}/{feed['slug']}.xml"
     title = f"{site['name']} – {feed['title']}"
-    last = max((i.date for i in items), default=None)
+    last = max((getattr(i, "feed_date", None) or i.date for i in items), default=None)
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
            'xmlns:media="http://search.yahoo.com/mrss/">',
@@ -579,7 +579,7 @@ def render_feed(feed: dict, items: list[Item], cfg: dict) -> str:
         out.append(f"<title>{x(it.title)}</title>")
         out.append(f"<link>{x(it.url)}</link>")
         out.append(f"<description>{x(getattr(it, 'feed_description', None) or it.description)}</description>")
-        out.append(f"<pubDate>{rfc822(it.date)}</pubDate>")
+        out.append(f"<pubDate>{rfc822(getattr(it, 'feed_date', None) or it.date)}</pubDate>")
         out.append(f'<guid isPermaLink="false">{x(it.guid)}</guid>')
         for t in it.tags[:5]:
             out.append(f"<category>{x(t)}</category>")
@@ -654,14 +654,62 @@ def main() -> int:
                 st = style_for(it.kind, it.title, it.tags, it.suffix or "", it.mo_type or "", it.handle)
                 it.feed_description = with_hashtags(it.description, hashtags_for(it, st, d.get("max_hashtags", 5)))
 
-    in_any_feed: list[Item] = []
+    # Drip release: Pinterest only picks up items newer than the last ones it
+    # has seen, so each day a fresh batch of older content is "released" with
+    # that day's date. Brand-new content is released at once with its real date.
+    drip = d.get("drip") or {}
+    state = None
+    if drip.get("per_day"):
+        state_name = "drip-state.json"
+        prev = Path(args.reuse) / state_name if args.reuse else None
+        if prev and prev.exists():
+            state = json.loads(prev.read_text())
+        elif (out_dir / state_name).exists():
+            state = json.loads((out_dir / state_name).read_text())
+    eligible_by_feed = {}
+    for feed in cfg["feeds"]:
+        el = [i for i in items if matches(i, feed["match"]) and not i.exclude_reason]
+        el.sort(key=lambda i: (i.date, i.guid), reverse=True)
+        eligible_by_feed[feed["slug"]] = el
+    all_eligible = {i.guid: i for el in eligible_by_feed.values() for i in el}
+    if drip.get("per_day"):
+        if state is None:   # first run: what Pinterest already saw keeps its real date
+            state = {"started": now.isoformat(timespec="seconds"), "released": {}, "last_release_day": ""}
+            for slug in drip.get("seed_feeds", list(eligible_by_feed)):
+                for i in eligible_by_feed.get(slug, [])[: drip.get("seed_per_feed", 50)]:
+                    state["released"][i.guid] = i.date.isoformat(timespec="seconds")
+        rel = state["released"]
+        started = parse_date(state["started"])
+        for g, i in all_eligible.items():          # new content goes out straight away
+            if g not in rel and i.date >= started:
+                rel[g] = i.date.isoformat(timespec="seconds")
+        today = now.date().isoformat()
+        if state.get("last_release_day") != today:
+            todo = sorted((i for g, i in all_eligible.items() if g not in rel),
+                          key=lambda i: (i.date, i.guid), reverse=True)[: drip["per_day"]]
+            for n, i in enumerate(todo):
+                rel[i.guid] = (now - dt.timedelta(seconds=n)).replace(microsecond=0).isoformat()
+            state["last_release_day"] = today
+            state["last_release_count"] = len(todo)
+        for g, i in all_eligible.items():
+            if g in rel:
+                i.feed_date = parse_date(rel[g])
+        state["remaining"] = sum(1 for g in all_eligible if g not in rel)
+        (out_dir / "drip-state.json").write_text(json.dumps(state, sort_keys=True))
+        stats["drip"] = {k: state.get(k) for k in ("started", "last_release_day", "last_release_count", "remaining")}
+        stats["drip"]["released"] = len(rel)
+
+    in_any_feed: list[Item] = list(all_eligible.values())   # Pin images for everything, ready for release
     for feed in cfg["feeds"]:
         limit = args.limit if args.limit is not None else feed.get("limit", d["limit"])
-        topical = [i for i in items if matches(i, feed["match"])]
-        eligible = [i for i in topical if not i.exclude_reason]
-        eligible.sort(key=lambda i: (i.date, i.guid), reverse=True)
-        chosen = eligible[:limit] if limit else eligible
-        in_any_feed += chosen
+        eligible = eligible_by_feed[feed["slug"]]
+        if state is not None:
+            pool = [i for i in eligible if i.guid in state["released"]]
+            pool.sort(key=lambda i: (i.feed_date, i.guid), reverse=True)
+            limit = limit or drip.get("window", 300)
+            chosen = pool[:limit]
+        else:
+            chosen = eligible[:limit] if limit else eligible
         xml = render_feed(feed, chosen, cfg)
         path = out_dir / f"{feed['slug']}.xml"
         if not path.exists() or path.read_text() != xml:   # write only on change
