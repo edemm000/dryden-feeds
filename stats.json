@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:01:42+00:00",
+  "generated_at": "2026-12-12T21:36:54+00:00",
   "api_calls": 78,
   "content_scanned": {
     "articles": 2529,
@@ -131,8 +131,8 @@
   },
   "pin_images": {
     "generated": 6002,
-    "drawn_this_run": 0,
-    "reused": 6002,
+    "drawn_this_run": 1,
+    "reused": 6001,
     "real_photos": 186
   }
 }
