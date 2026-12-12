@@ -29,7 +29,9 @@
         "all",
         "blog"
       ],
-      "epoch": "2026-12-12-roundrobin"
+      "epoch": "2026-12-12-roundrobin",
+      "guid_suffix": "p2",
+      "link_params": "utm_source=pinterest&utm_medium=rss"
     }
   },
   "exclude": {

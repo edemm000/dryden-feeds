@@ -268,7 +268,7 @@ def parse_date(s: str | None) -> dt.datetime | None:
 
 
 class Item:
-    __slots__ = ("guid", "kind", "url", "title", "description", "feed_description", "feed_date", "date", "image",
+    __slots__ = ("guid", "kind", "url", "title", "description", "feed_description", "feed_date", "feed_guid", "feed_link", "date", "image",
                  "tags", "handle", "suffix", "mo_type", "exclude_reason")
 
     def __init__(self, **kw):
@@ -577,10 +577,10 @@ def render_feed(feed: dict, items: list[Item], cfg: dict) -> str:
         img = it.image
         out.append("<item>")
         out.append(f"<title>{x(it.title)}</title>")
-        out.append(f"<link>{x(it.url)}</link>")
+        out.append(f"<link>{x(getattr(it, 'feed_link', None) or it.url)}</link>")
         out.append(f"<description>{x(getattr(it, 'feed_description', None) or it.description)}</description>")
         out.append(f"<pubDate>{rfc822(getattr(it, 'feed_date', None) or it.date)}</pubDate>")
-        out.append(f'<guid isPermaLink="false">{x(it.guid)}</guid>')
+        out.append(f'<guid isPermaLink="false">{x(getattr(it, "feed_guid", None) or it.guid)}</guid>')
         for t in it.tags[:5]:
             out.append(f"<category>{x(t)}</category>")
         attrs = f'url="{x(img["url"])}" medium="image" type="{x(img["type"])}"'
@@ -703,9 +703,20 @@ def main() -> int:
                 rel[i.guid] = (now - dt.timedelta(seconds=n)).replace(microsecond=0).isoformat()
             state["last_release_day"] = today
             state["last_release_count"] = done_today + len(todo)
+        # Pinterest remembers every item ID it has processed, including the ones
+        # it saw (but never pinned) when the feeds briefly held everything, so
+        # items released from now on get a fresh ID and a tagged link. The few
+        # items Pinterest already pinned keep their old ID, so none are pinned twice.
+        sfx = drip.get("guid_suffix", "")
+        utm = drip.get("link_params", "")
         for g, i in all_eligible.items():
             if g in rel:
                 i.feed_date = parse_date(rel[g])
+                if i.feed_date != i.date.replace(microsecond=0):   # re-dated by the drip, not original
+                    if sfx:
+                        i.feed_guid = f"{g}-{sfx}"
+                    if utm:
+                        i.feed_link = i.url + ("&" if "?" in i.url else "?") + utm
         state["remaining"] = sum(1 for g in all_eligible if g not in rel)
         (out_dir / "drip-state.json").write_text(json.dumps(state, sort_keys=True))
         stats["drip"] = {k: state.get(k) for k in ("started", "last_release_day", "last_release_count", "remaining")}
