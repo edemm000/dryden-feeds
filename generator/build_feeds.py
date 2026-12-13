@@ -727,7 +727,10 @@ def main() -> int:
         limit = args.limit if args.limit is not None else feed.get("limit", d["limit"])
         eligible = eligible_by_feed[feed["slug"]]
         if state is not None:
-            pool = [i for i in eligible if i.guid in state["released"]]
+            # Leave out the items Pinterest already pinned before the drip started
+            # (they keep their original date), so reconnecting a feed can't repin them.
+            pool = [i for i in eligible if i.guid in state["released"]
+                    and (i.feed_date != i.date.replace(microsecond=0) or i.date >= started)]
             pool.sort(key=lambda i: (i.feed_date, i.guid), reverse=True)
             limit = limit or drip.get("window", 300)
             chosen = pool[:limit]
