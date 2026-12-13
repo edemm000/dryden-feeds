@@ -30,7 +30,7 @@
         "blog"
       ],
       "epoch": "2026-12-12-roundrobin",
-      "guid_suffix": "p2",
+      "guid_suffix": "p3",
       "link_params": "utm_source=pinterest&utm_medium=rss"
     }
   },
@@ -387,6 +387,22 @@
         "pages": {
           "title_regex": "\\b(printable|template|certificate|welcome pack)\\b"
         }
+      }
+    },
+    {
+      "slug": "pinterest",
+      "title": "Pinterest",
+      "description": "Articles, calculators, tools, recipes, workouts and printables from The Dryden.",
+      "match": {
+        "articles": {
+          "all": true
+        },
+        "pages": {
+          "all": true
+        },
+        "metaobjects": [
+          "*"
+        ]
       }
     }
   ]
