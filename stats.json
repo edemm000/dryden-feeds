@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:02:59+00:00",
+  "generated_at": "2026-12-13T10:14:27+00:00",
   "api_calls": 78,
   "content_scanned": {
     "articles": 2529,
@@ -25,20 +25,20 @@
     "blog": {
       "url": "https://thedryden.com/apps/feeds/blog.xml",
       "eligible": 2521,
-      "in_feed": 188,
+      "in_feed": 138,
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 2335,
-      "content_hash": "af74a84ed5f355e0"
+      "content_hash": "a0b209f2ac8d7011"
     },
     "fitness": {
       "url": "https://thedryden.com/apps/feeds/fitness.xml",
       "eligible": 2490,
-      "in_feed": 268,
+      "in_feed": 218,
       "limit": 400,
       "with_real_photo": 11,
       "using_generated_pin": 2479,
-      "content_hash": "6c4ca564853bbfc6"
+      "content_hash": "45f6e9733816abaa"
     },
     "calculators": {
       "url": "https://thedryden.com/apps/feeds/calculators.xml",
@@ -70,11 +70,11 @@
     "nutrition": {
       "url": "https://thedryden.com/apps/feeds/nutrition.xml",
       "eligible": 995,
-      "in_feed": 92,
+      "in_feed": 91,
       "limit": 400,
       "with_real_photo": 2,
       "using_generated_pin": 993,
-      "content_hash": "43056717bc8bf497"
+      "content_hash": "2fad16ab8be99e9d"
     },
     "workouts": {
       "url": "https://thedryden.com/apps/feeds/workouts.xml",
@@ -88,11 +88,11 @@
     "running": {
       "url": "https://thedryden.com/apps/feeds/running.xml",
       "eligible": 202,
-      "in_feed": 111,
+      "in_feed": 98,
       "limit": 400,
       "with_real_photo": 1,
       "using_generated_pin": 201,
-      "content_hash": "838daed397e177e1"
+      "content_hash": "a78b7273714b5242"
     },
     "personal-finance": {
       "url": "https://thedryden.com/apps/feeds/personal-finance.xml",
@@ -106,11 +106,11 @@
     "unit-conversions": {
       "url": "https://thedryden.com/apps/feeds/unit-conversions.xml",
       "eligible": 68,
-      "in_feed": 52,
+      "in_feed": 33,
       "limit": 400,
       "with_real_photo": 31,
       "using_generated_pin": 37,
-      "content_hash": "f7fcd091011e889c"
+      "content_hash": "7030d75ed3bfd7ba"
     },
     "printables": {
       "url": "https://thedryden.com/apps/feeds/printables.xml",

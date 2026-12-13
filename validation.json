@@ -5,7 +5,7 @@
     "warnings": []
   },
   "blog": {
-    "items": 188,
+    "items": 138,
     "errors": [],
     "warnings": []
   },
@@ -15,12 +15,12 @@
     "warnings": []
   },
   "fitness": {
-    "items": 268,
+    "items": 218,
     "errors": [],
     "warnings": []
   },
   "nutrition": {
-    "items": 92,
+    "items": 91,
     "errors": [],
     "warnings": []
   },
@@ -40,7 +40,7 @@
     "warnings": []
   },
   "running": {
-    "items": 111,
+    "items": 98,
     "errors": [],
     "warnings": []
   },
@@ -50,7 +50,7 @@
     "warnings": []
   },
   "unit-conversions": {
-    "items": 52,
+    "items": 33,
     "errors": [],
     "warnings": []
   },
