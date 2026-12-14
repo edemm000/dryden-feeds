@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/pinterest.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Mon, 14 Dec 2026 18:02:40 GMT</lastBuildDate>
-<pubDate>Mon, 14 Dec 2026 18:02:40 GMT</pubDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:08:09 GMT</lastBuildDate>
+<pubDate>Mon, 14 Dec 2026 19:08:09 GMT</pubDate>
+<item>
+<title>AI Meal Scanner</title>
+<link>https://thedryden.com/pages/ai-meal-scanner</link>
+<description>Free AI calorie counter. Take a photo of your meal to estimate calories, protein, carbs and fat, adjust portions and track your day. No sign-up, no subscription.
+
+#MealIdeas #FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 14 Dec 2026 19:08:09 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137108062243</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137108062243.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>AI Meal Scanner</media:title>
+<media:description type="plain">AI Meal Scanner</media:description>
+</media:content>
+</item>
 <item>
 <title>Gym Machine Identifier</title>
 <link>https://thedryden.com/pages/gym-machine-identifier</link>
@@ -5593,19 +5606,6 @@
 <media:content url="https://thedryden.com/apps/feeds/pins/thedryden-smoothie-186789462051.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
 <media:title>Kefir Oat Breakfast Smoothie Recipe: 399 kcal, 17g Protein</media:title>
 <media:description type="plain">Kefir Oat Breakfast Smoothie Recipe: 399 kcal, 17g Protein</media:description>
-</media:content>
-</item>
-<item>
-<title>Calories in Baking powder: 53 kcal per 100g</title>
-<link>https://thedryden.com/pages/calories-in-baking-powder?utm_source=pinterest&amp;utm_medium=rss</link>
-<description>Calories in Baking powder: 53 kcal per 100g
-
-#Calories #BakingTips #Nutrition #HealthyEating #TheDryden</description>
-<pubDate>Sat, 12 Dec 2026 23:59:41 GMT</pubDate>
-<guid isPermaLink="false">thedryden-page-136903327779-p3</guid>
-<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136903327779.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
-<media:title>Calories in Baking powder: 53 kcal per 100g</media:title>
-<media:description type="plain">Calories in Baking powder: 53 kcal per 100g</media:description>
 </media:content>
 </item>
 </channel>
