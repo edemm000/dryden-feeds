@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/fitness.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Mon, 14 Dec 2026 00:19:35 GMT</lastBuildDate>
-<pubDate>Mon, 14 Dec 2026 00:19:35 GMT</pubDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:02:40 GMT</lastBuildDate>
+<pubDate>Mon, 14 Dec 2026 18:02:40 GMT</pubDate>
+<item>
+<title>Gym Machine Identifier</title>
+<link>https://thedryden.com/pages/gym-machine-identifier</link>
+<description>Free AI gym machine identifier. Take a photo of any gym machine to see its name, the muscles it works and step-by-step instructions. No sign-up.
+
+#GymLife #FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 14 Dec 2026 18:02:40 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137107111971</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137107111971.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Gym Machine Identifier</media:title>
+<media:description type="plain">Gym Machine Identifier</media:description>
+</media:content>
+</item>
 <item>
 <title>Why Has My Lift Stalled? How to Investigate a Strength Plateau</title>
 <link>https://thedryden.com/blogs/blog/why-has-my-lift-stalled?utm_source=pinterest&amp;utm_medium=rss</link>
