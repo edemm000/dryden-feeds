@@ -8,8 +8,34 @@
 <atom:link href="https://thedryden.com/apps/feeds/tools.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Tue, 15 Dec 2026 00:12:05 GMT</lastBuildDate>
-<pubDate>Tue, 15 Dec 2026 00:12:05 GMT</pubDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:25:51 GMT</lastBuildDate>
+<pubDate>Tue, 15 Dec 2026 08:25:51 GMT</pubDate>
+<item>
+<title>AI Form Checker</title>
+<link>https://thedryden.com/pages/ai-form-checker</link>
+<description>Free AI form checker. Film one set with your phone to get a form score, key frames with joint angles, faults to fix, coaching cues and drills. Any exercise.
+
+#FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Tue, 15 Dec 2026 08:25:51 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137111830563</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137111830563.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>AI Form Checker</media:title>
+<media:description type="plain">AI Form Checker</media:description>
+</media:content>
+</item>
+<item>
+<title>Weekly Muscle Map</title>
+<link>https://thedryden.com/pages/weekly-muscle-map</link>
+<description>Free AI muscle map. Type or screenshot your workouts to see which muscles you trained this week, your sets per muscle group and the gaps to fill. No sign-up.
+
+#FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Tue, 15 Dec 2026 08:25:51 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137111535651</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137111535651.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Weekly Muscle Map</media:title>
+<media:description type="plain">Weekly Muscle Map</media:description>
+</media:content>
+</item>
 <item>
 <title>Workout Generator</title>
 <link>https://thedryden.com/pages/workout-generator?utm_source=pinterest&amp;utm_medium=rss</link>
