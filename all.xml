@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/all.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Tue, 15 Dec 2026 08:25:51 GMT</lastBuildDate>
-<pubDate>Tue, 15 Dec 2026 08:25:51 GMT</pubDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:24:48 GMT</lastBuildDate>
+<pubDate>Tue, 15 Dec 2026 09:24:48 GMT</pubDate>
+<item>
+<title>AI HYROX Race Analyser</title>
+<link>https://thedryden.com/pages/ai-hyrox-race-analyser</link>
+<description>Upload your HYROX results screenshot and see where you lost time against racers at your level. Get a coach&apos;s review, split targets for your next race and a 6-week plan. Free.
+
+#HYROX #FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Tue, 15 Dec 2026 09:24:48 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137117171747</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137117171747.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>AI HYROX Race Analyser</media:title>
+<media:description type="plain">AI HYROX Race Analyser</media:description>
+</media:content>
+</item>
 <item>
 <title>AI Form Checker</title>
 <link>https://thedryden.com/pages/ai-form-checker</link>
@@ -5559,19 +5572,6 @@
 <media:content url="https://thedryden.com/apps/feeds/pins/thedryden-article-564452261923.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
 <media:title>6-Month-Old Sleep: A Flexible Routine and Sleep Diary</media:title>
 <media:description type="plain">6-Month-Old Sleep: A Flexible Routine and Sleep Diary</media:description>
-</media:content>
-</item>
-<item>
-<title>Calories in Roast potatoes: 149 kcal per 100g</title>
-<link>https://thedryden.com/pages/calories-in-roast-potatoes?utm_source=pinterest&amp;utm_medium=rss</link>
-<description>Calories in Roast potatoes: 149 kcal per 100g
-
-#Calories #Vegetables #Nutrition #HealthyEating #TheDryden</description>
-<pubDate>Mon, 14 Dec 2026 00:16:22 GMT</pubDate>
-<guid isPermaLink="false">thedryden-page-136901820451-p3</guid>
-<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136901820451.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
-<media:title>Calories in Roast potatoes: 149 kcal per 100g</media:title>
-<media:description type="plain">Calories in Roast potatoes: 149 kcal per 100g</media:description>
 </media:content>
 </item>
 </channel>

@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/running.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Tue, 15 Dec 2026 00:12:01 GMT</lastBuildDate>
-<pubDate>Tue, 15 Dec 2026 00:12:01 GMT</pubDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:24:48 GMT</lastBuildDate>
+<pubDate>Tue, 15 Dec 2026 09:24:48 GMT</pubDate>
+<item>
+<title>AI HYROX Race Analyser</title>
+<link>https://thedryden.com/pages/ai-hyrox-race-analyser</link>
+<description>Upload your HYROX results screenshot and see where you lost time against racers at your level. Get a coach&apos;s review, split targets for your next race and a 6-week plan. Free.
+
+#HYROX #FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Tue, 15 Dec 2026 09:24:48 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137117171747</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137117171747.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>AI HYROX Race Analyser</media:title>
+<media:description type="plain">AI HYROX Race Analyser</media:description>
+</media:content>
+</item>
 <item>
 <title>Garmin Track Run: How to Set Your Lane and Calibrate</title>
 <link>https://thedryden.com/blogs/blog/garmin-track-run-lane-calibration?utm_source=pinterest&amp;utm_medium=rss</link>
