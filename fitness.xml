@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/fitness.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Tue, 15 Dec 2026 09:24:48 GMT</lastBuildDate>
-<pubDate>Tue, 15 Dec 2026 09:24:48 GMT</pubDate>
+<lastBuildDate>Tue, 15 Dec 2026 11:18:28 GMT</lastBuildDate>
+<pubDate>Tue, 15 Dec 2026 11:18:28 GMT</pubDate>
+<item>
+<title>AI Progress Check-in: Weekly and Monthly Fitness Report</title>
+<link>https://thedryden.com/pages/ai-progress-check-in</link>
+<description>A free weekly or monthly AI check-in from your workouts, meals, form scores and races. Earn XP, level up, keep your streak and beat challenges. No body photos.
+
+#FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Tue, 15 Dec 2026 11:18:28 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137117925411</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137117925411.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>AI Progress Check-in: Weekly and Monthly Fitness Report</media:title>
+<media:description type="plain">AI Progress Check-in: Weekly and Monthly Fitness Report</media:description>
+</media:content>
+</item>
 <item>
 <title>AI HYROX Race Analyser</title>
 <link>https://thedryden.com/pages/ai-hyrox-race-analyser</link>

@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/tools.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Tue, 15 Dec 2026 09:24:48 GMT</lastBuildDate>
-<pubDate>Tue, 15 Dec 2026 09:24:48 GMT</pubDate>
+<lastBuildDate>Tue, 15 Dec 2026 11:18:28 GMT</lastBuildDate>
+<pubDate>Tue, 15 Dec 2026 11:18:28 GMT</pubDate>
+<item>
+<title>AI Race-Day Planner</title>
+<link>https://thedryden.com/pages/ai-race-day-planner</link>
+<description>Snap a course map or race guide and get split targets, a pace band, a kit checklist, a fuel timeline and a live race-day mode. Free for runs, HYROX, DEKA and more.
+
+#Planner #FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Tue, 15 Dec 2026 11:18:28 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137117728803</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137117728803.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>AI Race-Day Planner</media:title>
+<media:description type="plain">AI Race-Day Planner</media:description>
+</media:content>
+</item>
 <item>
 <title>AI HYROX Race Analyser</title>
 <link>https://thedryden.com/pages/ai-hyrox-race-analyser</link>
