@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/fitness.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Thu, 17 Dec 2026 00:24:08 GMT</lastBuildDate>
-<pubDate>Thu, 17 Dec 2026 00:24:08 GMT</pubDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:30:18 GMT</lastBuildDate>
+<pubDate>Thu, 17 Dec 2026 16:30:18 GMT</pubDate>
+<item>
+<title>Exercise Comparison Tool: Compare Any Two Exercises</title>
+<link>https://thedryden.com/pages/exercise-comparison</link>
+<description>Compare any two of 450 exercises, sports and activities side by side: muscles worked, muscle overlap, strength, muscle growth, calorie burn and joi...
+
+#FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Thu, 17 Dec 2026 16:30:18 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137158492195</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137158492195.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Exercise Comparison Tool: Compare Any Two Exercises</media:title>
+<media:description type="plain">Exercise Comparison Tool: Compare Any Two Exercises</media:description>
+</media:content>
+</item>
 <item>
 <title>Why Your Swim Watch Misses Pool Lengths</title>
 <link>https://thedryden.com/blogs/blog/why-swim-watch-misses-pool-lengths?utm_source=pinterest&amp;utm_medium=rss</link>
@@ -5656,22 +5669,6 @@
 <media:content url="https://thedryden.com/apps/feeds/pins/thedryden-pilates-workout-188748136483.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
 <media:title>30-minute classical Pilates mat</media:title>
 <media:description type="plain">30-minute classical Pilates mat</media:description>
-</media:content>
-</item>
-<item>
-<title>parkrun for Beginners: Your First Saturday, From Registering to Results</title>
-<link>https://thedryden.com/blogs/blog/parkrun-for-beginners?utm_source=pinterest&amp;utm_medium=rss</link>
-<description>parkrun is a free, timed 5K every Saturday morning. Register once, bring your barcode and run or walk at any pace. A step-by-step guide to your first parkrun, from sign-up to results.
-
-#Fitness #Running #RunningTips #TheDryden #HealthyLiving</description>
-<pubDate>Sat, 12 Dec 2026 11:01:42 GMT</pubDate>
-<guid isPermaLink="false">thedryden-article-564799569955-p3</guid>
-<category>Fitness</category>
-<category>How-to guide</category>
-<category>Running</category>
-<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-article-564799569955.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
-<media:title>parkrun for Beginners: Your First Saturday, From Registering to Results</media:title>
-<media:description type="plain">parkrun for Beginners: Your First Saturday, From Registering to Results</media:description>
 </media:content>
 </item>
 </channel>
