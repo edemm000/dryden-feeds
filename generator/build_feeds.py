@@ -729,7 +729,9 @@ def main() -> int:
         if state is not None:
             # Leave out the items Pinterest already pinned before the drip started
             # (they keep their original date), so reconnecting a feed can't repin them.
-            pool = [i for i in eligible if i.guid in state["released"]
+            manual = set(json.loads((Path(__file__).parent / "manual_posted.json").read_text())) \
+                if (Path(__file__).parent / "manual_posted.json").exists() else set()
+            pool = [i for i in eligible if i.guid in state["released"] and i.guid not in manual
                     and (i.feed_date != i.date.replace(microsecond=0) or i.date >= started)]
             pool.sort(key=lambda i: (i.feed_date, i.guid), reverse=True)
             limit = limit or drip.get("window", 300)
