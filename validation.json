@@ -5,12 +5,12 @@
     "warnings": []
   },
   "blog": {
-    "items": 400,
+    "items": 384,
     "errors": [],
     "warnings": []
   },
   "calculators": {
-    "items": 153,
+    "items": 141,
     "errors": [],
     "warnings": []
   },
@@ -20,7 +20,7 @@
     "warnings": []
   },
   "nutrition": {
-    "items": 400,
+    "items": 372,
     "errors": [],
     "warnings": []
   },
@@ -40,12 +40,12 @@
     "warnings": []
   },
   "recipes": {
-    "items": 144,
+    "items": 120,
     "errors": [],
     "warnings": []
   },
   "running": {
-    "items": 191,
+    "items": 172,
     "errors": [],
     "warnings": []
   },
@@ -60,7 +60,7 @@
     "warnings": []
   },
   "workouts": {
-    "items": 165,
+    "items": 140,
     "errors": [],
     "warnings": []
   }
