@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:54:41+00:00",
+  "generated_at": "2026-12-19T20:51:40+00:00",
   "api_calls": 78,
   "content_scanned": {
     "articles": 2529,
@@ -56,7 +56,7 @@
       "limit": 400,
       "with_real_photo": 0,
       "using_generated_pin": 94,
-      "content_hash": "4b2b4ff8f8e213fd"
+      "content_hash": "394398a9066aad4e"
     },
     "recipes": {
       "url": "https://thedryden.com/apps/feeds/recipes.xml",
@@ -65,7 +65,7 @@
       "limit": 400,
       "with_real_photo": 0,
       "using_generated_pin": 1438,
-      "content_hash": "e8013a9b14076a90"
+      "content_hash": "e71f109a9e1c8e30"
     },
     "nutrition": {
       "url": "https://thedryden.com/apps/feeds/nutrition.xml",
@@ -83,7 +83,7 @@
       "limit": 400,
       "with_real_photo": 5,
       "using_generated_pin": 221,
-      "content_hash": "799e648b46c244a5"
+      "content_hash": "bda275224409a47b"
     },
     "running": {
       "url": "https://thedryden.com/apps/feeds/running.xml",
@@ -92,7 +92,7 @@
       "limit": 400,
       "with_real_photo": 1,
       "using_generated_pin": 203,
-      "content_hash": "5687e892f5d7df6f"
+      "content_hash": "54a211687371f4a9"
     },
     "personal-finance": {
       "url": "https://thedryden.com/apps/feeds/personal-finance.xml",
@@ -149,8 +149,8 @@
   },
   "pin_images": {
     "generated": 6029,
-    "drawn_this_run": 4,
-    "reused": 6025,
+    "drawn_this_run": 14,
+    "reused": 6015,
     "real_photos": 186
   }
 }
