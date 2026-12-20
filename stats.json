@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:42:10+00:00",
+  "generated_at": "2026-12-20T19:20:52+00:00",
   "api_calls": 78,
   "content_scanned": {
     "articles": 2529,
@@ -21,7 +21,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6033,
-      "content_hash": "366a24d7ff79a519"
+      "content_hash": "83ae02d454cda72d"
     },
     "blog": {
       "url": "https://thedryden.com/apps/feeds/blog.xml",
@@ -39,7 +39,7 @@
       "limit": 400,
       "with_real_photo": 11,
       "using_generated_pin": 2494,
-      "content_hash": "27acbeb09a9943cd"
+      "content_hash": "13f588a586c28737"
     },
     "calculators": {
       "url": "https://thedryden.com/apps/feeds/calculators.xml",
@@ -129,7 +129,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6033,
-      "content_hash": "6509b7ba1bcc042e"
+      "content_hash": "ffce8e7fd387c0e4"
     },
     "pins": {
       "url": "https://thedryden.com/apps/feeds/pins.xml",
@@ -138,7 +138,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6033,
-      "content_hash": "72675a4e38c29762"
+      "content_hash": "4b4d53d5077d264c"
     }
   },
   "drip": {
@@ -150,8 +150,8 @@
   },
   "pin_images": {
     "generated": 6033,
-    "drawn_this_run": 4,
-    "reused": 6029,
+    "drawn_this_run": 1,
+    "reused": 6032,
     "real_photos": 186
   }
 }
