@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/nutrition.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Mon, 21 Dec 2026 00:14:10 GMT</lastBuildDate>
-<pubDate>Mon, 21 Dec 2026 00:14:10 GMT</pubDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:56:13 GMT</lastBuildDate>
+<pubDate>Mon, 21 Dec 2026 13:56:13 GMT</pubDate>
+<item>
+<title>Match Day Nutrition Planner</title>
+<link>https://thedryden.com/pages/match-day-nutrition-planner</link>
+<description>Free match day nutrition planner for football. Enter your kick-off time and diet and get a timeline of meals, snacks and drinks around the game.
+
+#Planner #FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 21 Dec 2026 13:56:13 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137216917539</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137216917539.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Match Day Nutrition Planner</media:title>
+<media:description type="plain">Match Day Nutrition Planner</media:description>
+</media:content>
+</item>
 <item>
 <title>Calories in Stilton: 410 kcal per 100g</title>
 <link>https://thedryden.com/pages/calories-in-stilton?utm_source=pinterest&amp;utm_medium=rss</link>
@@ -5239,19 +5252,6 @@
 <media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136899461155.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
 <media:title>Calories in Vegetable sticks and hummus: 70 kcal per 100g</media:title>
 <media:description type="plain">Calories in Vegetable sticks and hummus: 70 kcal per 100g</media:description>
-</media:content>
-</item>
-<item>
-<title>Nutrition Label Calculator: Per Portion &amp; Traffic Lights</title>
-<link>https://thedryden.com/pages/nutrition-label-portion-calculator?utm_source=pinterest&amp;utm_medium=rss</link>
-<description>Convert a food label’s per 100 g values into your actual portion, with UK traffic light ratings and % of reference intakes.
-
-#FreeCalculator #OnlineCalculator #TheDryden #HealthyLiving</description>
-<pubDate>Wed, 16 Dec 2026 00:01:47 GMT</pubDate>
-<guid isPermaLink="false">thedryden-page-136381202467-p4</guid>
-<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136381202467.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
-<media:title>Nutrition Label Calculator: Per Portion &amp; Traffic Lights</media:title>
-<media:description type="plain">Nutrition Label Calculator: Per Portion &amp; Traffic Lights</media:description>
 </media:content>
 </item>
 </channel>

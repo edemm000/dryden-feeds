@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T12:57:42+00:00",
+  "generated_at": "2026-12-21T13:56:26+00:00",
   "api_calls": 78,
   "content_scanned": {
     "articles": 2529,
-    "pages": 1176,
+    "pages": 1196,
     "metaobjects": 2565
   },
   "exclusions": {
     "duplicate (canonical points elsewhere)": 5,
     "duplicate title or URL": 4,
     "utility, hub or excluded page": 21,
-    "draft or unpublished": 1,
+    "draft or unpublished": 10,
     "noindex (hidden from search)": 1
   },
   "feeds": {
     "all": {
       "url": "https://thedryden.com/apps/feeds/all.xml",
-      "eligible": 6238,
+      "eligible": 6249,
       "in_feed": 400,
       "limit": 400,
       "with_real_photo": 186,
-      "using_generated_pin": 6052,
-      "content_hash": "c3609545af97dc58"
+      "using_generated_pin": 6063,
+      "content_hash": "e3f51c58a5514b73"
     },
     "blog": {
       "url": "https://thedryden.com/apps/feeds/blog.xml",
@@ -34,30 +34,30 @@
     },
     "fitness": {
       "url": "https://thedryden.com/apps/feeds/fitness.xml",
-      "eligible": 2505,
+      "eligible": 2507,
       "in_feed": 400,
       "limit": 400,
       "with_real_photo": 11,
-      "using_generated_pin": 2494,
-      "content_hash": "8792a9121365592c"
+      "using_generated_pin": 2496,
+      "content_hash": "7d9f61d428763845"
     },
     "calculators": {
       "url": "https://thedryden.com/apps/feeds/calculators.xml",
-      "eligible": 156,
-      "in_feed": 144,
+      "eligible": 158,
+      "in_feed": 146,
       "limit": 400,
       "with_real_photo": 0,
-      "using_generated_pin": 156,
-      "content_hash": "768b66cd7d3bde59"
+      "using_generated_pin": 158,
+      "content_hash": "0dc0fb930e9c2323"
     },
     "tools": {
       "url": "https://thedryden.com/apps/feeds/tools.xml",
-      "eligible": 108,
-      "in_feed": 108,
+      "eligible": 112,
+      "in_feed": 112,
       "limit": 400,
       "with_real_photo": 0,
-      "using_generated_pin": 108,
-      "content_hash": "274816b5e0823053"
+      "using_generated_pin": 112,
+      "content_hash": "75acbb023327b3ba"
     },
     "recipes": {
       "url": "https://thedryden.com/apps/feeds/recipes.xml",
@@ -70,21 +70,21 @@
     },
     "nutrition": {
       "url": "https://thedryden.com/apps/feeds/nutrition.xml",
-      "eligible": 995,
+      "eligible": 996,
       "in_feed": 400,
       "limit": 400,
       "with_real_photo": 2,
-      "using_generated_pin": 993,
-      "content_hash": "f79c6f6cc6abb204"
+      "using_generated_pin": 994,
+      "content_hash": "0e426af5df9e94ce"
     },
     "workouts": {
       "url": "https://thedryden.com/apps/feeds/workouts.xml",
-      "eligible": 226,
-      "in_feed": 201,
+      "eligible": 228,
+      "in_feed": 203,
       "limit": 400,
       "with_real_photo": 5,
-      "using_generated_pin": 221,
-      "content_hash": "d8873d941ffd2bca"
+      "using_generated_pin": 223,
+      "content_hash": "5a0c0eec522021d9"
     },
     "running": {
       "url": "https://thedryden.com/apps/feeds/running.xml",
@@ -124,21 +124,21 @@
     },
     "pinterest": {
       "url": "https://thedryden.com/apps/feeds/pinterest.xml",
-      "eligible": 6238,
+      "eligible": 6249,
       "in_feed": 400,
       "limit": 400,
       "with_real_photo": 186,
-      "using_generated_pin": 6052,
-      "content_hash": "8f14c8814c4ed3d5"
+      "using_generated_pin": 6063,
+      "content_hash": "3461bb96a42e11ef"
     },
     "pins": {
       "url": "https://thedryden.com/apps/feeds/pins.xml",
-      "eligible": 6238,
+      "eligible": 6249,
       "in_feed": 400,
       "limit": 400,
       "with_real_photo": 186,
-      "using_generated_pin": 6052,
-      "content_hash": "e87b3dc2f4b851c8"
+      "using_generated_pin": 6063,
+      "content_hash": "28485deeeead0815"
     }
   },
   "drip": {
@@ -146,12 +146,12 @@
     "last_release_day": "2026-12-21",
     "last_release_count": 200,
     "remaining": 4137,
-    "released": 2101
+    "released": 2112
   },
   "pin_images": {
-    "generated": 6052,
-    "drawn_this_run": 8,
-    "reused": 6044,
+    "generated": 6063,
+    "drawn_this_run": 11,
+    "reused": 6052,
     "real_photos": 186
   }
 }

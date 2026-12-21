@@ -8,8 +8,34 @@
 <atom:link href="https://thedryden.com/apps/feeds/calculators.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Mon, 21 Dec 2026 12:37:34 GMT</lastBuildDate>
-<pubDate>Mon, 21 Dec 2026 12:37:34 GMT</pubDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:56:14 GMT</lastBuildDate>
+<pubDate>Mon, 21 Dec 2026 13:56:14 GMT</pubDate>
+<item>
+<title>Football Player Rating Calculator</title>
+<link>https://thedryden.com/pages/football-player-rating-calculator</link>
+<description>Free football player rating calculator. Enter position, minutes and match actions and get a rating out of 10 with a shareable card and AI review.
+
+#FreeCalculator #OnlineCalculator #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 21 Dec 2026 13:56:14 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137217114147</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137217114147.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Football Player Rating Calculator</media:title>
+<media:description type="plain">Football Player Rating Calculator</media:description>
+</media:content>
+</item>
+<item>
+<title>Sprint and Agility Test Calculator</title>
+<link>https://thedryden.com/pages/sprint-agility-test-calculator</link>
+<description>Free sprint and agility test calculator. Time 10 to 40 m sprints, the T-test and Illinois test with a stopwatch or camera finish line and see your rating.
+
+#FreeCalculator #OnlineCalculator #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 21 Dec 2026 13:56:14 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137217048611</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137217048611.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Sprint and Agility Test Calculator</media:title>
+<media:description type="plain">Sprint and Agility Test Calculator</media:description>
+</media:content>
+</item>
 <item>
 <title>Equal Playing Time Calculator</title>
 <link>https://thedryden.com/pages/equal-playing-time-calculator</link>
