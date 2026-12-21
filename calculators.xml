@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/calculators.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Sat, 19 Dec 2026 18:29:49 GMT</lastBuildDate>
-<pubDate>Sat, 19 Dec 2026 18:29:49 GMT</pubDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:38:22 GMT</lastBuildDate>
+<pubDate>Mon, 21 Dec 2026 09:38:22 GMT</pubDate>
+<item>
+<title>xG Calculator</title>
+<link>https://thedryden.com/pages/xg-calculator</link>
+<description>Free xG calculator. Tap where a shot was taken to see its expected goals value by distance, angle, header or foot, situation and pressure.
+
+#FreeCalculator #OnlineCalculator #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 21 Dec 2026 09:38:22 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137214230563</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137214230563.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>xG Calculator</media:title>
+<media:description type="plain">xG Calculator</media:description>
+</media:content>
+</item>
 <item>
 <title>Sleep Debt Calculator: How Much Sleep Do You Owe?</title>
 <link>https://thedryden.com/pages/sleep-debt-calculator</link>
