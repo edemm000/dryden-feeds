@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/nutrition.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Mon, 21 Dec 2026 13:56:13 GMT</lastBuildDate>
-<pubDate>Mon, 21 Dec 2026 13:56:13 GMT</pubDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:56:36 GMT</lastBuildDate>
+<pubDate>Mon, 21 Dec 2026 13:56:36 GMT</pubDate>
+<item>
+<title>Football Distance and Calories Calculator</title>
+<link>https://thedryden.com/pages/football-distance-calculator</link>
+<description>Free football distance calculator. Pick position, minutes and level to estimate distance covered, high-speed running, steps and calories burned.
+
+#Calories #FreeCalculator #OnlineCalculator #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 21 Dec 2026 13:56:36 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137217146915</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137217146915.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Football Distance and Calories Calculator</media:title>
+<media:description type="plain">Football Distance and Calories Calculator</media:description>
+</media:content>
+</item>
 <item>
 <title>Match Day Nutrition Planner</title>
 <link>https://thedryden.com/pages/match-day-nutrition-planner</link>
@@ -5239,19 +5252,6 @@
 <media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136899493923.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
 <media:title>Calories in Yoghurt and granola: 170 kcal per 100g</media:title>
 <media:description type="plain">Calories in Yoghurt and granola: 170 kcal per 100g</media:description>
-</media:content>
-</item>
-<item>
-<title>Calories in Vegetable sticks and hummus: 70 kcal per 100g</title>
-<link>https://thedryden.com/pages/calories-in-veg-sticks-dip?utm_source=pinterest&amp;utm_medium=rss</link>
-<description>Calories in Vegetable sticks and hummus: 70 kcal per 100g
-
-#Calories #Vegetables #Nutrition #HealthyEating #TheDryden</description>
-<pubDate>Wed, 16 Dec 2026 00:01:50 GMT</pubDate>
-<guid isPermaLink="false">thedryden-page-136899461155-p4</guid>
-<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136899461155.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
-<media:title>Calories in Vegetable sticks and hummus: 70 kcal per 100g</media:title>
-<media:description type="plain">Calories in Vegetable sticks and hummus: 70 kcal per 100g</media:description>
 </media:content>
 </item>
 </channel>

@@ -10,7 +10,7 @@
     "warnings": []
   },
   "calculators": {
-    "items": 146,
+    "items": 150,
     "errors": [],
     "warnings": []
   },
@@ -25,7 +25,7 @@
     "warnings": []
   },
   "personal-finance": {
-    "items": 62,
+    "items": 64,
     "errors": [],
     "warnings": []
   },
@@ -55,12 +55,12 @@
     "warnings": []
   },
   "tools": {
-    "items": 112,
+    "items": 114,
     "errors": [],
     "warnings": []
   },
   "unit-conversions": {
-    "items": 50,
+    "items": 51,
     "errors": [],
     "warnings": []
   },
