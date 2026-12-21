@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:20:52+00:00",
+  "generated_at": "2026-12-21T00:14:10+00:00",
   "api_calls": 78,
   "content_scanned": {
     "articles": 2529,
@@ -21,7 +21,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6033,
-      "content_hash": "83ae02d454cda72d"
+      "content_hash": "a5c2d99554280592"
     },
     "blog": {
       "url": "https://thedryden.com/apps/feeds/blog.xml",
@@ -30,7 +30,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 2335,
-      "content_hash": "58928e04b27bdfaf"
+      "content_hash": "5efeef55ae2df82e"
     },
     "fitness": {
       "url": "https://thedryden.com/apps/feeds/fitness.xml",
@@ -39,7 +39,7 @@
       "limit": 400,
       "with_real_photo": 11,
       "using_generated_pin": 2494,
-      "content_hash": "13f588a586c28737"
+      "content_hash": "8792a9121365592c"
     },
     "calculators": {
       "url": "https://thedryden.com/apps/feeds/calculators.xml",
@@ -62,11 +62,11 @@
     "recipes": {
       "url": "https://thedryden.com/apps/feeds/recipes.xml",
       "eligible": 1438,
-      "in_feed": 174,
+      "in_feed": 202,
       "limit": 400,
       "with_real_photo": 0,
       "using_generated_pin": 1438,
-      "content_hash": "afcb91c9d84424d6"
+      "content_hash": "24a89645c6362036"
     },
     "nutrition": {
       "url": "https://thedryden.com/apps/feeds/nutrition.xml",
@@ -75,16 +75,16 @@
       "limit": 400,
       "with_real_photo": 2,
       "using_generated_pin": 993,
-      "content_hash": "ef81df07aaa85d2f"
+      "content_hash": "f79c6f6cc6abb204"
     },
     "workouts": {
       "url": "https://thedryden.com/apps/feeds/workouts.xml",
       "eligible": 226,
-      "in_feed": 194,
+      "in_feed": 201,
       "limit": 400,
       "with_real_photo": 5,
       "using_generated_pin": 221,
-      "content_hash": "bce6638dcce8f414"
+      "content_hash": "d8873d941ffd2bca"
     },
     "running": {
       "url": "https://thedryden.com/apps/feeds/running.xml",
@@ -129,7 +129,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6033,
-      "content_hash": "ffce8e7fd387c0e4"
+      "content_hash": "37aa118c7a4655b7"
     },
     "pins": {
       "url": "https://thedryden.com/apps/feeds/pins.xml",
@@ -138,20 +138,20 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6033,
-      "content_hash": "4b4d53d5077d264c"
+      "content_hash": "4426e44fadf94a53"
     }
   },
   "drip": {
     "started": "2026-12-12T11:01:42+00:00",
-    "last_release_day": "2026-12-20",
+    "last_release_day": "2026-12-21",
     "last_release_count": 200,
-    "remaining": 4337,
-    "released": 1882
+    "remaining": 4137,
+    "released": 2082
   },
   "pin_images": {
     "generated": 6033,
-    "drawn_this_run": 1,
-    "reused": 6032,
+    "drawn_this_run": 0,
+    "reused": 6033,
     "real_photos": 186
   }
 }
