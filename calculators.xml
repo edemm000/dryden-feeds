@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/calculators.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Mon, 21 Dec 2026 09:38:22 GMT</lastBuildDate>
-<pubDate>Mon, 21 Dec 2026 09:38:22 GMT</pubDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:37:34 GMT</lastBuildDate>
+<pubDate>Mon, 21 Dec 2026 12:37:34 GMT</pubDate>
+<item>
+<title>Equal Playing Time Calculator</title>
+<link>https://thedryden.com/pages/equal-playing-time-calculator</link>
+<description>Free equal playing time calculator for football. Get a fair substitution plan for your squad, with a live match timer that tells you who comes on next.
+
+#FreeCalculator #OnlineCalculator #TheDryden #HealthyLiving</description>
+<pubDate>Mon, 21 Dec 2026 12:37:34 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137216262179</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137216262179.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Equal Playing Time Calculator</media:title>
+<media:description type="plain">Equal Playing Time Calculator</media:description>
+</media:content>
+</item>
 <item>
 <title>xG Calculator</title>
 <link>https://thedryden.com/pages/xg-calculator</link>
