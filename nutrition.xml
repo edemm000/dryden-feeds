@@ -8,8 +8,21 @@
 <atom:link href="https://thedryden.com/apps/feeds/nutrition.xml" rel="self" type="application/rss+xml"/>
 <generator>The Dryden feed generator</generator>
 <ttl>60</ttl>
-<lastBuildDate>Tue, 22 Dec 2026 00:13:32 GMT</lastBuildDate>
-<pubDate>Tue, 22 Dec 2026 00:13:32 GMT</pubDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:03:49 GMT</lastBuildDate>
+<pubDate>Tue, 22 Dec 2026 14:03:49 GMT</pubDate>
+<item>
+<title>Nutrition and Kitchen</title>
+<link>https://thedryden.com/pages/nutrition-kitchen-gear</link>
+<description>Best-selling protein powder, creatine, shakers and blenders, picked from reviews and buyer guides. Choose your size and shop on your local Amazon store.
+
+#FreeTools #OnlineTools #TheDryden #HealthyLiving</description>
+<pubDate>Tue, 22 Dec 2026 14:03:49 GMT</pubDate>
+<guid isPermaLink="false">thedryden-page-137232384035</guid>
+<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-137232384035.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
+<media:title>Nutrition and Kitchen</media:title>
+<media:description type="plain">Nutrition and Kitchen</media:description>
+</media:content>
+</item>
 <item>
 <title>Calories in Cherry tomatoes: 18 kcal per 100g</title>
 <link>https://thedryden.com/pages/calories-in-salad-tomato-cherry?utm_source=pinterest&amp;utm_medium=rss</link>
@@ -5219,19 +5232,6 @@
 <media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136890056739.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
 <media:title>Calories in Tempeh: 192 kcal per 100g</media:title>
 <media:description type="plain">Calories in Tempeh: 192 kcal per 100g</media:description>
-</media:content>
-</item>
-<item>
-<title>Calories in Pumpkin seeds: 559 kcal per 100g</title>
-<link>https://thedryden.com/pages/calories-in-pumpkin-seeds?utm_source=pinterest&amp;utm_medium=rss</link>
-<description>Calories in Pumpkin seeds: 559 kcal per 100g
-
-#Calories #Nutrition #HealthyEating #TheDryden #HealthyLiving</description>
-<pubDate>Sat, 19 Dec 2026 00:16:38 GMT</pubDate>
-<guid isPermaLink="false">thedryden-page-136890023971-p4</guid>
-<media:content url="https://thedryden.com/apps/feeds/pins/thedryden-page-136890023971.jpg" medium="image" type="image/jpeg" width="1000" height="1500">
-<media:title>Calories in Pumpkin seeds: 559 kcal per 100g</media:title>
-<media:description type="plain">Calories in Pumpkin seeds: 559 kcal per 100g</media:description>
 </media:content>
 </item>
 </channel>
