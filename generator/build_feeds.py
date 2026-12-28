@@ -187,6 +187,28 @@ def fetch_survey(folder: Path) -> dict:
     return {"articles": load("articles"), "pages": list(pages.values()),
             "metaobjects": mo, "metaobject_defs": defs, "api_calls": 0}
 
+def fetch_bulk(folder: Path) -> dict:
+    """Fallback: JSONL exports from Shopify bulk operations (same node shape as the API)."""
+    import gzip
+    def load(name):
+        for p, opener in ((folder / f"{name}.jsonl", open), (folder / f"{name}.jsonl.gz", gzip.open)):
+            if p.exists():
+                with opener(p, "rt") as fh:
+                    return [json.loads(l) for l in fh if l.strip()]
+        return []
+    defs, mos = {}, []
+    for row in load("metaobjects"):
+        if "__parentId" in row:
+            mos.append(row)
+        elif row.get("type"):
+            defs[row["type"]] = {"capabilities": row.get("capabilities")}
+    arts = [r for r in load("articles") if "__parentId" not in r]
+    pages = [r for r in load("pages") if "__parentId" not in r]
+    if not arts or not mos:
+        raise RuntimeError(f"snapshot in {folder} is incomplete")
+    return {"articles": arts, "pages": pages, "metaobjects": mos,
+            "metaobject_defs": defs, "api_calls": 0}
+
 # --------------------------------------------------------------------------
 # Normalising content into feed items
 # --------------------------------------------------------------------------
@@ -604,6 +626,7 @@ def main() -> int:
     ap.add_argument("--out", default="public")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--from-survey")
+    ap.add_argument("--fallback-snapshot", help="bulk-export folder to use if the live API refuses")
     ap.add_argument("--no-image-check", action="store_true")
     ap.add_argument("--reuse", help="previous build folder; unchanged Pin images are copied from it")
     ap.add_argument("--now", help="ISO time to use as 'now' (testing)")
@@ -612,7 +635,19 @@ def main() -> int:
     cfg = json.loads(CONFIG_PATH.read_text())
     d = cfg["defaults"]
     now = parse_date(args.now) if args.now else dt.datetime.now(dt.timezone.utc)
-    data = fetch_survey(Path(args.from_survey)) if args.from_survey else fetch_live(cfg)
+    if args.from_survey:
+        data = fetch_survey(Path(args.from_survey))
+    else:
+        try:
+            data = fetch_live(cfg)
+        except Exception as e:  # noqa: BLE001
+            snap = Path(args.fallback_snapshot) if args.fallback_snapshot else Path(__file__).parent / "snapshot"
+            if not (snap and snap.exists()):
+                raise
+            print(f"::warning title=Using saved copy of the store::Shopify refused the live request "
+                  f"({str(e)[:160]}). Built from the saved export in {snap}; new content added since "
+                  f"the export will appear once the live connection works again.")
+            data = fetch_bulk(snap)
     items = build_items(data, cfg, now)
 
     if d.get("check_images") and not args.no_image_check:
@@ -656,7 +691,7 @@ def main() -> int:
 
     # Drip release: Pinterest only picks up items newer than the last ones it
     # has seen, so each day a fresh batch of older content is "released" with
-    # that day's date. Brand-new content is released at once with its real date.
+    # that day's date. New content joins the front of the queue.
     drip = d.get("drip") or {}
     state = None
     if drip.get("per_day"):
@@ -683,9 +718,8 @@ def main() -> int:
                     state["released"][i.guid] = i.date.isoformat(timespec="seconds")
         rel = state["released"]
         started = parse_date(state["started"])
-        for g, i in all_eligible.items():          # new content goes out straight away
-            if g not in rel and i.date >= started:
-                rel[g] = i.date.isoformat(timespec="seconds")
+        # New content is not released at once any more (a bulk import could flood the
+        # feed past Pinterest's 200 a day); it is newest, so it heads the daily queue.
         today = now.date().isoformat()
         done_today = state.get("last_release_count", 0) if state.get("last_release_day") == today else 0
         if done_today < drip["per_day"]:
