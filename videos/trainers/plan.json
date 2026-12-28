@@ -428,5 +428,205 @@
   "kw": "bicep curls, arm workout, biceps exercises",
   "sec": 7,
   "due": "2027-01-05T15:00:00+00:00"
+ },
+ {
+  "file": "wall-sit-how-to",
+  "title": "How to do a wall sit properly",
+  "caption": "Knees at 90 degrees, back flat on the wall, hands off your legs.\n\nHold for 20 seconds, 3 times. How long can you last?",
+  "tags": "#wallsit #legworkout #homeworkout #formcheck #thedryden",
+  "link": "https://thedryden.com/pages/exercise/wall-sit",
+  "kw": "wall sit, wall sit exercise, leg workout at home",
+  "sec": 5,
+  "due": "2027-01-05T18:00:00+00:00"
+ },
+ {
+  "file": "1-minute-cardio-with-me",
+  "title": "1 minute cardio: do it with me",
+  "caption": "Press play and move with me. The timer does the counting.\n\n20 seconds jumping jacks\n20 seconds sprint on the spot\n20 seconds squats\n\nDid you finish it?",
+  "tags": "#cardioworkout #followalong #homeworkout #quickworkout #thedryden",
+  "link": "https://thedryden.com/pages/exercise/jumping-jacks",
+  "kw": "1 minute cardio, follow along workout, cardio at home",
+  "sec": 1,
+  "due": "2027-01-05T21:00:00+00:00"
+ },
+ {
+  "file": "guess-the-muscle-deadlift",
+  "title": "Guess the muscle: Romanian deadlift",
+  "caption": "Romanian deadlift. A, B or C?\n\nNo cheating. Tell me your answer in the comments, then watch to the end.",
+  "tags": "#guessthemuscle #hamstrings #gymquiz #deadlift #thedryden",
+  "link": "https://thedryden.com/pages/exercise/dumbbell-romanian-deadlift",
+  "kw": "romanian deadlift muscles worked, hamstring exercises, gym quiz",
+  "sec": 4,
+  "due": "2027-01-06T07:00:00+00:00"
+ },
+ {
+  "file": "dead-bug-how-to",
+  "title": "Dead bug: how to do it",
+  "caption": "Lower back pressed into the mat the whole time. Opposite arm and leg, nice and slow.\n\nIf your back lifts, don't go so low. 6 each side.",
+  "tags": "#deadbug #coreworkout #corestrength #formcheck #thedryden",
+  "link": "https://thedryden.com/pages/exercise/dead-bug",
+  "kw": "dead bug exercise, core workout at home, core strength",
+  "sec": 4,
+  "due": "2027-01-06T12:00:00+00:00"
+ },
+ {
+  "file": "pause-to-pick-full-body",
+  "title": "Pause to pick your workout",
+  "caption": "Pause it. Wherever you stop, that's your next move.\n\nThree pauses and that's your workout. What did you get?",
+  "tags": "#workoutchallenge #fullbodyworkout #gymchallenge #workoutideas #thedryden",
+  "link": "https://thedryden.com/pages/home-workout-generator",
+  "kw": "random workout, workout challenge, full body workout",
+  "sec": 2,
+  "due": "2027-01-06T15:00:00+00:00"
+ },
+ {
+  "file": "core-pick-your-level",
+  "title": "Core workout: easy, medium or hard?",
+  "caption": "Pick your level.\n\nEasy: heel taps, 2x6 each side\nMedium: dead bug, 2x6 each side\nHard: bicycle crunch, 2x10 each side\n\nWhich one are you?",
+  "tags": "#coreworkout #absworkout #beginnerworkout #homeworkout #thedryden",
+  "link": "https://thedryden.com/pages/class-workout/20-minute-core-class",
+  "kw": "beginner core workout, ab workout at home, core exercises",
+  "sec": 1,
+  "due": "2027-01-06T18:00:00+00:00"
+ },
+ {
+  "file": "lateral-raise-how-to",
+  "title": "Lateral raise: fix your form",
+  "caption": "Most people go too heavy on these.\n\nSoft elbows, stop at shoulder height, lower slowly. 3 sets of 12.",
+  "tags": "#lateralraise #shoulderworkout #dumbbellworkout #formcheck #thedryden",
+  "link": "https://thedryden.com/pages/exercise/dumbbell-lateral-raise",
+  "kw": "lateral raise form, shoulder workout, dumbbell shoulder exercises",
+  "sec": 5,
+  "due": "2027-01-06T21:00:00+00:00"
+ },
+ {
+  "file": "sat-down-all-day-3-moves",
+  "title": "Sat down all day? Do these 3",
+  "caption": "Been at a desk all day? Take 5 minutes.\n\nY-T-W raise 2x6, slowly\nWorld's greatest stretch, 5 each side\nPigeon pose, 30 seconds each side\n\nSend this to someone who never leaves their desk.",
+  "tags": "#deskjob #stretching #mobility #posture #thedryden",
+  "link": "https://thedryden.com/pages/exercise/worlds-greatest-stretch",
+  "kw": "desk stretches, stretches after sitting all day, mobility routine",
+  "sec": 1,
+  "due": "2027-01-07T07:00:00+00:00"
+ },
+ {
+  "file": "hate-running-do-these",
+  "title": "Hate running? Do these 3 instead",
+  "caption": "Hate running? Do these instead.\n\nJumping jacks\nSprint on the spot\nMountain climbers\n\n30 seconds each, 3 rounds. Runners, look away.",
+  "tags": "#cardioworkout #noequipment #homeworkout #hiit #thedryden",
+  "link": "https://thedryden.com/pages/exercise/jumping-jacks",
+  "kw": "cardio without running, cardio at home, no equipment cardio",
+  "sec": 1,
+  "due": "2027-01-07T12:00:00+00:00"
+ },
+ {
+  "file": "sit-ups-vs-dead-bugs",
+  "title": "Sit-ups vs dead bugs",
+  "caption": "Sit-ups: a big movement for the front of your stomach.\nDead bugs: your core learns to stay still, and they're kinder on your back.\n\nWhich one do you do?",
+  "tags": "#situps #deadbug #coreworkout #absworkout #thedryden",
+  "link": "https://thedryden.com/pages/exercise/dead-bug",
+  "kw": "sit ups vs dead bugs, best core exercises, ab workout",
+  "sec": 12,
+  "due": "2027-01-07T15:00:00+00:00"
+ },
+ {
+  "file": "1-minute-core-with-me",
+  "title": "1 minute core: do it with me",
+  "caption": "Get on the floor and do this one with me.\n\n20 seconds dead bugs\n20 seconds bicycle crunches\n20 seconds sit-ups\n\nWas that easy or hard?",
+  "tags": "#coreworkout #followalong #absworkout #quickworkout #thedryden",
+  "link": "https://thedryden.com/pages/class-workout/20-minute-core-class",
+  "kw": "1 minute core workout, follow along abs, quick ab workout",
+  "sec": 1,
+  "due": "2027-01-07T18:00:00+00:00"
+ },
+ {
+  "file": "what-sumo-squats-work",
+  "title": "What muscles do sumo squats work?",
+  "caption": "The front of your thighs does the heavy lifting, and your inner thighs get more work because your feet are wide.\n\nPush your knees out. 3 sets of 10.",
+  "tags": "#sumosquat #innerthighs #legday #musclesworked #thedryden",
+  "link": "https://thedryden.com/pages/exercise/sumo-squat",
+  "kw": "sumo squat muscles worked, inner thigh exercises, leg workout",
+  "sec": 1,
+  "due": "2027-01-07T21:00:00+00:00"
+ },
+ {
+  "file": "dumbbell-day-4-moves",
+  "title": "Dumbbell day: 4 moves",
+  "caption": "Dumbbell day.\n\nRomanian deadlift x10\nSumo squat x10\nLateral raise x12\nShrug x12\n\n3 rounds. Save it for your next session.",
+  "tags": "#dumbbellworkout #strengthtraining #gymworkout #fullbodyworkout #thedryden",
+  "link": "https://thedryden.com/pages/class-workout/dumbbell-strength-circuit",
+  "kw": "dumbbell workout, full body dumbbell workout, strength workout",
+  "sec": 1,
+  "due": "2027-01-08T07:00:00+00:00"
+ },
+ {
+  "file": "pause-to-pick-abs",
+  "title": "Pause to pick your ab exercise",
+  "caption": "Pause it to pick your ab move, do it, then pick again.\n\nThree pauses and your core is done. What did you land on?",
+  "tags": "#absworkout #workoutchallenge #coreworkout #homeworkout #thedryden",
+  "link": "https://thedryden.com/pages/class-workout/20-minute-core-class",
+  "kw": "ab workout challenge, random ab workout, core workout at home",
+  "sec": 2,
+  "due": "2027-01-08T12:00:00+00:00"
+ },
+ {
+  "file": "worlds-greatest-stretch-how-to",
+  "title": "The world's greatest stretch",
+  "caption": "If you only do one stretch today, do this one.\n\nLong step, hands down, then open your arm to the ceiling. 5 slow ones each side.",
+  "tags": "#worldsgreateststretch #mobility #stretching #warmup #thedryden",
+  "link": "https://thedryden.com/pages/exercise/worlds-greatest-stretch",
+  "kw": "worlds greatest stretch, hip mobility, full body stretch",
+  "sec": 1,
+  "due": "2027-01-08T15:00:00+00:00"
+ },
+ {
+  "file": "fire-hydrant-vs-donkey-kick",
+  "title": "Fire hydrant vs donkey kick",
+  "caption": "Fire hydrant: the side of your glutes.\nDonkey kick: the biggest part of your glutes.\n\nDo 10 of each, then swap legs. Which one burns more?",
+  "tags": "#gluteworkout #donkeykicks #firehydrants #homeworkout #thedryden",
+  "link": "https://thedryden.com/pages/exercise/donkey-kick",
+  "kw": "fire hydrant exercise, donkey kicks, glute workout at home",
+  "sec": 10,
+  "due": "2027-01-08T18:00:00+00:00"
+ },
+ {
+  "file": "guess-the-muscle-lateral-raise",
+  "title": "Guess the muscle: lateral raise",
+  "caption": "A, B or C? You've got 3 seconds.\n\nToo easy? Send it to your gym partner.",
+  "tags": "#guessthemuscle #shoulderworkout #gymquiz #gympartner #thedryden",
+  "link": "https://thedryden.com/pages/exercise/dumbbell-lateral-raise",
+  "kw": "lateral raise muscles worked, shoulder exercises, gym quiz",
+  "sec": 5,
+  "due": "2027-01-08T21:00:00+00:00"
+ },
+ {
+  "file": "no-kit-5-moves",
+  "title": "No kit workout: 5 moves",
+  "caption": "5 moves, no kit.\n\nWall sit, 20 seconds\nJumping jacks, 30 seconds\nDonkey kicks, 10 each side\nDead bugs, 6 each side\nBicycle crunches, 10 each side\n\n3 rounds. Save this one.",
+  "tags": "#noequipment #homeworkout #bodyweightworkout #fullbodyworkout #thedryden",
+  "link": "https://thedryden.com/pages/home-workout-generator",
+  "kw": "no equipment workout, home workout, bodyweight workout",
+  "sec": 1,
+  "due": "2027-01-09T07:00:00+00:00"
+ },
+ {
+  "file": "what-donkey-kicks-work",
+  "title": "What muscles do donkey kicks work?",
+  "caption": "This is a glute exercise, so this is where you should feel it.\n\nPush your foot up to the ceiling and keep your back still. 3 sets of 10 each side.",
+  "tags": "#donkeykicks #gluteworkout #glutes #musclesworked #thedryden",
+  "link": "https://thedryden.com/pages/exercise/donkey-kick",
+  "kw": "donkey kicks muscles worked, glute exercises at home, glute workout",
+  "sec": 1,
+  "due": "2027-01-09T12:00:00+00:00"
+ },
+ {
+  "file": "glutes-pick-your-level",
+  "title": "Glute workout: easy, medium or hard?",
+  "caption": "Pick your level.\n\nEasy: glute bridge 3x12\nMedium: donkey kick 3x10 each side\nHard: Romanian deadlift 3x10, with dumbbells\n\nWhich level are you on? Be honest.",
+  "tags": "#gluteworkout #glutes #beginnerworkout #legday #thedryden",
+  "link": "https://thedryden.com/pages/class-workout/legs-and-glutes-circuit-class",
+  "kw": "glute workout, glute exercises for beginners, glute workout at home",
+  "sec": 1,
+  "due": "2027-01-09T15:00:00+00:00"
  }
 ]
