@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:17:46+00:00",
+  "generated_at": "2026-12-30T00:27:41+00:00",
   "api_calls": 0,
   "content_scanned": {
     "articles": 2529,
@@ -19,7 +19,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6969,
-      "content_hash": "90b206513f84c1e3"
+      "content_hash": "eda894bc68662114"
     },
     "blog": {
       "url": "https://thedryden.com/apps/feeds/blog.xml",
@@ -28,7 +28,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 2335,
-      "content_hash": "2f6e421458759c9e"
+      "content_hash": "7b58c78cd2870876"
     },
     "fitness": {
       "url": "https://thedryden.com/apps/feeds/fitness.xml",
@@ -37,7 +37,7 @@
       "limit": 400,
       "with_real_photo": 11,
       "using_generated_pin": 3385,
-      "content_hash": "3b5b4f000e87c126"
+      "content_hash": "544a895c143e2a4b"
     },
     "calculators": {
       "url": "https://thedryden.com/apps/feeds/calculators.xml",
@@ -60,11 +60,11 @@
     "recipes": {
       "url": "https://thedryden.com/apps/feeds/recipes.xml",
       "eligible": 1438,
-      "in_feed": 319,
+      "in_feed": 352,
       "limit": 400,
       "with_real_photo": 0,
       "using_generated_pin": 1438,
-      "content_hash": "da28acca29afa848"
+      "content_hash": "746648c68c1f09fb"
     },
     "nutrition": {
       "url": "https://thedryden.com/apps/feeds/nutrition.xml",
@@ -73,7 +73,7 @@
       "limit": 400,
       "with_real_photo": 2,
       "using_generated_pin": 996,
-      "content_hash": "1e99cf6f8c6f286c"
+      "content_hash": "93af8e051124bd7c"
     },
     "workouts": {
       "url": "https://thedryden.com/apps/feeds/workouts.xml",
@@ -127,7 +127,7 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6969,
-      "content_hash": "a53498bf5857d73f"
+      "content_hash": "3865299f1f1152c7"
     },
     "pins": {
       "url": "https://thedryden.com/apps/feeds/pins.xml",
@@ -136,15 +136,15 @@
       "limit": 400,
       "with_real_photo": 186,
       "using_generated_pin": 6969,
-      "content_hash": "ec9ddb7e3e819a3e"
+      "content_hash": "41c105b44a5063eb"
     }
   },
   "drip": {
     "started": "2026-12-12T11:01:42+00:00",
-    "last_release_day": "2026-12-29",
+    "last_release_day": "2026-12-30",
     "last_release_count": 200,
-    "remaining": 4220,
-    "released": 2935
+    "remaining": 4020,
+    "released": 3135
   },
   "pin_images": {
     "generated": 6969,
